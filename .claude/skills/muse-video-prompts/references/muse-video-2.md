@@ -48,6 +48,28 @@ Length and shape are set in the app. Write the same values in the prompt. The ap
 
 Length guide: about 100 words for one shot, plus about 40 for each extra shot [Tested]. Talking UGC with detailed realism direction runs longer.
 
+## Every scene must earn its place
+
+Speed does not fix an empty scene. Run this before writing the Muse prompt.
+
+**The scene test.** Each scene must do at least one of these, and you must be able to say which in five words:
+1. Show the viewer something new (a result, a step, a reaction, the product).
+2. Change something from start to end of the shot (apart to finished, no sale to sold).
+3. Raise a question that the next scene answers.
+
+Then mute the script. If the scene could be deleted and nobody would miss it, replace it.
+
+**Rules**
+- **Show the key word of the line, not the mood.** On "somebody bought it", show the sale and the reaction. A phone lighting up blank wastes the best line.
+- **The product line gets the clearest picture.** Use a real page or screen added in editing. Never a generated, blurry one.
+- **Vary what we look at.** No more than two scenes in a row with the same place, framing and hands. Mix face, hands, screen, wide and detail.
+- **Show the outcome in use.** For a dog collar, the dog wears it, early and again at the end.
+- **People react.** At least one visible human or animal reaction.
+- **Tidying, scrolling, closing a laptop and picking up a phone are filler** unless they are the point of the story.
+- **Plan each scene as:** spoken words | what changes on screen | why the viewer keeps watching. If the last column is empty, cut the scene.
+
+**Lesson from the first Collarly draft (21 s, reviewed 28 December 2026).** Speech was already about 3 words per second and shots averaged 1.9 s, yet it felt boring. Eight of eleven shots were hands or objects on the same table, no face appeared, the dog never wore the collar, the product was an unreadable screen, and the sale was a blank phone.
+
 ## Default template: fast UGC ad, 15 s
 
 Seven shots, about 45–52 spoken words. One short phrase per shot, so the voice runs across the cuts without a gap. Change the angle, framing or action at every cut.
@@ -145,6 +167,7 @@ The user wants engaging transitions in every ad. Meta's guide has no transition 
 
 ## Check before handing over a prompt
 
+- [ ] Every scene passes the scene test, and the product and payoff lines have the clearest pictures
 - [ ] Spoken words fit a fast read: 3–3.5 per second
 - [ ] A new shot every 1.5–2.5 s, none over 3 s unless the style needs it
 - [ ] 2–3 special transitions, each written as matching movement on both sides of the cut, strongest on the reveal
