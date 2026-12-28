@@ -58,7 +58,7 @@ One hard proof, spoken as the product is named, about 11–15 s: units sold with
 ## Making it with Muse
 - One prompt with time ranges, from the template in muse-video-2.md. Six or seven shots for 18 s.
 - Real-phone look: phone propped at table height, warm room light, skin texture, a slightly messy table, natural hand movement.
-- Attach a face image and a product image when there is one. Without them, each try gives another person.
+- Attach a face image and a product image when there is one. Without them, each try gives another person. The `ugc-character` skill makes the face image.
 - **Digital product:** no readable pages. Show finished objects, and add the real page in the edit under a hands shot.
 - Quote each line once. Say who speaks over hands-only shots: the voice continues.
 - Counting fingers can go wrong. Ask for one clear hand shape per shot, and check it.

@@ -43,6 +43,8 @@ The user's fixed rule:
 
 **UGC: one prompt.** Default 15 s; up to 20 s if the script earns it. The person speaks inside Muse, so there is no ElevenLabs script. Put every spoken line in quotes, once, against its time range. Change the angle, framing or action every 2–3 s so it does not feel like one long talking head. Captions and music come later in the edit.
 
+**UGC with a character image:** when the user mentions the Higgsfield skill, Soul 2, or wants an image of the person, also follow `ugc-character`. It makes the image and gives the person description used in the Muse prompt. Deliver both together. Without that request, write the prompt so it works with no image, and offer the image in one line.
+
 **Everything else: one prompt per scene.** Most scenes last about 2 s on screen; give 3–4 s to those that deserve it (hook, demonstration, payoff, reaction). Muse makes at least 4 s, so pair two simple 2 s scenes in one 4 s prompt with a transition between them, and give busy scenes their own 4 s. Title pairs "Scenes 4 + 5". Real screenshots need no prompt. Follow `production.md`.
 
 Every prompt works alone when pasted: no "same as above", no empty brackets, the same person and look described word for word each time.
@@ -57,7 +59,7 @@ Reply in this order, short:
 6. Music prompt for voiceover types.
 7. What to make first and what to send back. The edit is done with `video-ad-editor`.
 
-Do not stop for approval before delivering text. Do not use Higgsfield until the user says to. Never spend credits without a yes to the quoted cost.
+Do not stop for approval before delivering text. Do not use Higgsfield until the user says to; asking for `ugc-character` is a yes for its character images only. Never spend credits without a yes to the quoted cost.
 
 ## After results
 When the user says how an ad performed, record it in that type's playbook under Results with the numbers and dates given. Real results outrank patterns from other people's ads.
