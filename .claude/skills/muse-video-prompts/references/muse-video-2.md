@@ -27,9 +27,9 @@ Length and shape are set in the app. Write the same values in the prompt. The ap
 2. **Write a scene, not an ad brief.** Say who, where, what happens, camera, sound and look, in plain sentences [Meta, Tested]. "Make a viral cinematic ad" directs nothing.
 3. **Only write what should be seen or heard.** Notes such as "add caption later" can be rendered into the video [Meta]. Strategy, hook labels and reasons stay outside the pasted prompt.
 4. **Script speech exactly.** Name the speaker, give a short delivery cue, then the line in quotes. Write each line once [Meta]. Also state the language and accent [Creator].
-5. **Match the words to the pace you want.** For talking UGC, start at 2.5–3 words per second: 25–30 words for 10 s, 38–45 for 15 s [Ours, from normal speaking pace]. Use about 2 only for beats with pauses, reactions or hands-on action. Published examples run slower because they are dialogue scenes with pauses. No source we read tested Muse's upper limit, so do not treat 2 as a cap. If a take sounds rushed, cut words; if it drags, add words or shorten the clip. Replace this range with our own test results.
+5. **Speak fast by default (user's rule).** Aim for 3–3.5 words per second: 30–35 words for 10 s, 45–52 for 15 s [Ours, not yet tested in Muse]. Ask for it in the voice block too: fast, energetic, no pauses between sentences. Published examples run at about 2 because most are dialogue scenes with pauses; no source we read tested the upper limit. If words slur or get dropped, cut words first. If delivery still drags, tighten the pauses in editing.
 6. **Use time ranges for more than one beat.** One action and at most one line per range. Eight of nine timed cuts landed within a second of the request [Tested]. Times are guidance, not exact [Meta].
-7. **Hold a shot about 3 s or more when it matters.** Meta reports that very quick cuts are often skipped when following a rough 3D video. Applying this to text prompts is [Ours].
+7. **Cut fast by default (user's rule).** Aim for a new shot every 1.5–2.5 s, 3 s at most: about 5 shots in 10 s, 7 in 15 s. At about 1.5 s per shot, Meta suggests no more than about 16 shots per request [Meta]. Meta also reports that very quick cuts, especially early ones, can be skipped when following a rough 3D video, so do not go below 1.5 s in one generation [Ours]. Check that every shot appears. For faster cutting, trim in editing.
 8. **Give the speaker a task.** Hands doing something real beats posing with a product [Creator]. Describe contact, direction and end state: "she threads the strap through the ring and pulls it flat" [Tested].
 9. **Give every reference one job.** "Maya from @Image1", "the collar from @Image2, same colour, buckle and stitching" [Meta].
 10. **Quote on-screen text exactly and name its surface.** Vague signs get invented words and even invented prices [Meta, Tested]. Add prices, offers, captions and the CTA in editing when they must be right.
@@ -48,35 +48,35 @@ Length and shape are set in the app. Write the same values in the prompt. The ap
 
 Length guide: about 100 words for one shot, plus about 40 for each extra shot [Tested]. Talking UGC with detailed realism direction runs longer.
 
-## UGC template: one take, 10–15 s
+## Default template: fast UGC ad, 15 s
+
+Seven shots, about 45–52 spoken words. One short phrase per shot, so the voice runs across the cuts without a gap. Change the angle, framing or action at every cut.
 
 ```text
-A [12]-second vertical 9:16 front-camera phone video, one continuous shot, no cuts. Candid and unscripted, already in progress as the clip starts.
+A 15-second vertical 9:16 UGC phone video, seven quick shots, hard jump cuts, fast pace from the first frame. Real phone footage, candid and unpolished.
 
-[Name] from @Image1: keep [their] face, hair and build. The [product] from @Image2: keep its exact [shape, colour, material, hardware].
+[Name] from @Image1: keep [their] face, hair and build. The [product] from @Image2: keep its exact [shape, colour, material, hardware]. Same person, clothes, product and place in every shot.
 
-[Name], [age], [hair, clothes], is [doing a real task] in [specific place], [time of day], holding the phone at arm's length.
+[Name], [age], [hair, clothes], in [specific place], [time of day]. [Light source]. [Two or three specific colours or materials]. Real skin texture, flyaway hair, clothes with wear, slight hand shake.
 
-[Light source]. [Two or three specific colours or materials]. Real skin texture, flyaway hair, clothes with wear. Slight hand shake; the camera follows a little late.
+[Name] speaks [language, accent], fast and energetic, like telling a friend something exciting, running straight from one sentence into the next with no pauses. One voice throughout, clear words, accurate lip sync. Live phone-mic sound: [sound 1], [sound 2]. Each quoted line is spoken once, in order.
 
-[Language, accent]. One natural voice, quick and conversational, as if talking to a friend, with short breaths and no long pauses. Accurate lip sync. Live phone-mic sound: [sound 1], [sound 2]. Each quoted line is spoken once, in order.
-
-0-3s: [Visible hook action]. [Name] says, "[hook, about 8 words]"
-3-8s: [Demonstration with hands]. [Name] says, "[about 14 words]"
-8-12s: [Result in view]. [Name] says, "[about 9 words]" Then [final wordless action].
+0-2s: Selfie close-up, already moving. [Visible hook action]. [Name] says, "[hook, 6-7 words]"
+2-4s: Cut to a close-up of [hands doing the task]. [Name] continues, "[6-7 words]"
+4-6s: Cut to a selfie from a new angle. [Name] says, "[6-7 words]"
+6-9s: Cut to an overhead of [the key action, start to finish]. [Name] continues, "[9-10 words]"
+9-11s: Cut to a tight detail of [product detail]. [Name] continues, "[6-7 words]"
+11-13s: Cut to [the result in use]. [Name] continues, "[6-7 words]"
+13-15s: Cut to a selfie holding [result]. [Name] says, "[CTA, 6-7 words]"
 
 No music, no captions, no logos.
 ```
 
-## Multi-shot template: 15–30 s
-
-Same blocks, with these changes:
-- Open with "[N] shots, hard cuts" and give each shot a time range and framing.
-- Add: "Same person, clothes, product and place in every shot."
-- Fix positions once, for example "window on the left".
-- Give each spoken line its own shot. For lip sync, keep the mouth visible.
-- For hands-only shots with narration, name the voice as an unseen narrator and keep faces out of frame [Ours]. Recording the voiceover separately gives more control.
-- If 30 s breaks down, keep the good opening and extend it, or generate 10 s clips and join them [Meta].
+Adjusting it:
+- **10 s:** five shots of about 2 s, 30–35 words.
+- **20–30 s:** keep the same rhythm in 10–15 s clips and join them. This keeps each prompt inside the length Muse follows best.
+- **Voice over hands-only shots:** "continues" means the same voice is heard while the face is out of frame. This is [Ours] and needs testing. If the voice changes or drops, record the voiceover separately and lay it over the shots.
+- **One continuous take:** use only when the chosen style needs it. Say "one continuous shot, no cuts" and keep the speech fast.
 
 ## References
 
@@ -92,7 +92,9 @@ Same blocks, with these changes:
 | Problem | Fix |
 |---|---|
 | Lines repeat | Each line once in the prompt; end on a wordless action |
-| Rushed speech | Fewer words or a longer range |
+| Slurred or dropped words | Fewer words in that range |
+| Slow delivery | Strengthen the pace cue, add words, or tighten pauses in editing |
+| A quick shot is skipped | Merge it with its neighbour or give it 2–3 s |
 | Wrong person speaks | Name the speaker before every quote |
 | Music plays anyway | "No music" held in 13 of 14 clips [Tested]. Listen, then replace the audio if needed |
 | Label turns mirrored when the product is turned | Keep the label facing camera and avoid turning it; check every frame |
@@ -112,7 +114,8 @@ Same blocks, with these changes:
 
 ## Check before handing over a prompt
 
-- [ ] Spoken words suit the length: 2.5–3 per second for talking UGC, about 2 for action or pauses
+- [ ] Spoken words fit a fast read: 3–3.5 per second
+- [ ] A new shot every 1.5–2.5 s, none over 3 s unless the style needs it
 - [ ] First range opens on a visible action, not a greeting
 - [ ] One action and at most one line per range
 - [ ] Every line has a named speaker and appears once
