@@ -1,32 +1,94 @@
 # Mini-VSL
 
-**Training level:** 0 ads studied. Starter version. Structure drawn from the five longer VSL examples in the `vantix-meta-video-ads` skill, whose results are unknown.
+**Training level:** 2 ads studied, from 2 brands (called winners by the user, no numbers given). Early but usable. Patterns below appear in both ads.
 **Deliver:** ElevenLabs script, one Muse prompt per scene, music prompt.
-**Best when:** the buyer has tried before and needs to understand why this is different.
-**Length:** 30–60 s unless told otherwise. About 95–110 words at 30–35 s, 180–200 at 60 s.
+**Best when:** the buyer has options or habits already, and must change their mind before buying.
+**Length:** both studied ads spoke for about 96 s, 300–313 words. Default here 60 s, 185–205 words, to save credits. Offer 90 s (280–300 words) when there is enough real material. Under 45 s, use B-roll + voiceover instead.
 
-## Structure
-| Part | Share | Job |
-|---|---|---|
-| Hook | 10% | The frustrating result or a belief about to be turned over |
-| The usual attempt | 15% | They did something reasonable. It is not their fault |
-| The real reason | 20% | One missing piece, made visible |
-| The change | 20% | Same task with that piece in place |
-| The product | 15% | It supplies exactly that piece. What they receive |
-| Proof and doubt | 12% | Something checkable; the biggest objection answered |
-| Ask | 8% | One action, linked to the hook |
+## The big rule
+**The first half gives, the second half sells.** The product is named at 50–58%. Before that, the viewer gets something worth watching without buying: a lesson or a verdict. Afterwards the product is the obvious next step.
 
-## Script
-One argument, not a list. The "real reason" must be true and explainable in one breath. Product named only once the viewer wants the answer.
+## Choose the script model first
 
-## Pictures and pace
-Most scenes about 2 s. Hold the demonstration and payoff 3–4 s. Show wrong and right from the same angle. Real screens for the product. To save credits at this length, plan more pairs, real screenshots and reused footage.
+**A. Ranking** (study 01). When buyers already use other ways to solve it.
 
-## Patterns (two or more ads)
-None yet.
+| Share | Job of the lines |
+|---|---|
+| 0–5% | Outcome they want + who this is for |
+| 5–10% | The game: ways to do it, ranked |
+| 10–30% | Option 1: what is good, then the scene where it fails, verdict |
+| 30–46% | Option 2: honest praise, one real flaw made concrete |
+| 46–58% | Option 3: shortest. Verdict |
+| 58–63% | The winner takes the top place |
+| 63–82% | What it is, a fast list, what it changes for the person it helps |
+| 82–94% | Effort and price made small, echo the hook |
+| 94–100% | Verdict + link |
+
+**B. One lesson** (study 02). When there is a true idea that changes how they see the problem.
+
+| Share | Job of the lines |
+|---|---|
+| 0–5% | "Let me show you one thing", with a real reason to listen |
+| 5–10% | The idea in one or two short sentences |
+| 10–23% | Three everyday moments, each ending in the same short refrain |
+| 23–33% | The rule, then the turn: not this, but that |
+| 33–50% | What people who get it right do. Nobody is blamed |
+| 50–60% | The product does exactly this |
+| 60–81% | What they will have or know, in time order: now, next, later |
+| 81–91% | Proof they can watch or check |
+| 91–100% | "If you want…" + one click |
+
+At 60 s, use two rejected options in A. Keep all three moments in B, one line each.
+
+## Script patterns (both ads)
+- **The opening offers knowledge, not a product.** "How to…" or "let me teach you".
+- **A reason to stay past 10 s:** a grade still to come, or an idea still to be proven. Know what it is before writing.
+- **Threes with a repeated shape.** Same sentence form or refrain; only the scene changes. It is easy to follow at speed and gives editing a rhythm.
+- **Everyday scenes, not claims:** a time, a place, a small failure.
+- **The viewer is never the problem.** Blame the tool, the timing or the missing order.
+- **Contents come as a fast spoken list** of four or five concrete things.
+- **The feared effort is answered:** minutes a week, or knowing what to do this week.
+- **The close returns to the opening idea.**
+- **Calm confidence.** No discount, scarcity or shouting.
+- **Pace** 3.1–3.3 words per second, almost no gaps. Up to 0.3 s is left before or after a refrain.
+
+## Truth
+- A: rank **ways of doing it** (free videos, buying single patterns, guessing), not named companies. Speak as the brand: "we make this one, so here is why". Flaws must be true and fair. Give at least one other way real credit.
+- B: the lesson must be true and useful even if they never buy.
+- Both speakers rely on personal experience. An AI voice has none. Use the brand's real maker with permission, or let the idea and the pictures persuade.
+
+## Picture patterns (both ads)
+- **Average shot 2.1–2.3 s**; 4–5 s only for a presenter or a graphic that is moving.
+- **A face anchors it.** Both open and close on a presenter, who returns through the ad.
+- **Footage on the example, face on the verdict** (02). In 01 the presenter stays on top of the footage.
+- **New picture for every list item.** Runs of 0.6–1 s are fine here only.
+- **The result in someone else's hands or life** near the end: children with pages, a calm dog.
+- **Captions all the way through**, short phrases, white, no highlight colour. In the editor use `clean`.
+- Both used hard cuts. The user wants engaging transitions: put them where the argument turns (first example, product reveal, final ask), and keep hard cuts inside lists.
+
+## Making it with Muse
+At 60 s expect about 26 scenes from 12–14 clips, plus free scenes. About 50–56 credits before retries at 1 credit per second.
+- **Presenter:** two or three clips only: opening, product turn, ask. Each speaks its exact ElevenLabs line using the audio method in `production.md`. Untested by us, so make one first. Same person image and wording every time.
+- **No-face version:** the default if the presenter test fails or credits are tight. Hands carry the refrain with one repeated action, such as pulling the knot apart again.
+- **Ranking board:** free. Make it as a graphic, or film cards placed on a table. Text added in the edit, never by Muse.
+- **Refrain scenes:** one repeated framing, so the third time is recognised at once. Reuse or re-crop one clip.
+- **Free scenes:** real pages, screens, product scroll, end card. Aim for a third of the ad.
+- **End card:** 2–3 s, brand colour, link words. No fake countdown.
+
 ## Ideas (seen once)
-None yet.
+- Odd satisfying clip in the first two seconds (01). If used, choose one that belongs to the product.
+- Multiply a small price until it feels big, for the rejected option (01). Real numbers only.
+- Show the finished result beside its own beginning (02).
+- Sell a course by what you will know this week and next month (02).
+- The product already sits, unexplained, in the picture early (01).
+
+## Mistakes to avoid
+Naming the product in the first third. A lesson that only says "you need our product". Three examples that make different points. Two benefit lines with one meaning. No spoken ask.
+
 ## Closest study for
-None yet.
+- Crowded market, buyer compares or uses free material: 01
+- Course, skill, beginner fear, one strong idea: 02
+- A craft pattern collection: 02 for the script, 01 for showing range
+
 ## Results from our own ads
 None yet.

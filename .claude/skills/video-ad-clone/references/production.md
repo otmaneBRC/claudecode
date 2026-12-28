@@ -3,7 +3,7 @@
 The voice and the scenes are made separately, then edited together. Not yet run end to end with a real ad.
 
 1. **Script.** Write the full voiceover, 3–3.5 words per second. The user sees it before anything is generated.
-2. **Voice.** Make it in ElevenLabs as one continuous read, not line by line. Pick the best take and remove dead air..
+2. **Voice.** Make it in ElevenLabs as one continuous read, not line by line. Pick the best take and remove dead air.
 3. **Timing.** Plan scenes from the word count first, so prompts can be delivered with the script. When the audio arrives, transcribe it with word timings and use those for the edit.
 4. **Scene list.** One row per scene: exact words, start and end, what changes on screen, transition in and out, references. Every scene must pass the scene test in muse-video-2.md.
 5. **References.** One set for the whole ad: person, product, dog, main places. Attach the relevant ones to every scene prompt.
