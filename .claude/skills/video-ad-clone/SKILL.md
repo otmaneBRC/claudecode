@@ -1,6 +1,6 @@
 ---
 name: video-ad-clone
-description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, writes the new script, plans credit-saving Muse Video 2 scenes with ready-to-paste prompts, uses a separate ElevenLabs voiceover, then edits everything into a finished 9:16 ad. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. Also use for later steps of such a project, such as sending back the voiceover or clips to edit.
+description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, then delivers in one run a voiceover script ready to paste into ElevenLabs and one ready-to-paste Muse Video 2 prompt per scene. Later edits the voice and clips into a finished 9:16 ad. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. Also use for later steps of such a project, such as sending back the voiceover or clips to edit.
 ---
 
 # Video ad clone
@@ -27,15 +27,25 @@ Copy how the ad works, never the material itself: no footage, exact lines, disti
 - `scripts/analyze_ad.py`: cuts, frames, transcript, pace. Also times the finished voiceover.
 - `scripts/assemble_ad.py`: builds the final ad from a plan file. Its header documents every option.
 - `references/clone-documents.md`: templates for the breakdown, script, scene plan and prompts. Read before step 2.
+- `references/elevenlabs.md`: how to format the voiceover. Read before step 4.
 - `references/production.md`: clip types, credits, consistency, sound. Read before step 5.
 - `references/muse-video-2.md`: how to prompt Muse, scene test, transitions, failures. Read before step 5.
 - `references/brands/<brand>.md`: brand facts. Create one for a new brand. Collarly exists.
 
 Script paths below are relative to this skill's folder; use full paths when running from elsewhere. Keep each project in `video-ads/<brand>-<short-name>/` in the working folder.
 
-## Steps
+## What one run delivers
 
-Stop for approval where marked. Script and plan changes are free; footage is not.
+When the user runs this skill on an ad, do steps 1–6 in one go and give them everything needed to start making it:
+
+1. **The ElevenLabs script**, in one code block, ready to paste.
+2. **The Muse prompts**, one per scene, each in its own code block, ready to paste.
+
+Do not stop for approval in between. Text costs nothing to change, and the user wants to leave with the whole pack. Anything that spends credits still waits for their yes: if you are asked to generate the voice or clips yourself, they must have seen the script first, and you quote the total.
+
+Reply in this order, using the template in `references/clone-documents.md`: short breakdown, what we improved, ElevenLabs script, scene table, prompts, what to send back. Put the full documents in the project folder.
+
+## Steps
 
 ### 1. Get the ad and the brand
 
@@ -59,7 +69,7 @@ Work out, with the evidence for each:
 
 "Winner" is the user's word unless there are results to show. Explain likely reasons without claiming proof.
 
-### 3. Write our script — approval
+### 3. Write our script
 
 Fill in the breakdown and the keep/change table, then the full voiceover. Match the original beat by beat: same job, same share of time, similar sentence rhythm, new words.
 
@@ -67,27 +77,31 @@ Pace: at least as fast as the original, and by default 3–3.5 words per second,
 
 Read it aloud in your head as one person talking to another. If a line could sell any product, make it specific. If `vantix-copy` or another brand copy skill is available, use it for brand facts and claims.
 
-Show: a short breakdown, what we keep, our two or three upgrades and why, the script with word count and time. Then ask for approval.
 
-### 4. Voice
+### 4. Make the script ready for ElevenLabs
 
-Give the user the clean script to paste into ElevenLabs, with a one-line voice description (age range, accent, energy, pace). Ask for one continuous read. Describe a type of voice; do not clone the original speaker. If they ask you to make it and an ElevenLabs tool is connected, quote the cost first.
+Read `references/elevenlabs.md`. Turn the wording into the version the voice tool should read: numbers and symbols spelled out, a few delivery tags, nothing that would be spoken by mistake. Add the voice type to look for and the settings outside the block. Describe a type of voice; do not clone the original speaker.
 
-When the audio arrives, run `analyze_ad.py` on it. Check every word against the script, the pace and the pauses. Its `words.json` sets the real scene times and drives the captions.
+### 5. Plan the scenes
 
-If the user wants the scenes before the voice exists, estimate times from the word count and mark them as estimates.
+Read both production references. Map each original shot to ours: same job, our content. Every scene has to pass the scene test. Set scene times from the word count and mark them as estimates; the real voice will move them slightly, and each clip has spare footage to absorb that.
 
-### 5. Scene plan — approval
+Choose free, pair or single for each scene to save credits, and total the cost with an allowance for retries. Use real screenshots or recordings for product pages, listings and sales, and list the ones you need by name.
 
-Read both production references. Map each original shot to ours: same job, our content. Every scene has to pass the scene test. Then choose free, pair or single for each to save credits, and total the cost with an allowance for retries.
+### 6. Write the Muse prompts
 
-Use real screenshots or recordings for product pages, listings and sales. Ask for the ones you need by name.
+Every scene gets an entry, numbered in the order it appears in the ad, so nothing is left for the user to work out:
+- **Single:** its own prompt.
+- **Pair:** one prompt that makes two scenes, titled with both numbers ("Scenes 4 + 5"), because Muse charges for at least 4 seconds. If the user asks for strictly one prompt per scene, split the pairs and state the new cost.
+- **Free:** no prompt; say exactly which screenshot or clip to use.
 
-### 6. Muse prompts
+Each prompt must work alone: the user pastes it into a tool that knows nothing about the other scenes. So no "same as above" and no unfilled brackets, and the consistency block repeated word for word in each. List length, shape, files to attach and the words spoken over it outside the code block. Tell them to make the hook and one pair first and check those before paying for the rest.
 
-Give one complete, ready-to-paste prompt per clip, each in its own code block, with length, shape and files to attach listed outside it. Repeat the same consistency block word for word in every prompt. Order: hook, one pair, stop and review, then the rest.
+If no reference image exists for the person or product, include a prompt to make one, or describe them fully in every prompt and warn that details may drift.
 
-The user pastes them into Muse by default. Generate them yourself only when asked, after quoting the total.
+### When the voice comes back
+
+Run `analyze_ad.py` on the audio. Check every word against the script, the pace and the pauses. Its `words.json` sets the real scene times and drives the captions. Say which scenes, if any, now need a longer clip; do not reissue prompts that still fit.
 
 ### 7. Review the clips
 

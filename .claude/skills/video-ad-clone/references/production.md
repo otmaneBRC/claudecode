@@ -2,10 +2,10 @@
 
 The voice and the scenes are made separately, then edited together. Not yet run end to end with a real ad.
 
-1. **Script.** Write the full voiceover, 3–3.5 words per second. The user approves it before anything is generated.
-2. **Voice.** Make it in ElevenLabs as one continuous read, not line by line. Pick the best take and remove dead air. The user approves the voice.
-3. **Timing.** Transcribe the final audio with word timings. Real timings set each scene's length.
-4. **Scene list.** One row per scene: exact words, start and end, what changes on screen, transition in and out, references. Every scene must pass the scene test in muse-video-2.md. The user approves the list.
+1. **Script.** Write the full voiceover, 3–3.5 words per second. The user sees it before anything is generated.
+2. **Voice.** Make it in ElevenLabs as one continuous read, not line by line. Pick the best take and remove dead air..
+3. **Timing.** Plan scenes from the word count first, so prompts can be delivered with the script. When the audio arrives, transcribe it with word timings and use those for the edit.
+4. **Scene list.** One row per scene: exact words, start and end, what changes on screen, transition in and out, references. Every scene must pass the scene test in muse-video-2.md.
 5. **References.** One set for the whole ad: person, product, dog, main places. Attach the relevant ones to every scene prompt.
 6. **Scenes.** One Muse prompt per scene, ready to paste. Generate the hook and the main reveal first. Continue only if the look is right.
 7. **Real assets.** Use real screenshots or recordings for product pages, listings and sale notifications. Label any illustrative example. Do not present a mock-up as a real sale.
@@ -36,7 +36,7 @@ Decide each scene's type before writing prompts. Aim to generate about half as m
 - Two-second shots are fast for Muse, so test one pair before making the rest.
 
 **Saving on retries**
-- Approve script, voice and scene list first. Changes there cost nothing or little.
+- Settle the script and scene list before generating. Changes there cost nothing.
 - Generate in order: hook, one pair, then stop and review. Then the rest.
 - Check whether trimming, cropping or reusing footage can save a take before regenerating.
 - Change one instruction per retry. After two failed retries, simplify the scene instead of paying again.

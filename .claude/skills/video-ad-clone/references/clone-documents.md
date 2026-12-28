@@ -66,17 +66,46 @@ Clips: … | Credits: … | With retries: …
 References needed: … | Real assets needed: …
 ```
 
-## prompts.md
+## The delivery (chat reply)
 
-For each clip:
+````markdown
+**Why the original works:** 1–2 sentences.
+**What we improved:** 2–3 short bullets.
 
-```markdown
-### Clip 1: Hook (single, 4 s, 9:16)
-Attach in this order: 1. … 2. …
-Use in the ad: about 0.8–3.0 s
+## 1. ElevenLabs script
+Voice to pick: … | Settings: … | … words, about … seconds
+
+```text
+[paste-ready script]
 ```
 
-then the prompt in its own `text` code block, following the order in muse-video-2.md. For a voiced-over scene end with: `No speech. No music. No captions.`
+## 2. Scenes
+| Scene | Time (estimate) | Words over it | What we see | How to make it |
+
+Clips to make: … | Credits: about …, or … with a few retries
+Files to attach: … | Screenshots I need from you: …
+
+## 3. Muse prompts
+
+### Scene 1: Hook (4 s, 9:16)
+Attach, in this order: 1. … 2. …
+Words over it: "…"
+
+```text
+[complete prompt]
+```
+
+### Scenes 2 + 3: … (4 s, 9:16, two scenes in one clip)
+…
+
+### Scene 4: real screenshot, no prompt
+Use: …
+
+## 4. Next
+Make scene 1 and one pair first. Send me the voice file and the clips, and I will edit the ad.
+````
+
+Each prompt follows the order in muse-video-2.md. For a voiced-over scene end with: `No speech. No music. No captions.` The spoken words go outside the prompt, or Muse may try to say them. Attachment numbers in the text must match the listed order.
 
 ## Worked mini example (invented ad, to show the level of change)
 
