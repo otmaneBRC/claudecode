@@ -56,6 +56,8 @@ Words: … | Target time: … | Pace: … words per second
 | Beat | Original share | Our words | Our time |
 ```
 
+Proof used: … (source) | Score: …/20 from selling-script.md, weakest point: …
+
 Swap test: put the original's and ours side by side. The jobs should match line by line. No sentence should match in wording.
 
 ## scene-plan.md

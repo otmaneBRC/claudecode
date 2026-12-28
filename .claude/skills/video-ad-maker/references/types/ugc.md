@@ -28,6 +28,9 @@
 | 11.5–14 | "Problem" three is the feeling or the funny result |
 | 14–18 | "If you still want it": name, link, close the joke |
 
+## Where our proof goes
+One hard proof, spoken as the product is named, about 11–15 s: units sold with the rating, or one buyer's result in under ten words. In B, a "complaint" can be the proof itself. The AI presenter says it as the brand's fact, not as their own purchase.
+
 ## Script patterns
 - **The first line pokes.** Slightly negative, playful, aimed at the viewer or product. It must be warm in the face and turned round within about 5–9 s; within 4 s in ours.
 - **Picture and line disagree or puzzle** in the first second: sad face with a lovely thing, water poured on clothes.

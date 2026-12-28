@@ -26,6 +26,7 @@ Copy how the ad works, never the material itself: no footage, exact lines, disti
 - `scripts/setup.sh`: installs free transcription and prints the Python to use.
 - `scripts/analyze_ad.py`: cuts, frames, transcript, pace.
 - `references/clone-documents.md`: templates for the breakdown, script, scene plan and prompts. Read before step 2.
+- `references/selling-script.md`: direct response method, proof gate and score. Read before step 3.
 - `references/elevenlabs.md`: how to format the voiceover. Read before step 4.
 - `references/production.md`: clip types, credits, consistency, sound. Read before step 5.
 - `references/muse-video-2.md`: how to prompt Muse, scene test, transitions, failures. Read before step 5.
@@ -74,6 +75,11 @@ Work out, with the evidence for each:
 Fill in the breakdown and the keep/change table, then the full voiceover. Match the original beat by beat: same job, same share of time, similar sentence rhythm, new words.
 
 Pace: at least as fast as the original, and by default 3–3.5 words per second, because the user wants fast speech and fast scenes. If the original wins with slow, quiet delivery, point out the conflict and recommend one.
+
+Then make it sell. Read `references/selling-script.md` and apply its proof gate, logic and motive tests, and score. The clone keeps the original's shape, but the argument must be ours and must hold together:
+- **Put our strongest true proof in the original's proof slot.** If the original has none, adding it is upgrade number one.
+- **If the original's story is not true for us, do not bend it until it nearly fits.** Keep its job and timing, and tell a real buyer's story, the brand's real reason, or a demonstration there.
+- A script under 17 is not delivered, however close it is to the original.
 
 Read it aloud in your head as one person talking to another. If a line could sell any product, make it specific. If `vantix-copy` or another brand copy skill is available, use it for brand facts and claims.
 

@@ -1,0 +1,1 @@
+../../video-ad-maker/references/script.md

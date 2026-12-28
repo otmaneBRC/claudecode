@@ -25,13 +25,15 @@ Shared guides: `references/script.md` (selling script), `references/muse-video-2
 ## Make
 
 ### 1. Brief
-Take the type, brand and product from the request. Find the rest yourself: brand file, product page, brand copy skills such as `vantix-copy`. For a new brand, save the facts with their source. Ask only when the product is unknown or a missing fact would change the whole ad. If the type is not named, pick the one that best answers the buyer's main doubt and say why in one line.
+Take the type, brand and product from the request. Find the rest yourself: brand file, product page, brand copy skills such as `vantix-copy`. For a new brand, save the facts with their source. Collect its proof too: units sold, rating, best reviews, guarantee. If none can be found, ask the user for them in one short question. Ask only when the product is unknown or a missing fact would change the whole ad. If the type is not named, pick the one that best answers the buyer's main doubt and say why in one line.
 
 ### 2. Read the playbook
 Read the type's playbook and the one or two studies it lists as closest to this product. Its **Training level** says how far to trust it. If no ads have been studied for this type, say so in one line and continue with the starter version.
 
 ### 3. Script
-Follow `references/script.md`. Write at least five different hooks privately, choose the best, and deliver it with two alternatives. Studies teach how an ad works. Do not reuse their sentences.
+Follow `references/script.md` in full: proof bank, the five sale lines, three drafts from different leads, then the score. The script is the most important part of the job, and the user has rejected polite, proofless ones. Do not deliver a script that fails the proof gate or scores under 17. Deliver the best draft with the two next-best hooks.
+
+The playbook gives the shape; `script.md` gives the sale. Studies teach how an ad works. Do not reuse their sentences.
 
 ### 4. Build the prompts
 
@@ -47,7 +49,7 @@ Every prompt works alone when pasted: no "same as above", no empty brackets, the
 
 ### 5. Deliver
 Reply in this order, short:
-1. One line: type, buyer, angle, and why.
+1. One line: type, buyer, lead, and the proof it stands on. If a fact needs the user's check, say which.
 2. The script. For voiceover types, the ElevenLabs block with voice and settings.
 3. Two alternative hooks, each with its first picture. For UGC, say which line and time range to swap.
 4. Scene table for voiceover types: time, words, picture, how it is made. Credit estimate with retries.

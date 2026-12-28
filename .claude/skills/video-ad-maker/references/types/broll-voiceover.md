@@ -34,6 +34,12 @@
 | 88–95% | Reassure |
 | 95–100% | Link, no pressure |
 
+## Where our proof goes
+The studied ads lean on showing the process. We have sales numbers and buyers, so use them as well.
+- **A:** a named buyer's result can replace the first 13%. Units sold and rating go in with the product at 70–83%.
+- **B:** units sold and rating go in the "one answer" line or right after it. A buyer's result can replace the "no more" scene.
+- "Friend recommending" is the tone. It is not a reason to leave out proof, value or a clear ask.
+
 ## Script patterns (both ads)
 - **A friend recommending, not a brand selling.** No brand praise, no "introducing", no urgency, no discount spoken.
 - **"Just" lines.** The effort is described in one or two tiny steps.

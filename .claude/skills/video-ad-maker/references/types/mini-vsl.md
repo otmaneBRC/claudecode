@@ -40,6 +40,11 @@
 
 At 60 s, use two rejected options in A. Keep all three moments in B, one line each.
 
+## Where our proof goes
+- **A:** units sold and rating at the winner, 58–63%. A buyer's result at 75–82%.
+- **B:** a named buyer can be one of the everyday moments or the "people who get it right" part, 33–50%. Units sold and rating at the product, 50–60%. A second buyer or demonstration at 81–91%.
+- The lesson must leave one gap that only the product fills.
+
 ## Script patterns (both ads)
 - **The opening offers knowledge, not a product.** "How to…" or "let me teach you".
 - **A reason to stay past 10 s:** a grade still to come, or an idea still to be proven. Know what it is before writing.

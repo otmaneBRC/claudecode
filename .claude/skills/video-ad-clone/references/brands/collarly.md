@@ -7,8 +7,15 @@ Checked 28 December 2026 against the brand's stored profile and copy skill. Rech
 - **Bonuses:** pricing and profit calculator, selling templates, seasonal sales calendar, starter materials and supplier checklist.
 - **Page promise:** "Make Your First Sellable Pet Collar This Weekend". Keep the ad's promise close to it.
 - **Main buyer:** someone who already crafts and wants a product people buy. Beginner-friendly is reassurance, not the hook.
+- **Proof (use it in every ad):**
+  - Sold over 2,000 times; rated 4.5 (stated by the owner, 28 December 2026). Say "sold over two thousand times", not "two thousand people made collars".
+  - Sarah M., Etsy seller, Texas: first paracord collar made the same weekend, sold in 3 days for $18.
+  - Jess R., craft fair vendor, Oregon: was undercharging by almost $8 a collar; 11 Christmas orders lined up using the seasonal calendar.
+  - Linda K., stay-at-home mom, Ohio: YouTube tries were a mess every time; made 4 collars in one weekend.
+- **What returned best in this account's ads** (8 ads, a strong hint, not a law): hooks that repeat the page promise, "make your first sellable collar". Weaker: price hooks, hobby hooks, general side-hustle hooks. Clicks did not predict sales.
+- **Enemy:** scattered videos and guessing. **Mechanism:** complete patterns, sorted easiest to hardest, plus the numbers to sell with.
 - **Voice:** a maker talking to a maker. Short, concrete, warm.
-- **Price:** differs between stored sources. Never the hook. Confirm before use.
+- **Price:** stored sources disagree ($7.99, $12.99, $17.99). Never the hook. Leave it out unless checked today.
 - **Claims:** no income promises. "Sellable" and "ready to sell" are fine. No safety claims about collars.
 - **Customer reviews:** on the product page. Confirm with the user that each is real and allowed in ads. Tell it in the third person and label acted scenes "Dramatization".
 - **Always show:** a dog wearing the collar, and real pattern pages. Muse invents pages, so use screenshots.
