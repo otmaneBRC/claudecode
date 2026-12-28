@@ -17,7 +17,7 @@ The block holds only what the voice should perform. No title, scene numbers, tim
 - **Pauses:** avoid them in a fast ad. `[short pause]` once before the reveal, if it earns it. Ellipses add hesitation. SSML `<break>` tags do not work in v4.
 - **Emphasis:** one or two words in CAPITALS in the whole script.
 - **Numbers, prices and symbols** spelled as spoken: "seven ninety-nine", "a hundred patterns".
-- **Brand names:** write them normally first and listen. If misread, respell in this block only, and correct the captions in the edit with `fixes`. Collarly may need "Collar-lee".
+- **Brand names:** write them normally first and listen. If misread, respell in this block only, and captions use the approved script's spelling. Collarly may need "Collar-lee".
 - **One paragraph, one continuous read.** Separate takes change tone between scenes.
 
 ## Outside the block

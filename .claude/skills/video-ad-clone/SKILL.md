@@ -1,6 +1,6 @@
 ---
 name: video-ad-clone
-description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, then delivers in one run a voiceover script ready to paste into ElevenLabs and one ready-to-paste Muse Video 2 prompt per scene. Later edits the voice and clips into a finished 9:16 ad. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. Also use for later steps of such a project, such as sending back the voiceover or clips to edit.
+description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, then delivers in one run a voiceover script ready to paste into ElevenLabs and one ready-to-paste Muse Video 2 prompt per scene. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. When the voice and clips are ready, editing is done with video-ad-editor.
 ---
 
 # Video ad clone
@@ -24,8 +24,7 @@ Copy how the ad works, never the material itself: no footage, exact lines, disti
 ## Files
 
 - `scripts/setup.sh`: installs free transcription and prints the Python to use.
-- `scripts/analyze_ad.py`: cuts, frames, transcript, pace. Also times the finished voiceover.
-- `scripts/assemble_ad.py`: builds the final ad from a plan file. Its header documents every option.
+- `scripts/analyze_ad.py`: cuts, frames, transcript, pace.
 - `references/clone-documents.md`: templates for the breakdown, script, scene plan and prompts. Read before step 2.
 - `references/elevenlabs.md`: how to format the voiceover. Read before step 4.
 - `references/production.md`: clip types, credits, consistency, sound. Read before step 5.
@@ -40,10 +39,11 @@ When the user runs this skill on an ad, do steps 1–6 in one go and give them e
 
 1. **The ElevenLabs script**, in one code block, ready to paste.
 2. **The Muse prompts**, one per scene, each in its own code block, ready to paste.
+3. **A music prompt**, short, for ElevenLabs Music, matched to the script and the original's energy, so all the files are ready for the edit.
 
-Do not stop for approval in between. Text costs nothing to change, and the user wants to leave with the whole pack. Anything that spends credits still waits for their yes: if you are asked to generate the voice or clips yourself, they must have seen the script first, and you quote the total.
+Do not stop for approval in between. Text costs nothing to change, and the user wants to leave with the whole pack. Anything that spends credits still waits for their yes: if you are asked to generate the voice or clips yourself, they must have seen the script first, and you quote the total. Do not use Higgsfield at all until the user says to.
 
-Reply in this order, using the template in `references/clone-documents.md`: short breakdown, what we improved, ElevenLabs script, scene table, prompts, what to send back. Put the full documents in the project folder.
+Reply in this order, using the template in `references/clone-documents.md`: short breakdown, what we improved, ElevenLabs script, scene table, prompts, music prompt, what to send back. Put the full documents in the project folder.
 
 ## Steps
 
@@ -99,26 +99,6 @@ Each prompt must work alone: the user pastes it into a tool that knows nothing a
 
 If no reference image exists for the person or product, include a prompt to make one, or describe them fully in every prompt and warn that details may drift.
 
-### When the voice comes back
+### 7. Hand over to the edit
 
-Run `analyze_ad.py` on the audio. Check every word against the script, the pace and the pauses. Its `words.json` sets the real scene times and drives the captions. Say which scenes, if any, now need a longer clip; do not reissue prompts that still fit.
-
-### 7. Review the clips
-
-Look at frames from every clip before editing. For each: keep, trim, reuse elsewhere, or redo. Name the exact problem and change one instruction in the prompt. Try to save a clip by trimming or cropping before paying for another.
-
-### 8. Edit
-
-Write `plan.json` and run `python3 scripts/assemble_ad.py project/plan.json`. Take cut points from `words.json` so the picture changes on the word it belongs to. Match the original's caption and cut style. Put sounds on transitions. Use only music the user may use in ads; without it, deliver with voice and natural sound and say so.
-
-### 9. Check and deliver
-
-Run `analyze_ad.py` on the finished ad and view the sheets. Compare with the original: hook timing, beat shares, words per second, average shot length. Check:
-- first 3 seconds make sense on mute
-- product and payoff are clearly visible
-- captions are spelled right and cover nothing important
-- the last word is complete and the ending is not dead air
-- every claim is true for this brand
-- nothing is copied directly from the original
-
-Send the video with a short note: what we kept, what we improved, what is still weak, and one thing to test next.
+When the user returns with the voice and clips, use the `video-ad-editor` skill. Leave it what it needs in the project folder: `script.md` with the clean spelling, `scene-plan.md`, and the original's `analysis/` so the edit can match its rhythm, captions and transitions.

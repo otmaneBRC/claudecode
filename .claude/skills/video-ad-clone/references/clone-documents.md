@@ -101,8 +101,14 @@ Words over it: "…"
 ### Scene 4: real screenshot, no prompt
 Use: …
 
-## 4. Next
-Make scene 1 and one pair first. Send me the voice file and the clips, and I will edit the ad.
+## 4. Music prompt (ElevenLabs Music)
+
+```text
+[instrumental, mood, genre, BPM, instruments, where it lifts, room for a voice, length = ad + 10 s]
+```
+
+## 5. Next
+Make scene 1 and one pair first. Send me the voice, the music and the clips, and I will edit the ad.
 ````
 
 Each prompt follows the order in muse-video-2.md. For a voiced-over scene end with: `No speech. No music. No captions.` The spoken words go outside the prompt, or Muse may try to say them. Attachment numbers in the text must match the listed order.
