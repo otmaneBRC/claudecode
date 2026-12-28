@@ -1,0 +1,87 @@
+# Clone documents
+
+Fill these in and save them in the project folder. In chat, show the short version; the user wants the decision, not the paperwork.
+
+## breakdown.md
+
+```markdown
+# [Ad name]: breakdown
+Length · words · words per second · shots · average shot · product first seen at
+
+## Hook (0–3 s)
+Seen: … | Said: … | Written: …
+Type: [result first / problem / question / surprising fact / story / demonstration / social proof / challenge]
+Question it raises: … | Answered at: …
+
+## Beats
+| Beat | Time | Share | Job | Said | Seen | Joined to next by |
+
+## Script style
+Speaker and point of view · tone · sentence length · signature device · turn to the product · CTA
+
+## Why it likely works
+1–3 reasons, each tied to a moment
+
+## Weakest moments
+2–3, each with time and reason
+```
+
+Common beat jobs: hook, proof, problem, failed attempt, discovery, demonstration, benefit, objection, result, offer, CTA. Use the ad's real order, not this one.
+
+## clone-map.md
+
+```markdown
+| Element | Original | Ours | Keep / Change | Why |
+| Hook type | | | Keep | |
+| First picture | | | Keep the idea | |
+| Beat order and shares | | | Keep | |
+| Voice and tone | | | Keep | |
+| Pace and shot rhythm | | | Keep or faster | |
+| Shot types, captions, transitions | | | Keep | |
+| Proof | | | Change | true for us: [source] |
+| Product, buyer, offer | | | Change | |
+| Upgrade 1 | weak moment | our fix | Change | |
+| Upgrade 2 | weak moment | our fix | Change | |
+```
+
+Good upgrades: clearer first picture, payoff shown sooner, real product instead of a vague screen, a visible reaction, a stronger transition on the reveal, a cut scene that added nothing, a clearer CTA. A different hook, tone or story is a new ad, not an upgrade.
+
+## script.md
+
+```markdown
+Words: … | Target time: … | Pace: … words per second
+
+[Clean voiceover, one block, nothing but the spoken words]
+
+| Beat | Original share | Our words | Our time |
+```
+
+Swap test: put the original's and ours side by side. The jobs should match line by line. No sentence should match in wording.
+
+## scene-plan.md
+
+```markdown
+| # | Spoken words | In–out | Original shot | Our picture: start → end | New thing the viewer gets | Transition out | Clip | Type |
+Clips: … | Credits: … | With retries: …
+References needed: … | Real assets needed: …
+```
+
+## prompts.md
+
+For each clip:
+
+```markdown
+### Clip 1: Hook (single, 4 s, 9:16)
+Attach in this order: 1. … 2. …
+Use in the ad: about 0.8–3.0 s
+```
+
+then the prompt in its own `text` code block, following the order in muse-video-2.md. For a voiced-over scene end with: `No speech. No music. No captions.`
+
+## Worked mini example (invented ad, to show the level of change)
+
+Original, a candle recipe ad: "I burned through forty dollars of wax before I found this." (close-up of a cracked candle)
+
+- **Too close:** "I burned through forty dollars of cord before I found this." Same sentence, and the number is invented.
+- **Too far:** "Dogs deserve handmade collars." The failed attempt is gone, and so is the hook.
+- **Right:** "This is what my buckle looked like before I had a pattern to follow." (close-up of a crooked collar, then the clean one) Same job: a visible failure and a promise of the fix. Use "my" only if it is the real speaker's experience; otherwise "This is what happens when you guess the buckle end."

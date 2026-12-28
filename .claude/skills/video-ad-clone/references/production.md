@@ -1,6 +1,6 @@
 # Workflow: voice first, scenes second, edit last
 
-Proposed by the user on 28 December 2026. Replaces the one-shot video as the default. Not yet run end to end.
+The voice and the scenes are made separately, then edited together. Not yet run end to end with a real ad.
 
 1. **Script.** Write the full voiceover, 3–3.5 words per second. The user approves it before anything is generated.
 2. **Voice.** Make it in ElevenLabs as one continuous read, not line by line. Pick the best take and remove dead air. The user approves the voice.
