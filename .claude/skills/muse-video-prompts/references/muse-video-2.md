@@ -27,7 +27,7 @@ Length and shape are set in the app. Write the same values in the prompt. The ap
 2. **Write a scene, not an ad brief.** Say who, where, what happens, camera, sound and look, in plain sentences [Meta, Tested]. "Make a viral cinematic ad" directs nothing.
 3. **Only write what should be seen or heard.** Notes such as "add caption later" can be rendered into the video [Meta]. Strategy, hook labels and reasons stay outside the pasted prompt.
 4. **Script speech exactly.** Name the speaker, give a short delivery cue, then the line in quotes. Write each line once [Meta]. Also state the language and accent [Creator].
-5. **Budget about 2 spoken words per second.** fal's 30 s example carries about 64 words. OpenArt's five-word lines had about 2.5 s each [Tested]. This is slower than a normal ad read. Cut words before adding speed.
+5. **Match the words to the pace you want.** For talking UGC, start at 2.5–3 words per second: 25–30 words for 10 s, 38–45 for 15 s [Ours, from normal speaking pace]. Use about 2 only for beats with pauses, reactions or hands-on action. Published examples run slower because they are dialogue scenes with pauses. No source we read tested Muse's upper limit, so do not treat 2 as a cap. If a take sounds rushed, cut words; if it drags, add words or shorten the clip. Replace this range with our own test results.
 6. **Use time ranges for more than one beat.** One action and at most one line per range. Eight of nine timed cuts landed within a second of the request [Tested]. Times are guidance, not exact [Meta].
 7. **Hold a shot about 3 s or more when it matters.** Meta reports that very quick cuts are often skipped when following a rough 3D video. Applying this to text prompts is [Ours].
 8. **Give the speaker a task.** Hands doing something real beats posing with a product [Creator]. Describe contact, direction and end state: "she threads the strap through the ring and pulls it flat" [Tested].
@@ -59,11 +59,11 @@ A [12]-second vertical 9:16 front-camera phone video, one continuous shot, no cu
 
 [Light source]. [Two or three specific colours or materials]. Real skin texture, flyaway hair, clothes with wear. Slight hand shake; the camera follows a little late.
 
-[Language, accent]. One natural voice, relaxed, as if talking to a friend, with small breaths and uneven pace. Accurate lip sync. Live phone-mic sound: [sound 1], [sound 2]. Each quoted line is spoken once, in order.
+[Language, accent]. One natural voice, quick and conversational, as if talking to a friend, with short breaths and no long pauses. Accurate lip sync. Live phone-mic sound: [sound 1], [sound 2]. Each quoted line is spoken once, in order.
 
-0-3s: [Visible hook action]. [Name] says, "[hook, about 6 words]"
-3-8s: [Demonstration with hands]. [Name] says, "[about 10 words]"
-8-12s: [Result in view]. [Name] says, "[about 6 words]" Then [final wordless action].
+0-3s: [Visible hook action]. [Name] says, "[hook, about 8 words]"
+3-8s: [Demonstration with hands]. [Name] says, "[about 14 words]"
+8-12s: [Result in view]. [Name] says, "[about 9 words]" Then [final wordless action].
 
 No music, no captions, no logos.
 ```
@@ -112,7 +112,7 @@ Same blocks, with these changes:
 
 ## Check before handing over a prompt
 
-- [ ] Spoken words fit the length at about 2 per second
+- [ ] Spoken words suit the length: 2.5–3 per second for talking UGC, about 2 for action or pauses
 - [ ] First range opens on a visible action, not a greeting
 - [ ] One action and at most one line per range
 - [ ] Every line has a named speaker and appears once
