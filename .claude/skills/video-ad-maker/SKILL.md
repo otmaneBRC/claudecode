@@ -35,6 +35,10 @@ Follow `references/script.md`. Write at least five different hooks privately, ch
 
 ### 4. Build the prompts
 
+The user's fixed rule:
+- **UGC = one prompt for the whole ad, with the voice inside it.** Never split it into scenes, and never send the voice to ElevenLabs.
+- **Every other type = separate 4 s clips, one prompt each.** A 4 s clip holds two quick scenes or one scene that deserves it. The voice comes from ElevenLabs.
+
 **UGC: one prompt.** Default 15 s; up to 20 s if the script earns it. The person speaks inside Muse, so there is no ElevenLabs script. Put every spoken line in quotes, once, against its time range. Change the angle, framing or action every 2–3 s so it does not feel like one long talking head. Captions and music come later in the edit.
 
 **Everything else: one prompt per scene.** Most scenes last about 2 s on screen; give 3–4 s to those that deserve it (hook, demonstration, payoff, reaction). Muse makes at least 4 s, so pair two simple 2 s scenes in one 4 s prompt with a transition between them, and give busy scenes their own 4 s. Title pairs "Scenes 4 + 5". Real screenshots need no prompt. Follow `production.md`.

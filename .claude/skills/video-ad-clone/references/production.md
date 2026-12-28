@@ -31,7 +31,7 @@ Decide each scene's type before writing prompts. Aim to generate about half as m
 **Pair rules**
 - Each half has one simple action, readable in under 2 s, already moving when it starts.
 - Write the transition as one movement across the cut (see muse-video-2.md). Put the cut at 2 s.
-- A pair leaves almost no spare footage. If either half needs room, use 5–6 s.
+- A pair leaves almost no spare footage. If either half needs room, give each its own 4 s clip.
 - Never pair the hook or the payoff. If one half fails, both are paid for again.
 - Two-second shots are fast for Muse, so test one pair before making the rest.
 

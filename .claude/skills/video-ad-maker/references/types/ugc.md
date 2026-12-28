@@ -59,7 +59,7 @@
 - **Digital product:** no readable pages. Show finished objects, and add the real page in the edit under a hands shot.
 - Quote each line once. Say who speaks over hands-only shots: the voice continues.
 - Counting fingers can go wrong. Ask for one clear hand shape per shot, and check it.
-- Beyond 20 s Muse follows less reliably. Make two clips and join them.
+- Stay within 20 s, so it is always one prompt. If the script is longer, cut words.
 
 ## Ideas (seen once)
 - Speak the user's inner thought as a quote (01).
