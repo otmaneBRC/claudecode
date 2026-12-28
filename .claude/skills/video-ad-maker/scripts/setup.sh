@@ -1,0 +1,1 @@
+../../video-ad-clone/scripts/setup.sh
