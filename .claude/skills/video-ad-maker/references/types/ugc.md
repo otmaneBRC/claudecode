@@ -1,34 +1,78 @@
 # UGC: a person talks to camera
 
-**Training level:** 0 ads studied. Starter version, from our Muse research.
+**Training level:** 2 ads studied, from 2 brands (called winners by the user, no numbers given). Early but usable. Only 01 is a person really speaking on camera; 02 has a silent, acting person under a voiceover. Patterns below appear in both unless marked.
 **Deliver:** one Muse prompt, 15–20 s, 9:16, speech inside.
-**Best when:** the buyer needs to trust a person or see a genuine reaction.
+**Best when:** the buyer needs to trust a person, or see something tested or reacted to.
+**Length:** studied ads ran 27 s and 37 s. Ours are shorter, so keep **one test or three quick points**, never both. Default 18 s.
 
-## Structure
-| Part | 15 s | 20 s | Job |
-|---|---|---|---|
-| Hook | 0–2 | 0–3 | Already moving and talking, with something to look at in hand |
-| Why it matters | 2–5 | 3–7 | The moment the viewer recognises |
-| Show it | 5–11 | 7–15 | The product or its result doing the convincing, in 2–3 different shots |
-| Ask | 11–15 | 15–20 | Result in hand, one clear action |
+## Choose the script model first
 
-## Script
-45–52 words for 15 s, 60–70 for 20 s. One short phrase per shot, voice running across the cuts. Presenter or demonstrator, not an invented customer.
+**A. The test** (study 01). When a difference can be shown with hands.
 
-## Pictures and pace
-- Phone selfie look, real room, daylight, small imperfections. Hands always busy.
-- New angle, framing or action every 2–3 s: selfie, hands close, over the shoulder, selfie from another side.
-- Two or three filmed transitions that belong to the product, such as covering the lens with it.
-- Start from the 15 s template in muse-video-2.md. For 20 s, add one more shot to "show it".
-- Attach a face image and a product image when there is one. Same words without an image give a different person each time.
-- For a digital product, do not have Muse invent the page. Show the finished object or a blank-looking tablet angled away, and add the real screen in the edit.
+| Seconds of 18 | Job of the lines |
+|---|---|
+| 0–2.5 | Tease them about the result they are not getting, while already doing something odd |
+| 2.5–5 | The usual thing they do is the reason |
+| 5–8 | The usual way, tested |
+| 8–11 | Our way, same test, same sentence shape |
+| 11–14 | Why that matters, in everyday words |
+| 14–18 | "If you're doing this, these are…" + one fact + below |
+
+**B. The fake complaint** (study 02). When the product is pleasing, generous or fun, and there is no clear test.
+
+| Seconds of 18 | Job of the lines |
+|---|---|
+| 0–3 | A warning or regret that the picture contradicts |
+| 3–8 | "Problem" one is really range or value; three concrete things |
+| 8–11.5 | "Problem" two removes the main fear |
+| 11.5–14 | "Problem" three is the feeling or the funny result |
+| 14–18 | "If you still want it": name, link, close the joke |
+
+## Script patterns
+- **The first line pokes.** Slightly negative, playful, aimed at the viewer or product. It must be warm in the face and turned round within about 5–9 s; within 4 s in ours.
+- **Picture and line disagree or puzzle** in the first second: sad face with a lovely thing, water poured on clothes.
+- **Repeated shape:** twin sentences (01), numbered points (02). Short ads stay clear this way.
+- **Plain words, said aloud in someone's voice:** a child's thought, an excuse people use.
+- **One plain fact at the offer**, not a feature tour.
+- **Ask is short, casual, pointing down.** Both add a small push. Use the joke for that; never invent stock limits.
+- **Pace:** 3.4 and 4.0 words per second. Write 3.5: 52 words for 15 s, 63 for 18 s, 70 for 20 s. Muse at 4.0 is untested. If it comes out slow, tighten in the edit.
+
+## Truth
+"I regret buying" and "I wasted money" need a real buyer. For an AI presenter, turn it to the viewer: "three reasons you'll regret this", "don't get these if…". The jokes must point to true things. Test A must show what really happens: Muse draws whatever is asked, so use it only for a difference that is real and known, and never as evidence.
+
+## Pictures
+- **Product or result in hand in the first frame**, action already under way. No hello.
+- **Range in view:** a pile, row or box near the person through the ad.
+- **One place, one outfit.** Change distance and action, not location.
+- **Far to show, close to tell** (01): sits back for the action, leans into the lens for the talking.
+- **Each spoken thing appears in hand on its word.**
+- **Fingers count the points** (02). Hold the hand beside the face, clear of the product.
+- **Face does the acting:** mock warning, raised brow, then a smile. Write the expression for each shot.
+- Shots: 3.3 s in 01, 1.6 s in 02. Use about 2–3.5 s; faces longer, objects shorter.
+- Both use only jump and hard cuts. The user wants engaging transitions: film one or two that belong to the product, such as the collar covering the lens, at the end of the hook or before the last reveal.
+- Captions in the edit: `clean`, low third, or white boxes with one bold key word (`pop`). Leave room for them.
+
+## Making it with Muse
+- One prompt with time ranges, from the template in muse-video-2.md. Six or seven shots for 18 s.
+- Real-phone look: phone propped at table height, warm room light, skin texture, a slightly messy table, natural hand movement.
+- Attach a face image and a product image when there is one. Without them, each try gives another person.
+- **Digital product:** no readable pages. Show finished objects, and add the real page in the edit under a hands shot.
+- Quote each line once. Say who speaks over hands-only shots: the voice continues.
+- Counting fingers can go wrong. Ask for one clear hand shape per shot, and check it.
 - Beyond 20 s Muse follows less reliably. Make two clips and join them.
 
-## Patterns (two or more ads)
-None yet.
 ## Ideas (seen once)
-None yet.
+- Speak the user's inner thought as a quote (01).
+- Give the wrong option its fair purpose before showing why it fails here (01).
+- Caption rewritten shorter than the voice (02).
+
+## Mistakes to avoid
+Polite openings. Features read at the camera with empty hands. A tease that turns into an insult. A third point that repeats the first. More than 70 words.
+
 ## Closest study for
-None yet.
+- Physical difference, parent or pet problem, wrong habit: 01
+- Craft, kit, bundle, gift, pleasing result: 02
+- Craft patterns sold as a download: 02, spoken on camera
+
 ## Results from our own ads
 None yet.

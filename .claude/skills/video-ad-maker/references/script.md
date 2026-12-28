@@ -25,6 +25,14 @@ Keep it if a stranger could guess who it is for on mute, it could not sell just 
 ## Body
 Each line gives a new reason to stay or to buy: show it, explain why it works, remove the doubt. Turn each feature into a moment: not "sorted by skill level" but "you just start with the easy ones". Bring in the product as the answer to something already felt.
 
+## Seen across the trained types
+Six ads, five brands (studies in `studies/`):
+- **Repeat a sentence shape** when making two or three points, and change only the picture. (mini-vsl-01, 02; ugc-01, 02)
+- **Name things, one picture per word.** Short lists of real objects, not adjectives. (broll 01, 02; mini-vsl-01; ugc-02)
+- **One small real-life moment** does more than a claim: the evening phone, the 11 p.m. search, the pulled lead. (broll 01, 02; mini-vsl-01, 02)
+- **Answer "I can't" or "it's a lot of work"** before the ask. (broll 01, 02; mini-vsl-01, 02)
+- **Offer it as "if you want…"** (broll-01, mini-vsl-02, ugc-01)
+
 ## Ask
 One action, easy to do, tied to what the hook promised.
 
