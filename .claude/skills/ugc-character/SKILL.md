@@ -68,7 +68,7 @@ The phone is propped at [table/chest] height: head to waist in frame, slightly o
 `generate_image` with `model: "soul_2"`, `aspect_ratio: "3:4"`, `quality: "2k"`, `count: 2`, `use_case: "ugc"`. Then wait with `jobs_wait`.
 
 - 3:4 gives the face more detail than 9:16. The Muse video is still 9:16.
-- No style by default. If the result looks too polished, try the style "Old smartphone" or "Digital camera" once: find it with `get_presets(source: "soul")` and pass its id as `style_id`.
+- Start with no style. Soul 2's own samples lean towards fashion models, which is why the prompt insists on an ordinary person and phone. If the result still looks like a fashion shoot, use the style "Old smartphone", whose sample looks most like a real phone picture: find it with `get_presets(source: "soul")` and pass its id as `style_id`.
 - Attach no reference image: it takes over from the prompt.
 - If the tool asks to choose between free generations and credits, pass that question to the user.
 - If a request times out, look for the job before sending it again. If it is refused by moderation, stop and tell the user.
@@ -125,4 +125,4 @@ Use the **same image file** with a new Muse prompt. Do not write the prompt agai
 
 ## What this is based on
 
-Read 28 December 2026: Higgsfield's Soul 2 settings and its own UGC character guide, and Meta's Muse guide through `muse-video-2.md`. **Changed on purpose:** Higgsfield asks for model-like people in their 20s and early 30s, a selfie at arm's length. We match the buyer's age, keep ordinary faces, and prop the phone so both hands are free. **Not tested yet:** this prompt, the two styles, and how well Muse keeps the face. After the first real results, write here what worked.
+Read 28 December 2026: Higgsfield's Soul 2 settings and its own UGC character guide, and Meta's Muse guide through `muse-video-2.md`. **Changed on purpose:** Higgsfield asks for model-like people in their 20s and early 30s, a selfie at arm's length. We match the buyer's age, keep ordinary faces, and prop the phone so both hands are free. **Not tested yet:** this prompt, the style, and how well Muse keeps the face. After the first real results, write here what worked.
