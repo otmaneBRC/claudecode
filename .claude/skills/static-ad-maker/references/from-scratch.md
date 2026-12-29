@@ -8,6 +8,7 @@ Default: **3 statics**, each a different message and picture inside one brand lo
 
 What works changes, and each niche is different. Do this before choosing anything. Keep it to roughly six to ten lookups, run together where possible, and stop when the same answers repeat.
 
+0. **The brand's own winners.** `winners.md` and the results in the brand file come before any outside study. If there are winners, one or two of the three statics build on them.
 1. **What is live in this niche.** Search for three to five competitors and their current static ads. Look for ads running 90+ days and brands running many versions of one image: both mean someone keeps paying. In the Meta Ad Library, the "Memes" media filter shows designed statics and "Images" shows plain photos.
 2. **What is working on Meta now.** Search for static ad studies and benchmarks from the last six months. Compare with the table below and use the newer one if they differ.
 3. **How buyers talk.** Reviews, Reddit, Facebook groups, comments, Amazon and Etsy reviews of similar products. Collect 5 to 10 exact sentences about the problem, failed attempts and what they wanted.
@@ -45,7 +46,7 @@ Median days live by layout, 932 live Meta statics, October 2026 ([AdMakeAI](http
 
 ## 3. Find the idea
 
-First settle the message with `message.md`. Then ask: **what single picture makes that message obvious with the words covered?** Try at least five of these and keep the clearest:
+First settle the message with `message.md`. The strongest picture found so far is simple: **the finished result, large, close and beautiful.** Start there. For anything else, ask: **what single picture makes that message obvious with the words covered?** Try at least five of these and keep the clearest:
 
 - **The failure next to the fix.** The tangled collar beside the finished one.
 - **The exact moment.** A hand gripping a car door to stand up.
@@ -70,11 +71,11 @@ Choose the plainest one that works. Reject it if it is a trick or a costume (see
 | A digital product | Printed pages or screen beside the finished result |
 | One brutal, clear sentence | Text only |
 
-A batch of three: one plain leader (product + headline), one comparison, one proof. Different messages and pictures, one brand look.
+A batch of three: one leader built on a winning pattern, one from a different pattern or a proof, one native post. Different messages and pictures, one brand look.
 
 ## 5. Blueprints
 
-All share one frame, so the batch reads as one brand: **logo and headline on the brand background, top 29%. Picture 62%. Brand strip 9%.** Only the picture area changes.
+First look at the nine patterns in `winners.md`. They have run and the user picked them. The ones below fill the gaps. All share one default frame, so the batch reads as one brand: **logo and headline on the brand background, top 29%. Picture 62%. Brand strip 9%.** Only the picture area changes.
 
 - **Product + headline.** The finished product or result fills the picture area, slightly off center.
 - **Compare.** Two equal photos with a thin gap: left the old way, right the result. One 2 or 3 word label on each.
@@ -84,7 +85,7 @@ All share one frame, so the batch reads as one brand: **logo and headline on the
 - **Now vs later.** Two objects or price tags side by side, one number each.
 - **Three reasons.** Product on one half of the picture area, three lines of 3 or 4 words on the other.
 - **Number.** The headline is the number and what it counts. The picture shows it being true.
-- **Text only.** Headline of 4 to 8 words on the brand background, half the image empty, logo and strip in place.
+- **Text only.** Headline of 4 to 9 words on the brand background, half the image empty, logo and strip in place.
 
 ## 6. The prompt
 

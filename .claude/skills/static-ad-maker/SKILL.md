@@ -1,6 +1,6 @@
 ---
 name: static-ad-maker
-description: Create finished static ad content for Meta (Facebook and Instagram), either from a template or inspiration image, or from scratch with no template by researching what works right now and inventing the idea and design. For every static it writes the on-image copy, one ready-to-paste ChatGPT image prompt, 3 primary texts, 3 headlines and 1 description. Also reviews generated statics and writes the exact fix prompt. Use whenever the user wants static ads, image ads, statics, static concepts or ad creatives, sends an ad template, design or swipe, asks for a ChatGPT prompt for an ad design, or wants primary texts and headlines for an image ad, even if they only say "make me statics for this product" and give nothing else. It writes prompts and copy only and never generates images. For video ads use video-ad-maker or video-ad-clone.
+description: Create finished static ad content for Meta (Facebook and Instagram), either from a template or inspiration image, or from scratch with no template by researching what works right now and inventing the idea and design. For every static it writes the on-image copy, one ready-to-paste ChatGPT image prompt, 3 primary texts, 3 headlines and 1 description. Also reviews generated statics, writes the exact fix prompt, and studies winning statics the user sends so the next ones follow them. Use whenever the user wants static ads, image ads, statics, static concepts or ad creatives, sends an ad template, design or swipe, asks for a ChatGPT prompt for an ad design, or wants primary texts and headlines for an image ad, even if they only say "make me statics for this product" and give nothing else. It writes prompts and copy only and never generates images. For video ads use video-ad-maker or video-ad-clone.
 ---
 
 # Static ad maker
@@ -40,6 +40,8 @@ Ask only for what is missing and cannot be found, in one short message. Only the
 
 ## 2. The design source
 
+**Winners first:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and suggest attaching that winner in ChatGPT as the layout.
+
 **From scratch:** do the research, idea and style steps in `references/from-scratch.md`, then continue with step 3. Its blueprint gives you the text slots.
 
 **With templates:** read each one.
@@ -61,9 +63,9 @@ If the template's style cannot carry this message, keep the layout and change th
 Read `references/message.md` in full. Write at least eight different image messages across different levers (failed solution, specific moment, desire, number, price comparison and so on). Throw out anything vague. Keep the one that is clearest to a stranger **and** hits hardest.
 
 Then fill the design's slots:
-- **The headline: 3 to 8 words.** The problem, the desire or the promise, whichever hits hardest.
+- **The headline: 4 to 9 words,** or two short beats up to 12. The desire, the problem or the promise, whichever hits hardest. Check it against the page's main headline: the closer the promise, the better it returned in the user's account.
 - The picture and the bottom strip finish the message: who it is for and what the product is. The strip keeps the same words across the batch.
-- 20 words or fewer on the whole image.
+- 25 words or fewer on the whole image. Limits for reviews and native posts are in `references/look.md`.
 - Support points are outcomes in plain words, not features or ingredients.
 - Use fewer slots than the template has. A slot with nothing to say gets removed, not filled.
 
@@ -156,6 +158,7 @@ Shrink it to thumbnail size first, then zoom in. Run the look gate from `referen
 ## New rounds
 
 - **A loser:** do not make versions of it. Change the message, the style, or both.
+- **New winning ads from the user:** study them and add them as `references/winners.md` explains.
 - **A winner:** keep its message and try new styles, then keep its style and try new messages.
 - **"The audience is tired"** usually means the style is worn out. Try a new style before a new avatar.
 - **Fresh angles for the same avatar:** another pain, desire, failed solution or moment.

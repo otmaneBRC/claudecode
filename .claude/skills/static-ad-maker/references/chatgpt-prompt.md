@@ -8,11 +8,11 @@ Number them in upload order and drop what does not apply.
 
 1. **Brand sheet.** Always. Once one static is approved, attach that static too.
 2. **Photo.** The real product, result or person. For a digital product, a real page or screenshot.
-3. **Template,** only if the user gave one. Layout only.
+3. **Template:** the user's, or one of their own past winners (`winners.md`). Layout only.
 
 ## The prompt
 
-Fill every part, leave no brackets. The BRAND block is identical, word for word, in every prompt of the batch.
+Fill every part, leave no brackets. The BRAND block is identical, word for word, in every prompt of the batch. The layout below is the default. Change the zones to match the pattern or template you chose. For a native post, use the short prompt further down.
 
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
@@ -33,8 +33,8 @@ THE AD
 It is for [avatar in their situation]. In one second they must understand: [the one message].
 
 LAYOUT
-- Top 29% of the frame: logo, then the headline in two lines, centered, with clear space around it.
-- Middle 62%: the picture, edge to edge. [Labels: where.]
+- Top 29% of the frame: logo, then the headline in two or three lines, centered, with clear space around it.
+- Middle 62%: the picture, edge to edge. The product fills most of it. [Labels: where.]
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
@@ -51,9 +51,30 @@ RULES
 - Use only the text above and the logo. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
-- No glow, gradient haze or studio backdrop.
+- No glow or gradient haze. The product rests on a real surface with a real shadow.
+- No letters or engraving on the product, tags or props.
 - Keep text away from the edges and off the subject.
 - [One thing likely to go wrong in this design.]
+```
+
+## The native post prompt
+
+For a joke or story that should look like someone's own phone photo.
+
+```text
+Create a vertical 4:5 image that looks like an ordinary phone photo someone posted, with caption text added in the app.
+
+PHOTO
+A real photograph, unposed, no retouching. [Hand holding the finished product], [real place in use], [two objects from the craft], [pet or person partly cropped, looking at the product]. [Everyday light]. Taken on a phone from [the maker's own eye level]. Visible [skin lines, fabric weave, worn surface, one loose thread]. Nothing is arranged.
+
+CAPTION, exactly as written, once:
+"[line 1] / [line 2] / [line 3]"
+Bold white rounded sans serif, each line in its own black rounded box, tilted very slightly, about a fifth of the height, over a quiet part of the photo. It does not cover the product or a face.
+
+RULES
+- No logo, brand name, button, price or other words anywhere.
+- No app screen, icons, profile name, like buttons or phone frame.
+- No letters or engraving on the product.
 ```
 
 ## Choices

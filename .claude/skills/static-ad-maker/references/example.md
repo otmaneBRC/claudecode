@@ -1,10 +1,160 @@
 # What finished looks like
 
-Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1 and 3 belong to one batch: read their BRAND blocks and see that they are identical.
+Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1, 3 and 5 belong to one batch: their BRAND blocks are identical. Example 2 is the batch's native post, so it has none.
 
-## Example 1: digital product, failed-solution angle, template given
+## Example 1: built on a winning pattern (Collarly)
+
+**Given:** "make me a static for Collarly". No template.
+
+**Why this design:** the best returning static used pattern 1 in `winners.md`: a thought the buyer already has, then the first step, over a stack of finished collars. Reading order, headline size and picture are kept. The message changes from people who thought about selling to people who already sew.
+
+**Messages drafted, and why most lost**
+- "Turn your sewing into income" → promises income
+- "100 patterns for people who sew" → says what it is, gives no reason to want it
+- "Your fabric stash is a collar shop that hasn't opened yet" → clever, long, slow to read
+- **"You already sew. Make a collar you can sell." → who, first step, and the page's own promise in nine words. Kept.**
+
+**Score:** 19/20. **Look gate:** 7 of 7. 16 words on the image.
+
+## Static 1: You already sew
+**Concept:** For people who sew and wonder what to sell. A stack of finished collars shows the result, the second line gives them the first step.
+
+**On the image**
+- Headline: "You already sew. Make a collar you can sell."
+- Strip: "100 pet collar patterns, print at home"
+
+**Attach in ChatGPT:** 1. Collarly brand sheet  2. your winning ad with the five stacked collars
+
+**ChatGPT prompt**
+```text
+Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
+
+REFERENCES
+Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
+Image 2 is one of my past ads. Take its layout and its kind of photo: headline on top, a tall stack of finished collars in the middle, a strip at the bottom. Its wording, icons, name style and colors must not appear.
+
+BRAND
+Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
+Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
+Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Bottom strip: full width, navy, one line of white text.
+Calm, uncluttered, plenty of empty space.
+
+THE AD
+It is for people who sew at home and wonder what to sell. In one second they must understand: you can sew a pet collar good enough to sell.
+
+LAYOUT
+- Top 31% of the frame: logo, then the headline in three lines, centered, with clear space around it. "Make a collar you can sell." sits on a flat gold highlight.
+- Middle 60%: the picture. The stack of collars fills most of it.
+- Bottom 9%: the strip.
+The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
+
+PICTURE
+A real photograph, no retouching. Five finished fabric dog collars stacked loosely on a cream tabletop, each clearly different: coral floral, sage green webbing, natural woven cotton, mustard dotted cotton with a bow tie, navy herringbone. Brass and black side-release buckles. A small folded pile of matching fabric on the right, partly cropped. Soft daylight from the left with a clear shadow on the table. Visible cloth weave and slightly uneven hand stitching. Each collar is one continuous band with one buckle and one metal ring.
+
+TEXT ON THE IMAGE, exactly as written, each once:
+Headline: "You already sew. Make a collar you can sell."
+Strip: "100 pet collar patterns, print at home"
+
+RULES
+- Use only the text above and the logo. No other words, labels, buttons or small print.
+- Spell every word exactly as written.
+- No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
+- No glow or gradient haze. Everything rests on a real surface with a real shadow.
+- No letters or engraving on the collars or props.
+- Keep text away from the edges and off the subject.
+- The five collars are separate and do not melt into each other.
+```
+
+**Primary text 1: short punch**
+```text
+Your first sellable pet collar starts with one printed page.
+100 patterns. $17.99, one time.
+```
+
+**Primary text 2: the full case**
+```text
+You've sewn the gifts. The bags. The baby blankets.
+
+And someone always says, "You should sell these."
+
+Then you sit down to do it and get stuck on one question.
+
+Sell what?
+
+Start with a pet collar.
+
+It's small. It can use fabric you already own. And there's a style for every kind of pet owner: florals, bow ties, bandanas, holidays.
+
+Collarly gives you 100 patterns to print, organized by style and skill level. Pick an easy one first.
+
+Sarah M. made her first paracord collar the same weekend. It sold on Etsy within 3 days for $18.
+
+The pricing calculator helps you set your price. The selling templates help you write the listing.
+
+100 patterns.
+4 bonus tools.
+$17.99, one time.
+
+Choose your first collar today 👇
+```
+
+**Primary text 3: proof first**
+```text
+"It sold within 3 days on Etsy for $18. I know that doesn't sound like a lot but it genuinely made my week."
+Sarah M., verified order
+
+It was her first paracord collar. She made it the same weekend.
+
+What you get today:
+✅ 100 ready-to-print pet collar patterns
+✅ Fabric, bow tie, bandana, paracord and more
+✅ Pricing calculator and selling templates
+✅ Instant access
+
+$17.99, one time. Print your first pattern today.
+```
+
+**Headlines**
+1. 100 Collar Patterns, $17.99
+2. Stop Wondering What to Sell
+3. Your First Sellable Pet Collar
+
+**Description:** Print one tonight
+
+---
+
+## Example 2: native post (Collarly)
+
+Pattern 8 in `winners.md`: a joke only a maker gets, over a phone photo. No logo and no offer on the image, so primary text 1 must say what it is in its first line.
+
+**On the image:** "when you make ONE dog collar and now the whole dog park wants one 😂"
+
+**Attach in ChatGPT:** nothing, or your own phone photo of a collar in your hand.
+
+```text
+Create a vertical 4:5 image that looks like an ordinary phone photo someone posted, with caption text added in the app.
+
+PHOTO
+A real photograph, unposed, no retouching. An adult hand holds up one finished fabric dog collar, green cotton with small white daisies, black plastic buckle, one metal ring. Behind it a worn wooden sewing table with a strip of the same fabric, a spool of thread and the edge of an old sewing machine. At the lower right a scruffy tan terrier leans in, partly cropped, looking at the collar. Ordinary indoor daylight. Taken on a phone from the maker's own eye level, sitting down. Visible skin lines, cloth weave, scratched wood and one loose thread. Nothing is arranged.
+
+CAPTION, exactly as written, once, in three lines:
+"when you make ONE dog collar and now the whole dog park wants one 😂"
+Bold white rounded sans serif, each line in its own black rounded box, tilted very slightly, about a fifth of the height, over the upper part of the photo. It does not cover the collar or the dog.
+
+RULES
+- No logo, brand name, button, price or other words anywhere.
+- No app screen, icons, profile name, like buttons or phone frame.
+- No letters or engraving on the collar.
+```
+
+---
+
+## Example 3: failed-solution angle, template given
 
 **Given:** a competitor's two-panel comparison template; avatar: people who already craft and tried to learn pet collars from videos; angle: random videos leave you with a mess; offer: Collarly, 100 patterns plus 4 bonuses, $17.99 one time.
+
+Collarly's winners all lead with desire, so an angle like this comes second in a batch, never first.
 
 **Messages drafted, and why most lost**
 - "Turn your craft into income" → vague, and promises income
@@ -17,7 +167,7 @@ Match the standard. Never reuse the sentences. Facts were on the product page in
 
 ---
 
-## Static 1: Went wrong again
+### Static: Went wrong again
 **Concept:** For makers whose collar attempts keep failing. A frayed collar beside a clean one tells the story before anyone reads.
 
 **On the image**
@@ -67,7 +217,7 @@ RULES
 - Use only the text above and the logo. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
-- No glow, gradient haze or studio backdrop.
+- No glow or gradient haze.
 - Keep text away from the edges and off the subject.
 - Do not add a red X, a tick or an arrow. The two photos make the point.
 ```
@@ -127,7 +277,7 @@ $17.99, one time. Print your first pattern today.
 
 **Why it works:** the image shows the failed attempt, text 1 gives the outcome and price, text 2 explains why they failed, text 3 lets a customer say it. Same angle, four different reasons to click.
 
-## Example 2: physical product, sensitive topic (made-up product and facts)
+## Example 4: physical product, sensitive topic (made-up product and facts)
 
 **Given:** a demonstration template with arrows; avatar: adult children of older parents; angle: standing up out of the car; offer: a car door handle, $24.
 
@@ -148,7 +298,7 @@ Description: "Fits in the glovebox"
 
 ---
 
-## Example 3: from scratch, no template (Collarly)
+## Example 5: from scratch, no template (Collarly)
 
 **Given:** "make me a static for Collarly". Nothing else.
 
@@ -197,11 +347,11 @@ RULES
 - Use only the text above and the logo. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
-- No glow, gradient haze or studio backdrop.
+- No glow or gradient haze.
 - Keep text away from the edges and off the subject.
 - No star rating and no picture of the customer.
 ```
 
 **If there is no photo at all,** remove the Image 2 line and use this for PICTURE: "A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, a small pair of scissors and one cut cord end beside it. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring."
 
-The primary texts, headlines and description follow as in Example 1, but built on the sale, not on the failed videos.
+The primary texts, headlines and description follow as in Example 3, but built on the sale, not on the failed videos.

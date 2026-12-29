@@ -25,9 +25,12 @@ There is no single proven static. Loud, obvious ads win, and so do ads that look
 | 19 | Case study timeline | One real customer has a story | Real dates or steps from that customer |
 | 20 | Social proof number | Sales or rating are strong | "2,000+ sold" big, product, one promise |
 | 21 | Handwritten note or sign | A blunt line needs to feel human | Only with a real photo of a real note. Generated ones look staged |
+| 23 | Stack or range of finished results | The buyer wants to make or own several | 3 to 5 clearly different ones, large, one headline |
+| 24 | Question, then answer | They are asking it right now | A plain search bar or card, then 3 to 5 big words |
+| 25 | Native phone photo + caption | A joke or feeling only this buyer gets | Phone photo, caption boxes, no logo |
 | 22 | Text only | The line is strong enough alone | 4 to 8 words on the brand background, half the image empty, logo and strip |
 
-**Start with these.** They stay clear, on brand and believable: 2, 5, 16, 1, 3. Use 7, 9, 13, 15 when the message needs them. 17, 18, 21 only with real material. Skip comics, posters, embroidery and other costumes.
+**Start with these.** They stay clear, on brand and believable: 23, 2, 24, 25, 16, 5, 1, 3. The first four come from the user's own winners (`winners.md`). Use 7, 9, 13, 15 when the message needs them. 17, 18, 21 only with real material. A handwritten typeface laid over a photo is fine; a generated paper note is not. Skip comics, posters, embroidery and other costumes.
 
 ## What large data says about styles
 

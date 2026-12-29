@@ -1,14 +1,18 @@
 # The look
 
-The user rejected the first batch of 15 statics made with this skill. Three reasons, and each one is now a rule: **no consistent branding, text too big and unclear for fast scrolling, pictures that look AI-made.** Nothing leaves without passing all three.
+The user rejected the first batch of 15 statics made with this skill. Three reasons, and each one is now a rule: **no consistent branding, text too big and unclear for fast scrolling, pictures that look AI-made.** Nothing leaves without passing all three. The user then sent nine winners (`winners.md`), and the limits below were adjusted to fit them.
 
 ## 1. One brand, every time
 
 Someone who sees three of these ads in a week should feel it is the same company. Messages, pictures and layouts change. The brand never does.
 
-**Fixed in every static of a brand:** two main colors, one accent, one background, one headline type style, one text type style, the real logo in the same place at the same size, the same bottom strip, the same kind of photo.
+**Fixed in every static of a brand:** the real logo, one headline type style, one text type style, the same wording for what the product is, the same kind of product photo.
+
+**Fixed inside one batch:** one color set from the brand file: background, text color, one accent, strip.
 
 **Changes from ad to ad:** the message, the picture, which layout.
+
+**Native posts** (a phone photo with caption boxes) are the one exception: no logo, strip or brand type, because looking like a friend's post is the point. The product in the photo still matches the brand's. One per batch of three at most.
 
 How to lock it:
 1. Read the **Look** section in `references/brands/<brand>.md`. If it is missing, take the colors, fonts, logo and photo style from the product page and the product's own covers, write them there, and tell the user in one line what you locked.
@@ -18,20 +22,21 @@ How to lock it:
 
 A template never overrides the brand. Take its layout. Its colors, fonts and mood stay behind.
 
-Never pick a color because it "pops". Yellow, pink, purple, red and green backgrounds across one batch is what went wrong.
+Never pick a color because it "pops". Winners do use sage, pink or lilac, but the color is taken from the product in the photo and everything else repeats it. Ten unrelated bright backgrounds in one batch is what went wrong. When the user wants a new color, take it from the product, keep the logo and type, and use it for the whole batch.
 
 ## 2. Clear while scrolling
 
 The person sees it small, moving, for about a second. Big text is not the same as clear text. Too much big text is a wall.
 
-- **Main headline: 3 to 8 words, two lines at most.** Aim for 5 or 6.
-- **Whole image: 20 words or fewer,** logo aside. A review may reach 30. A comparison table: 3 rows, 4 words a row.
+- **Main headline: 4 to 9 words, in 2 or 3 lines,** about a fifth of the height. Two short beats may reach 12 words when the second beat is highlighted: "You've thought about it. Make your first one."
+- **Whole image: 25 words or fewer,** logo aside. A review may reach 30. A comparison table: 3 rows, 4 words a row. A native story post may reach 55 in small boxes, if the first box works alone.
 - **Text takes about a third of the image, the picture at least half.** Text never fills the frame.
 - **Three sizes only:** headline, one supporting line, small label. The headline is about twice the supporting line.
 - **Sentence case.** Capitals from edge to edge are slower to read and look like shouting.
 - **One accent:** one or two words underlined or highlighted. Not a different color per line.
 - **Empty space** around the headline and near all edges.
-- **One picture, one idea.** Not a headline, a dog, five products, four labels and a button.
+- **One picture, one idea.** A stack of five collars is one idea. A headline, a dog, five products, four labels and a button are not.
+- **The finished result fills a third to half of the image.**
 - **The avatar callout is not a fixed opening.** Fifteen ads starting "DOG MOMS WHO SEW:" waste the four best words and look the same. Put the person in the picture, in the problem ("Homemade collar went wrong again?"), or in the strip.
 - The strip says what the product is, in 4 to 8 words, the same words on every static of the batch.
 
@@ -45,8 +50,8 @@ In order of preference:
 3. **A generated photo,** kept simple enough to believe.
 
 For a generated photo, describe **how it was taken**, not how good it should look:
-- Ordinary place, ordinary light: a kitchen table by a window, not a studio.
-- One subject, a little off center, partly cropped, doing something.
+- Ordinary place, ordinary light: a kitchen table by a window. A plain colored surface also works if the product really sits on it, in sunlight, with a clear shadow.
+- One subject, a little off center, partly cropped. An open hand holding the finished thing is the most reliable. A pet wears the product and looks to the side, or leans into the frame half cropped.
 - Named real materials: worn wood, creased cotton, a loose thread, brushed metal, fur lying over the collar.
 - One camera: "a phone photo from standing height". Do not mix phone, film and studio.
 - Small flaws: a wrinkle, uneven stitches, a crumb, soft shadow.
@@ -58,7 +63,8 @@ For a generated photo, describe **how it was taken**, not how good it should loo
 - Pets peeking over edges, holding things, or posing as humans
 - Letters or numbers built from products, text embroidered, engraved or stitched into objects
 - Comic strips, retro posters, cartoon women, fake magazine covers
-- Rows of identical products with different prints
+- Rows of identical products with different prints. A loose stack of clearly different ones is fine
+- Engraved tags and small printed pages: they come out as nonsense letters. Ask for plain metal, and pages turned away or blurred
 - Fake market stalls, fake screens with fake videos
 - A hand doing something fine: threading, sewing through a machine foot, buckling
 - Glow, haze, floating icons, sparkles
@@ -71,9 +77,9 @@ A clever visual idea is worth nothing if the first thought is "AI". The plain ph
 
 Answer yes to all, or redo the design:
 1. Would it sit next to the brand's page and the other statics as one family?
-2. Real logo, right place, right size?
-3. Headline 8 words or fewer, two lines or fewer?
-4. Picture at least half, text about a third?
+2. Real logo, unchanged? (Native posts: none.)
+3. Headline within the limits, and clearly the first thing read?
+4. Picture at least half, finished result a third or more, text about a third?
 5. Readable and understood at 130 pixels wide?
 6. Could someone believe a person took this photo?
 7. Is there anything to remove? Remove it, then ask again.

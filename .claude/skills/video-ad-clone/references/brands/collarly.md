@@ -30,10 +30,14 @@ Checked 28 December 2026 against the live product page, the brand's stored profi
 
 Taken from the live page and the product's own covers, 29 December 2026.
 
-- **Colors:** navy #09264c (headlines, strip), gold #e6a31c (one accent), cream #fbeed2 (background), white (text on navy). No other backgrounds.
+- **House colors:** navy #09264c (headlines), gold #e6a31c (highlight behind one line, or the strip), background cream #fbeed2 or pale sage #d4e2d0, white (text on navy). The best returning static used sage, navy and gold, so this is also the safest set. Choose cream or sage once per batch.
+- **Second set, softer:** warm beige #ecdfcf, dark green #1f3a2a text, dusty rose #a8504f accent, for boutique and floral collars.
+- **Collar-matched set:** one background color taken from the collar's own fabric, such as pink with red gingham or lilac with purple florals. One whole batch at a time.
+- **Collars in pictures:** finished, close up, floral, gingham, dotted or herringbone cotton, brass or black buckle, sometimes a bow tie. These are what the winners show.
 - **Headline type:** bold high-contrast serif in sentence case, as on the pattern covers. **Other text:** clean semibold sans serif (the site uses Inter).
 - **Logo:** navy word "Collarly" whose C is a gold collar with a buckle. Top center, about 28% of the width. Files: `collarly-logo.png`, `collarly-sheet.png`, in the static-ad-maker skill's `references/brands/`.
-- **Strip on every static:** "100 pet collar patterns, print at home".
+- **Winning statics:** nine are broken down in the static-ad-maker skill's `references/winners.md`. All lead with the finished collar and a desire.
+- **Strip on every static, except native posts:** "100 pet collar patterns, print at home".
 - **Photos:** a finished collar close up, natural light, wood, marble or linen. Page photos: https://vantixvault.com/products/Collarly/after.webp (finished), before.webp (failed), inspiration1.webp (puppy in a bow tie collar). Real phone photos from the user are better.
 - **User's feedback, 29 December 2026,** on 15 statics: no consistent branding, some text too big and unclear for fast scrolling, some pictures look AI-generated. Those ads used a different color set each time, headlines up to 15 words in capitals, "DOG MOMS WHO SEW" on nearly every one, cartoons, embroidery, letters made of collars and studio dogs on flat colors.
-- **Claims to confirm:** those ads also said "3D step by step videos", "all sizes included" and "4 selling tools". The live page on that date did not mention 3D or videos. Do not use them until the page or the user confirms.
+- **Claims to confirm:** those ads also said "3D step by step videos", "all sizes included" and "4 selling tools". A winning static also says "video tutorials". The live page on that date did not mention 3D or videos. Do not use them until the page or the user confirms.

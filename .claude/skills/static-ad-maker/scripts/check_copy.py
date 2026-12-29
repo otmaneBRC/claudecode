@@ -4,7 +4,7 @@
 Usage: python3 check_copy.py ad.json   (one ad object, or a list of them)
 {"name": "...", "image": ["main", "second"], "primary": ["", "", ""],
  "headlines": ["", "", ""], "description": "", "prompt": "optional", "style": "optional"}
-The first item of "image" is the headline on the image. style "review" or "table" allows 30 words.
+The first item of "image" is the headline on the image. Limits: 25 words, "style": "review" or "table" 30, "native" 55 (phone photo with captions).
 FIX = change it. LOOK = judge it. Exit code 1 if anything needs fixing.
 """
 import json, re, sys
@@ -62,17 +62,20 @@ def check(ad):
     if len(desc) > 30: fix(f"description is {len(desc)} characters, aim for about 25")
     words = sum(len(x.split()) for x in image)
     print(f"  words on image: {words}")
-    limit = 30 if ad.get("style") in ("review", "table") else 20
+    style = ad.get("style")
+    limit = {"review": 30, "table": 30, "native": 55}.get(style, 25)
     if words > limit: fix(f"{words} words on the image, max {limit}")
     if image:
         w = len(image[0].split())
-        if w > 8: fix(f"image headline has {w} words, max 8")
+        two_beats = len(re.findall(r"[.?!](?:\s|$)", image[0])) > 1
+        most = 16 if style == "native" else 12 if two_beats else 9
+        if w > most: fix(f"image headline has {w} words, max {most}")
         if image[0].isupper(): fix("image headline is all capitals, use sentence case")
     prompt = ad.get("prompt", "")
     if prompt:
         for v in FAKE:
             if re.search(r"\b" + re.escape(v) + r"\b", prompt, re.I): fix(f"prompt says '{v}', which pushes towards the AI look")
-        if not brand_block(prompt): fix("prompt has no BRAND block")
+        if style != "native" and not brand_block(prompt): fix("prompt has no BRAND block")
         if re.search(r"\[[^\]]+\]", prompt): fix("unfilled bracket in the prompt")
         for x in image:
             if x not in prompt: fix(f"prompt does not contain the exact text: {x!r}")
@@ -94,7 +97,7 @@ def main():
         print("\n".join("  " + r for r in res) or "  All good")
         bad |= any(r.startswith("FIX") for r in res)
     ads = data if isinstance(data, list) else [data]
-    blocks = {brand_block(a["prompt"]) for a in ads if a.get("prompt")}
+    blocks = {brand_block(a["prompt"]) for a in ads if a.get("prompt") and a.get("style") != "native"}
     if len(blocks) > 1:
         print("\nFIX   the BRAND block is not the same in every prompt"); bad = True
     heads = [a["image"][0].lower().split()[:3] for a in ads if a.get("image")]

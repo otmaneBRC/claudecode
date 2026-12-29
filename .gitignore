@@ -2,3 +2,6 @@
 # Ad projects and training videos stay private (this repository is public)
 video-ads/
 training-videos/
+
+# Which ads won stays private
+.claude/skills/static-ad-maker/references/brands/*-winners.jpg
