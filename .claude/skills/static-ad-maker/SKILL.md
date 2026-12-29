@@ -32,6 +32,8 @@ Take what the user gave. Find the rest yourself: `references/brands/<brand>.md`,
 - **Avatar:** the narrowest true version: job, situation, what they already tried, the words they use.
 - **Angle:** the one pain or desire. Test it: *how would this product actually solve that?* If the answer is weak, say so and offer the nearest angle that holds.
 - **Offer:** exact price, what is included, discount, bonuses, guarantee.
+- **Look:** colors, type, logo, photo style, from the brand file or the product page. Lock them now, following `references/look.md`.
+- **Photos:** what real pictures the user has. Ask for them if there are none; they are the best cure for the AI look.
 - **Proof:** units sold, rating, real reviews word for word. Never lend one product's proof to another.
 
 Ask only for what is missing and cannot be found, in one short message. Only the product and the offer are essential. No template means from scratch. No avatar or angle means choose the strongest one supported by the research and the brand's own results, and say which. For a new brand, save the facts to its brand file with their source.
@@ -47,7 +49,7 @@ Look at the image itself before writing. Note in your working:
 - **Style** (match it to `references/styles.md`) and **the job it does**: how it makes a stranger understand in one second.
 - **Every text slot**, top to bottom: its role, position, rough word count, and which one is biggest.
 - **Visual slots:** product, person, scene, arrows, badges, buttons, table rows.
-- **Look:** background, colors, type style, spacing, shape.
+- **Spacing and shape.** Its colors and fonts are not yours to take: the brand's own look stays.
 - **What is weak:** a vague line, tiny text, a logo doing the selling. Fix it in yours.
 
 Take the layout and the way it communicates. Leave behind the competitor's name, logo, photos, sentences and claims.
@@ -59,12 +61,15 @@ If the template's style cannot carry this message, keep the layout and change th
 Read `references/message.md` in full. Write at least eight different image messages across different levers (failed solution, specific moment, desire, number, price comparison and so on). Throw out anything vague. Keep the one that is clearest to a stranger **and** hits hardest.
 
 Then fill the design's slots:
-- The biggest text is the avatar or problem callout, or the promise.
-- The second line completes it: whichever of callout and promise is missing.
+- **The headline: 3 to 8 words.** The problem, the desire or the promise, whichever hits hardest.
+- The picture and the bottom strip finish the message: who it is for and what the product is. The strip keeps the same words across the batch.
+- 20 words or fewer on the whole image.
 - Support points are outcomes in plain words, not features or ingredients.
-- Keep the slot's word count. Fewer words is fine. An extra slot with nothing to say gets removed, not filled.
+- Use fewer slots than the template has. A slot with nothing to say gets removed, not filled.
 
-**Several statics:** each needs a different message or a different style, best both. Never the same line on a new background. Three to five are enough for a launch.
+**Several statics:** each needs a different message and a different picture, inside **one brand look**. Never the same line on a new background, and never a new color scheme to look different. Three to five are enough for a launch. If the user asks for more, make the first three, get the look approved, then do the rest.
+
+Plain usually beats clever. If an idea needs a trick to work (a dog writing a letter, words stitched into cloth), drop it.
 
 ## 4. Score it before going further
 
@@ -75,7 +80,7 @@ Give 0, 1 or 2 for each. Pass is **17 of 20**, with no zero.
 3. The promise is there and plain
 4. Every word is specific: no "better", "easier", "solution", "journey"
 5. A 12-year-old would understand it
-6. The message is the biggest thing and reads on a phone thumbnail
+6. The headline and picture read together on a phone thumbnail
 7. It speaks to someone who knows the problem but not the brand
 8. The pain or desire is strong enough to stop for
 9. The product clearly solves exactly that
@@ -84,6 +89,8 @@ Give 0, 1 or 2 for each. Pass is **17 of 20**, with no zero.
 **Stop and rewrite, whatever the score, if:** a claim is not on the product page or from the user; it is only a discount or holiday sale; it needs the viewer to know the brand; a review, customer, expert, badge, result or before/after is made up.
 
 Do not deliver a failing ad with a warning. Rewrite it.
+
+**Then the look gate.** Read `references/look.md` in full and answer its seven questions. One "no" means redo the design: on brand, clear in a second, believable as a real photo. The user rejected a whole batch for exactly these three.
 
 ## 5. Write the ad copy
 
@@ -103,7 +110,7 @@ If code cannot run here, count carefully by hand.
 
 ## 6. Write the ChatGPT prompt
 
-Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. With a template, it says plainly that the uploaded template is the reference for layout and style and that everything in it belonging to the other brand is replaced. From scratch, it describes the whole design and mentions no template. Either way it quotes every word that appears on the image.
+Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. With a template, it says plainly that the uploaded template is the reference for layout and style and that everything in it belonging to the other brand is replaced. From scratch, it describes the whole design and mentions no template. Either way it carries the brand block, unchanged across the batch, and quotes every word that appears on the image. Then put all the prompts of the batch in the same `ad.json` and run the check again: it catches long headlines, crowded images, brand blocks that differ and words that cause the AI look.
 
 ## 7. Deliver
 
@@ -118,7 +125,7 @@ From scratch, start with up to three lines on what the research showed, with lin
 - Second: "..."
 - [other slots]
 
-**Attach in ChatGPT:** [1. your template  2. product photo or screenshot. From scratch: the product photo or screenshot only]
+**Attach in ChatGPT:** 1. brand sheet  2. [which photo]  [3. your template, if given]
 
 **ChatGPT prompt**
 [code block]
@@ -136,13 +143,15 @@ From scratch, start with up to three lines on what the research showed, with lin
 **Description:** ...
 ```
 
+Send the brand sheet file along with the first batch. Tell the user to make static 1 first, and once it looks right, attach it to the others too.
+
 After the last static, add only what the user must act on: a claim to confirm, a missing photo, which one to launch first and why. Ask them to send the images back for a check.
 
 `references/example.md` shows the standard of a finished ad. Match its quality, never its sentences.
 
 ## When the user sends a generated image back
 
-Zoom in. Compare every word with the approved copy, then check: product shape and label, faces and hands, size of the main message, contrast, leftover pieces of the template's brand, extra text. Say "ready" or list the faults, then give one fix prompt from `references/chatgpt-prompt.md`. Several rounds are normal.
+Shrink it to thumbnail size first, then zoom in. Run the look gate from `references/look.md`, honestly: brand, clarity, realism. Then compare every word with the approved copy and check product shape, logo, faces and hands, leftover pieces of the template's brand, extra text. With several images, put them side by side and judge whether they look like one brand. Say "ready" or list the faults, then give one fix prompt from `references/chatgpt-prompt.md`. Several rounds are normal.
 
 ## New rounds
 
@@ -151,4 +160,4 @@ Zoom in. Compare every word with the approved copy, then check: product shape an
 - **"The audience is tired"** usually means the style is worn out. Try a new style before a new avatar.
 - **Fresh angles for the same avatar:** another pain, desire, failed solution or moment.
 
-When the user shares results, save them with numbers and dates in the brand file. Their own results outrank all the research here.
+When the user says why they like or dislike a design, add it to the brand file's Look section so it is not repeated. When the user shares results, save them with numbers and dates in the brand file. Their own results outrank all the research here.

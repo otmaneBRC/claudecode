@@ -25,3 +25,15 @@ Checked 28 December 2026 against the live product page, the brand's stored profi
   - Linda K.: "I've tried making collars before from random YouTube videos and it was a mess every time. The patterns here are so much clearer. I made 4 collars over one weekend to give as gifts and my sister immediately asked me to make two more for her dogs. Might actually turn this into a side thing."
   - Jess R.: "The pricing calculator alone was worth it for me. I had no idea I was undercharging by almost $8 per collar. I used the seasonal calendar to plan ahead for Christmas — already have 11 orders lined up. Really glad I picked this up."
 - **Page also shows:** $32 crossed out against $17.99 (44% off), instant and lifetime access.
+
+## Look (for static ads)
+
+Taken from the live page and the product's own covers, 29 December 2026.
+
+- **Colors:** navy #09264c (headlines, strip), gold #e6a31c (one accent), cream #fbeed2 (background), white (text on navy). No other backgrounds.
+- **Headline type:** bold high-contrast serif in sentence case, as on the pattern covers. **Other text:** clean semibold sans serif (the site uses Inter).
+- **Logo:** navy word "Collarly" whose C is a gold collar with a buckle. Top center, about 28% of the width. Files: `collarly-logo.png`, `collarly-sheet.png`, in the static-ad-maker skill's `references/brands/`.
+- **Strip on every static:** "100 pet collar patterns, print at home".
+- **Photos:** a finished collar close up, natural light, wood, marble or linen. Page photos: https://vantixvault.com/products/Collarly/after.webp (finished), before.webp (failed), inspiration1.webp (puppy in a bow tie collar). Real phone photos from the user are better.
+- **User's feedback, 29 December 2026,** on 15 statics: no consistent branding, some text too big and unclear for fast scrolling, some pictures look AI-generated. Those ads used a different color set each time, headlines up to 15 words in capitals, "DOG MOMS WHO SEW" on nearly every one, cartoons, embroidery, letters made of collars and studio dogs on flat colors.
+- **Claims to confirm:** those ads also said "3D step by step videos", "all sizes included" and "4 selling tools". The live page on that date did not mention 3D or videos. Do not use them until the page or the user confirms.

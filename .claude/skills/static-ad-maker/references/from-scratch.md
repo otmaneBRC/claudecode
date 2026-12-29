@@ -2,7 +2,7 @@
 
 The user names the product, sometimes little more. You bring the research, the idea, the design and the words. Do not ask for a template and do not apologise for not having one.
 
-Default: **3 statics**, each a different style and a different message, unless the user gives a number.
+Default: **3 statics**, each a different message and picture inside one brand look (`look.md`), unless the user gives a number.
 
 ## 1. Research first, every time
 
@@ -39,7 +39,7 @@ Median days live by layout, 932 live Meta statics, October 2026 ([AdMakeAI](http
 | Phone photo with no text | 52 | Weakest. Add words |
 
 - The leaders share one thing: **one look tells you what is sold and why to buy it.**
-- Motion's data agrees that words on a simple image beat a pretty scene, but it saw letters and sticky notes get more spend than their share. The two disagree on content-style ads, so give them one slot in a batch, not all of them.
+- Motion's data agrees that words on a simple image beat a pretty scene, but it saw letters and sticky notes get more spend than their share. The two disagree on content-style ads. Generated notes and letters look staged, so use them only with real material.
 - Images do best with people who know the problem (15.7% reached Ad Radar's top tier) or know solutions exist (12.2%), and worst with people who do not (7.5%). ([Ad Radar](https://ad-radar.dev/blog/static-image-ads))
 - Do not fake a Facebook, Instagram or WhatsApp screen. Meta bans it. A notes app or a neutral text thread is fine.
 
@@ -51,12 +51,11 @@ First settle the message with `message.md`. Then ask: **what single picture make
 - **The exact moment.** A hand gripping a car door to stand up.
 - **The number made physical.** 11 order slips on a craft table, not "11 orders" in a circle.
 - **The cost in a pile.** Everything they already bought, beside the one thing.
-- **The object carries the message.** A handwritten sign on the box, a note on the fridge, a label on the jar.
 - **The product at the moment it works.** Not standing on a podium.
 - **The whole offer laid out.** Everything they get, seen from above.
 - **The buyer's own mess.** Their desk, drawer or notebook as it looks today.
 
-Reject it if it is a stock-photo smile, a person pointing at nothing, floating icons, a glowing gradient, or anything that could sell another product.
+Choose the plainest one that works. Reject it if it is a trick or a costume (see the list in `look.md`), a stock-photo smile, a person pointing at nothing, floating icons, a glowing gradient, or anything that could sell another product.
 
 ## 4. Pick the style
 
@@ -69,29 +68,28 @@ Reject it if it is a stock-photo smile, a person pointing at nothing, floating i
 | A change people can see | Before and after, drawn or real |
 | A product nobody has seen | Callouts with arrows |
 | A digital product | Printed pages or screen beside the finished result |
-| One brutal, clear sentence | Text only, handwritten sign, sticky note |
+| One brutal, clear sentence | Text only |
 
-A batch of three: one plain leader (product + headline or offer), one comparison or proof, one that looks unlike the others.
+A batch of three: one plain leader (product + headline), one comparison, one proof. Different messages and pictures, one brand look.
 
 ## 5. Blueprints
 
-Percentages are of the frame height at 4:5. Use them to describe the layout in the prompt, and change them to suit the idea.
+All share one frame, so the batch reads as one brand: **logo and headline on the brand background, top 29%. Picture 62%. Brand strip 9%.** Only the picture area changes.
 
-- **Product + headline.** Headline 30% on top, two lines, very heavy. Product 50%, large, slightly off center, plain warm background. Promise or price strip 12% at the bottom.
-- **Big offer.** Callout 15%. What you get, shown physically, 45%. Price huge, 20%, old price small only if real. One line of what is included.
-- **Callouts.** Headline 22%. Product in use in the center, 60%. Three or four thin arrows to 2 to 4 word labels, spread evenly, never over the product.
-- **X-out / us vs them.** Headline 25%. Two equal halves, dull on the left, bright on the right. Big red X, big green tick. One short label under each, or 4 rows with ticks and crosses.
-- **Review card.** Five stars only if that customer gave five. Quote 45% in large type, 12 to 25 words, the key phrase highlighted. Name and "verified order" small. Product at the bottom. No invented face.
-- **Before / after drawing.** Headline 25%. Two simple line drawings with one difference that matters, labels "Before" and "After", product between or below.
-- **Now vs later.** Headline 20%. Two price tags or receipts side by side, the costly one larger and red. Product under the cheap one.
-- **3 reasons.** Headline 25%. Product 35% on one side. Three numbered lines of 3 to 6 words on the other.
-- **Handwritten sign.** Real cardboard, sticky note or whiteboard filling 60%, one sentence in marker, product touching it, home setting, phone-photo light. No designed type at all.
-- **Text only.** Flat color, 8 to 14 words filling 70%, one phrase highlighted, tiny product or name at the bottom.
+- **Product + headline.** The finished product or result fills the picture area, slightly off center.
+- **Compare.** Two equal photos with a thin gap: left the old way, right the result. One 2 or 3 word label on each.
+- **Review.** Headline is the strongest 4 to 8 words of the quote. Photo behind. A white card low in the picture with one more line of the quote, the name and "verified order". No invented face, no stars the customer did not give.
+- **Callouts.** One product photo. Three thin lines to labels of 2 or 3 words.
+- **What you get.** Everything included, laid out on one table from above. The strip carries the price.
+- **Now vs later.** Two objects or price tags side by side, one number each.
+- **Three reasons.** Product on one half of the picture area, three lines of 3 or 4 words on the other.
+- **Number.** The headline is the number and what it counts. The picture shows it being true.
+- **Text only.** Headline of 4 to 8 words on the brand background, half the image empty, logo and strip in place.
 
 ## 6. The prompt
 
-Use the from-scratch version in `chatgpt-prompt.md`. With no template to lean on, the prompt carries the whole design: every zone, size, color, type style and object. Vague prompts come back looking like generic AI ads.
+Follow `chatgpt-prompt.md` without the template line. The brand sheet carries the look, the prompt carries the layout, picture and words.
 
 ## 7. Deliver
 
-Same format as always, with one addition at the top, three lines at most: what the research showed, with links, and why it led to these styles. Under "Attach in ChatGPT", list only the product image. If the user has no product photo, say what to photograph or screenshot.
+Same format as always, with one addition at the top, three lines at most: what the research showed, with links, and why it led to these styles. If the user has no real photo, name the exact one to take.

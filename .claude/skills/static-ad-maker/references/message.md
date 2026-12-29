@@ -7,7 +7,9 @@ One static, one message, no brain power needed. Most statics fail here, before a
 1. **Call out the avatar:** "For people who work 12-hour shifts on their feet."
 2. **Call out the desire or problem:** "Cold water hurts your teeth?"
 
-The strongest lines do both, then add the promise. A demonstration may skip the callout only when the picture itself makes the person and problem obvious.
+**The headline is 3 to 8 words.** The whole message is shared out: the headline takes the sharpest part, the picture shows the person or problem, the strip says what is sold. Several examples below are full messages. Cut them down like this before they go on an image: "For people that have long shifts at work, these sleeves help with build-up pressure" becomes headline "12-hour shift legs?", a photo of a nurse's legs in the sleeves, and strip "Compression sleeves for long shifts".
+
+The strongest messages do both, then add the promise. A demonstration may skip the callout only when the picture itself makes the person and problem obvious.
 
 ## Eight levers
 

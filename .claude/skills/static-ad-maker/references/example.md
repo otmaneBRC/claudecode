@@ -1,74 +1,75 @@
 # What finished looks like
 
-Match the standard. Never reuse the sentences. Examples 1 and 2 start from a template, example 3 from nothing. Facts were on the product page in December 2026; check them again before use.
+Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1 and 3 belong to one batch: read their BRAND blocks and see that they are identical.
 
-## Example 1: digital product, failed-solution angle
+## Example 1: digital product, failed-solution angle, template given
 
-**Given:** a competitor's crossed-out vs ticked template; avatar: people who already craft and tried to learn pet collars from YouTube; angle: random videos leave you with a mess; offer: Collarly, 100 patterns plus 4 bonuses, $17.99 one time.
+**Given:** a competitor's two-panel comparison template; avatar: people who already craft and tried to learn pet collars from videos; angle: random videos leave you with a mess; offer: Collarly, 100 patterns plus 4 bonuses, $17.99 one time.
 
 **Messages drafted, and why most lost**
 - "Turn your craft into income" → vague, and promises income
 - "100 pet collar patterns for $17.99" → offer only, no person or problem
-- "Ready to start your collar business?" → too big a jump, says nothing about the product
 - "It was a mess every time" → real customer words, but a stranger does not know what "it" is
-- **"Crafters: quit guessing from YouTube." → person and failed solution in five words. Kept.** It lacks the promise, so the second line brings it.
+- "Crafters: quit guessing from YouTube and make a collar you can sell" → clear, but 12 words is a wall on a phone
+- **"Homemade collar went wrong again?" → person, problem and failed attempt in five words. Kept.** The two photos show the answer and the strip says what is sold.
 
-**Score:** 19/20. One point lost on the 1-second test, because the promise needs the second line.
+**Score:** 19/20. **Look gate:** 7 of 7. 17 words on the image.
 
 ---
 
-## Static 1: Quit guessing
-**Concept:** For crafters whose YouTube collar attempts went wrong. A crossed-out tangle against a finished collar shows the problem and the answer before anyone reads.
+## Static 1: Went wrong again
+**Concept:** For makers whose collar attempts keep failing. A frayed collar beside a clean one tells the story before anyone reads.
 
 **On the image**
-- Main: "Crafters: quit guessing from YouTube."
-- Second: "Make your first sellable pet collar this weekend."
-- Left label, red X: "Random videos"
-- Right label, green tick: "100 ready-to-print patterns"
-- Button: "Get all 100 for $17.99"
+- Headline: "Homemade collar went wrong again?"
+- Left label: "Random videos"
+- Right label: "With a pattern"
+- Strip: "100 pet collar patterns, print at home"
 
-**Attach in ChatGPT:** 1. your template  2. a screenshot of one real Collarly pattern page
+**Attach in ChatGPT:** 1. Collarly brand sheet  2. photo of a failed collar  3. photo of a finished collar  4. your template
 
 **ChatGPT prompt**
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
 REFERENCES
-Image 1 is my template. Take its layout, composition, visual hierarchy, spacing and overall style from it. Do not copy its brand name, logo, product, people, photos or wording.
-Image 2 is my real product, a printable pet collar pattern page. Show this exact page as a printed sheet of paper. Keep its drawing, text and proportions unchanged.
+Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
+Image 2 is my real photo of a failed collar. Image 3 is my real photo of a finished collar. Use both as they are. Do not redraw, restyle or retouch what is in them. You may only crop them.
+Image 4 is my template. Take only its layout from it: where the text, pictures and labels sit. Its colors, fonts, brand name, logo, product, photos and wording must not appear.
+
+BRAND
+Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
+Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
+Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Bottom strip: full width, navy, one line of white text.
+Calm, uncluttered, plenty of empty space.
 
 THE AD
-It is for people who already craft at home and failed to learn pet collars from videos. At first glance they must understand: stop guessing, print a pattern and make a pet collar you can sell.
+It is for people who make things at home and keep failing at pet collars. In one second they must understand: videos left you with a mess, a pattern gives you a clean collar.
 
-LAYOUT, following Image 1
-- Top third: the main headline in two lines, with the second line below it at about half the size.
-- Middle: two equal panels side by side. The left panel has a large red X in its corner, the right panel a large green tick.
-- Under each panel: its label.
-- Bottom: one wide button.
-The main headline is the largest thing in the image and easy to read on a small phone screen.
+LAYOUT
+- Top 29% of the frame: logo, then the headline in two lines, centered, with clear space around it.
+- Middle 62%: two equal photos side by side with a thin cream gap. Image 2 on the left, Image 3 on the right.
+- Each photo has one small rounded label near its lower edge: white on the left, gold on the right, navy text on both.
+- Bottom 9%: the strip.
+The headline is easy to read at thumbnail size but does not fill the space. The pictures are the largest thing.
 
 PICTURE
-Left panel: a messy craft table seen from above, a tangled half-made paracord dog collar, loose cord ends, a phone lying beside it with a plain dark screen. Dull, slightly grey light.
-Right panel: the printed page from Image 2 flat on a clean wooden table, and next to it a neat finished blue and orange paracord dog collar with a black buckle. Warm window light. Both panels look like real phone photos taken at home.
+Crop both photos so each collar is about the same size and fully inside its half, with the buckle visible.
 
 TEXT ON THE IMAGE, exactly as written, each once:
-Main headline: "Crafters: quit guessing from YouTube."
-Second line: "Make your first sellable pet collar this weekend."
+Headline: "Homemade collar went wrong again?"
 Left label: "Random videos"
-Right label: "100 ready-to-print patterns"
-Button: "Get all 100 for $17.99"
-
-TYPE AND COLOR
-Heavy, simple sans serif. Black text on an off-white background. The words "quit guessing" sit on a yellow highlight. Dark green button with white text.
+Right label: "With a pattern"
+Strip: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above, plus what is already printed on the page in Image 2. No extra words, no made-up labels, no small filler text.
+- Use only the text above and the logo. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
-- Nothing from the brand in Image 1 may remain.
-- No YouTube logo or app screen.
-- Keep all text away from the edges and off the collar.
-- No watermark, stars, badges or ratings.
-- The finished collar must look wearable: one continuous band, one buckle, one metal ring.
+- No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
+- No glow, gradient haze or studio backdrop.
+- Keep text away from the edges and off the subject.
+- Do not add a red X, a tick or an arrow. The two photos make the point.
 ```
 
 **Primary text 1: short punch**
@@ -124,9 +125,7 @@ $17.99, one time. Print your first pattern today.
 
 **Description:** Print one tonight
 
-**Why it works:** the image names the failed fix, text 1 gives the outcome and price, text 2 explains why they failed, text 3 lets a customer say it. Same angle, four different reasons to click.
-
----
+**Why it works:** the image shows the failed attempt, text 1 gives the outcome and price, text 2 explains why they failed, text 3 lets a customer say it. Same angle, four different reasons to click.
 
 ## Example 2: physical product, sensitive topic (made-up product and facts)
 
@@ -134,9 +133,10 @@ $17.99, one time. Print your first pattern today.
 
 - Weak: "Safer mobility for seniors" → no moment, no picture, could be anything.
 - Risky with Meta: "Are you over 70 and unsteady?" → tells the reader their age and condition.
-- **Main: "For the parent who grabs the car door to stand up."** Everyone who has seen it, sees it.
-- **Second: "This handle clicks into the latch. Solid grip, no tools."**
-- **Arrow labels:** "Clicks in here" / "Holds 300 lb" / "Fits in the glovebox"
+- "For the parent who grabs the car door to stand up" → right moment, but 10 words is a wall.
+- **Headline: "Still grabbing the car door?"** Five words. The photo shows an older hand on a door frame, so the person is in the picture.
+- **Labels:** "Clicks in here" / "Holds 300 lb"
+- **Strip:** "The car door handle for safer exits"
 
 Primary text openings, each a different argument:
 1. "A solid handle for getting out of the car. Clicks into the door latch. $24."
@@ -152,54 +152,56 @@ Description: "Fits in the glovebox"
 
 **Given:** "make me a static for Collarly". Nothing else.
 
-**Why this design:** review cards stayed live longest in the 932-ad study (small sample), and this product has a real review that shows the exact result the buyer wants. A stranger still needs to know what is sold, so the top line says it before the quote.
+**Why this design:** review cards stayed live longest in the 932-ad study (small sample), and this product has a real review with the exact result the buyer wants. The first idea was a printed review card on a craft table with a green band. It had 32 words and a color that is not the brand's, so it failed the look gate and was cut down to this.
 
-**Idea:** the review is a printed card lying on the maker's own table, touching the collar it talks about. With the words covered you still see "someone made this at home".
+**On the image** (30 words, the review limit)
+- Headline: "It sold within 3 days on Etsy"
+- Card: "I made my first paracord collar the same weekend." / "Sarah M., verified order. One customer's result."
+- Strip: "100 pet collar patterns, print at home"
 
-**On the image**
-- Top line: "Pet collar patterns you print at home"
-- Main: "I made my first paracord collar the same weekend. It sold within 3 days on Etsy for $18."
-- Name: "Sarah M., verified order. One customer's result."
-- Bottom: "100 patterns. $17.99, one time."
-
-**Attach in ChatGPT:** a screenshot of one real Collarly pattern page
+**Attach in ChatGPT:** 1. Collarly brand sheet  2. a photo of a finished paracord collar. No photo yet? Take one on your table by a window, from above.
 
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
-REFERENCE
-Image 1 is my real product, a printable pet collar pattern page. Show this exact page as a printed sheet of paper. Keep its drawing, text and proportions unchanged.
+REFERENCES
+Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
+Image 2 is my real photo. Use it as the picture in the ad. Do not redraw, restyle or retouch what is in it. You may only crop it.
+
+BRAND
+Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
+Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
+Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Bottom strip: full width, navy, one line of white text.
+Calm, uncluttered, plenty of empty space.
 
 THE AD
-It is for people who like making things at home and want to sell one. At first glance they must understand: with these printable patterns, a real customer made a pet collar in a weekend and sold it.
-The idea: her review is a printed card on her own craft table, touching the collar.
+It is for people who like making things at home and want to sell one. In one second they must understand: a real customer made a pet collar and sold it.
 
 LAYOUT
-- Top 14% of the frame: a solid dark green band with the top line in white, one line, centered.
-- Middle 58%: a large cream paper card, almost the full width, lying flat and turned about 2 degrees. The quote fills the card in four or five lines. The name sits under it in much smaller text.
-- Bottom 28%: the craft table. A finished red and black paracord dog collar on the left, its edge touching the card. The printed page from Image 1 on the right, partly under the card. The bottom line sits in a small white strip along the lower edge.
-- Empty space: clear cream margin around the quote.
-The quote is the largest thing in the image and easy to read on a small phone screen. The eye goes: quote, collar, top line, price.
+- Top 29% of the frame: logo, then the headline in two lines, centered, with clear space around it.
+- Middle 62%: the photo, edge to edge. Low in the photo, a white card with rounded corners, about 88% of the width and a fifth of the photo's height.
+- Bottom 9%: the strip.
+The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-Seen from directly above. A worn light wood table with small scissors and a few cut cord ends. Soft daylight from a window on the left, natural shadows. Looks like a real phone photo taken at home.
+Crop Image 2 so the collar fills the width and its buckle stays visible above the card.
 
 TEXT ON THE IMAGE, exactly as written, each once:
-Top line: "Pet collar patterns you print at home"
-Quote, with quotation marks: "I made my first paracord collar the same weekend. It sold within 3 days on Etsy for $18."
-Name: "Sarah M., verified order. One customer's result."
-Bottom line: "100 patterns. $17.99, one time."
-
-TYPE AND COLOR
-Quote: black, bold simple serif on cream. The words "sold within 3 days" have a yellow highlighter stroke behind them. Other text: heavy simple sans serif. Colors: cream, dark green, yellow.
+Headline, with quotation marks: "It sold within 3 days on Etsy"
+Card, first line, with quotation marks: "I made my first paracord collar the same weekend."
+Card, second line, smaller: "Sarah M., verified order. One customer's result."
+Strip: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above, plus what is already printed on the page in Image 1. No extra words, no made-up labels, no small filler text.
+- Use only the text above and the logo. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
-- It should look made by a person at a small brand: no glow, no gradient haze, no floating icons.
-- Keep all text away from the edges and off the collar.
-- No people, stars, badges, logos or watermark.
-- The collar must look wearable: one continuous woven band, one black buckle, one metal ring.
+- No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
+- No glow, gradient haze or studio backdrop.
+- Keep text away from the edges and off the subject.
+- No star rating and no picture of the customer.
 ```
 
-The primary texts, headlines and description follow as in Example 1, but built on the sale, not on the YouTube problem.
+**If there is no photo at all,** remove the Image 2 line and use this for PICTURE: "A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, a small pair of scissors and one cut cord end beside it. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring."
+
+The primary texts, headlines and description follow as in Example 1, but built on the sale, not on the failed videos.
