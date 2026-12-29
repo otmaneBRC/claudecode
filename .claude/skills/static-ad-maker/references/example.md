@@ -1,6 +1,6 @@
 # What finished looks like
 
-Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use.
+Match the standard. Never reuse the sentences. Examples 1 and 2 start from a template, example 3 from nothing. Facts were on the product page in December 2026; check them again before use.
 
 ## Example 1: digital product, failed-solution angle
 
@@ -145,3 +145,61 @@ Primary text openings, each a different argument:
 
 Headlines: "A Solid Car Grip for $24" / "No More Grabbing the Door" / "Made for Parents Over 70"
 Description: "Fits in the glovebox"
+
+---
+
+## Example 3: from scratch, no template (Collarly)
+
+**Given:** "make me a static for Collarly". Nothing else.
+
+**Why this design:** review cards stayed live longest in the 932-ad study (small sample), and this product has a real review that shows the exact result the buyer wants. A stranger still needs to know what is sold, so the top line says it before the quote.
+
+**Idea:** the review is a printed card lying on the maker's own table, touching the collar it talks about. With the words covered you still see "someone made this at home".
+
+**On the image**
+- Top line: "Pet collar patterns you print at home"
+- Main: "I made my first paracord collar the same weekend. It sold within 3 days on Etsy for $18."
+- Name: "Sarah M., verified order. One customer's result."
+- Bottom: "100 patterns. $17.99, one time."
+
+**Attach in ChatGPT:** a screenshot of one real Collarly pattern page
+
+```text
+Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
+
+REFERENCE
+Image 1 is my real product, a printable pet collar pattern page. Show this exact page as a printed sheet of paper. Keep its drawing, text and proportions unchanged.
+
+THE AD
+It is for people who like making things at home and want to sell one. At first glance they must understand: with these printable patterns, a real customer made a pet collar in a weekend and sold it.
+The idea: her review is a printed card on her own craft table, touching the collar.
+
+LAYOUT
+- Top 14% of the frame: a solid dark green band with the top line in white, one line, centered.
+- Middle 58%: a large cream paper card, almost the full width, lying flat and turned about 2 degrees. The quote fills the card in four or five lines. The name sits under it in much smaller text.
+- Bottom 28%: the craft table. A finished red and black paracord dog collar on the left, its edge touching the card. The printed page from Image 1 on the right, partly under the card. The bottom line sits in a small white strip along the lower edge.
+- Empty space: clear cream margin around the quote.
+The quote is the largest thing in the image and easy to read on a small phone screen. The eye goes: quote, collar, top line, price.
+
+PICTURE
+Seen from directly above. A worn light wood table with small scissors and a few cut cord ends. Soft daylight from a window on the left, natural shadows. Looks like a real phone photo taken at home.
+
+TEXT ON THE IMAGE, exactly as written, each once:
+Top line: "Pet collar patterns you print at home"
+Quote, with quotation marks: "I made my first paracord collar the same weekend. It sold within 3 days on Etsy for $18."
+Name: "Sarah M., verified order. One customer's result."
+Bottom line: "100 patterns. $17.99, one time."
+
+TYPE AND COLOR
+Quote: black, bold simple serif on cream. The words "sold within 3 days" have a yellow highlighter stroke behind them. Other text: heavy simple sans serif. Colors: cream, dark green, yellow.
+
+RULES
+- Use only the text above, plus what is already printed on the page in Image 1. No extra words, no made-up labels, no small filler text.
+- Spell every word exactly as written.
+- It should look made by a person at a small brand: no glow, no gradient haze, no floating icons.
+- Keep all text away from the edges and off the collar.
+- No people, stars, badges, logos or watermark.
+- The collar must look wearable: one continuous woven band, one black buckle, one metal ring.
+```
+
+The primary texts, headlines and description follow as in Example 1, but built on the sale, not on the YouTube problem.

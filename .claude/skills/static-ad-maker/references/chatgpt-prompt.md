@@ -4,13 +4,15 @@ Based on OpenAI's image prompting guide (https://developers.openai.com/api/docs/
 
 ## What the user attaches
 
+With a template:
+
 1. **Image 1: the template.** Layout and style only.
 2. **Image 2: the real product.** A clean photo. For a digital product, a real screenshot or page. Without it, ChatGPT invents the product.
 3. Optional: the logo, a real customer photo they may use.
 
-Number them in the order they are uploaded.
+Number them in the order they are uploaded. **From scratch, the product is Image 1** and there is no template.
 
-## The prompt
+## The prompt, with a template
 
 Fill every part. No brackets, options or notes left for the user. Describe the template's layout in words as well: if the reference is read loosely, the words hold it together.
 
@@ -51,9 +53,50 @@ RULES
 - [One thing likely to go wrong in this design.]
 ```
 
+## The prompt, from scratch
+
+Never mention a template or reference layout that does not exist. The design must come entirely from your words.
+
+```text
+Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
+
+REFERENCE
+Image 1 is my real product. Show this exact product. Keep its shape, colors, label and proportions unchanged.
+
+THE AD
+It is for [avatar in their situation]. At first glance they must understand: [the one message].
+The idea: [the single picture that makes it obvious, in one sentence].
+
+LAYOUT
+- Top [x]% of the frame: [...]
+- Middle [x]%: [what, where exactly, how large, what it touches or faces]
+- Bottom [x]%: [...]
+- Empty space: [where, so the message stands out]
+The main headline is the largest thing in the image and easy to read on a small phone screen. The eye goes: headline, picture, second line, [button or price].
+
+PICTURE
+[Subject and action. Setting with two or three real objects from this person's life. Surface and materials. Light and its direction. Camera distance and angle. Looks like: a real phone photo at home / a clean product photo / a simple line drawing.]
+
+TEXT ON THE IMAGE, exactly as written, each once:
+Main headline: "..."
+Second line: "..."
+[...]
+
+TYPE AND COLOR
+Background: [one named color]. Headline: [color, heavy simple sans serif / black marker handwriting], [words] highlighted in [color]. One accent color: [...]. No more than three colors plus the product's own.
+
+RULES
+- Use only the text above. No extra words, no made-up labels, no small filler text.
+- Spell every word exactly as written.
+- It should look made by a person at a small brand: no glow, no gradient haze, no floating icons, no plastic skin, no stock-photo smile.
+- Keep all text away from the edges and off faces and the product.
+- No watermark, logos, stars, badges, seals or ratings except those listed.
+- [One thing likely to go wrong in this design.]
+```
+
 ## Choices
 
-- **Shape:** follow the template. If free, 4:5 fills more of the phone and 1:1 is safe everywhere. Shape does not decide results.
+- **Shape:** follow the template. From scratch or if free, 4:5 fills more of the phone and 1:1 is safe everywhere. Shape does not decide results.
 - **Words on the image:** aim for under 25 outside tables and message threads. Small text is where image tools fail. Cut before shrinking.
 - **Tables, chats, notes:** write out every row or bubble in order, with left/right side and tick or cross. Never "add some reviews".
 - **Digital products:** say the pages in Image 2 must be used as they are, larger if needed, with no invented page text. If they come out garbled, ask for a blank area there and place the real screenshot on top in Canva. Show the finished thing the buyer wants beside the pages.

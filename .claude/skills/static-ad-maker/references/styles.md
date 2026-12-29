@@ -20,7 +20,7 @@ There is no single proven static. Loud, obvious ads win, and so do ads that look
 | 14 | Avatar callout | The group is very specific | Their name in huge type, a person like them |
 | 15 | 3 reasons why | There is more than one strong reason | 3 lines of 3 to 6 words |
 | 16 | Review | A real customer said it best | Their words, their name, no invented face |
-| 17 | Text messages | A friend would recommend it | Short, natural, clearly a made scene |
+| 17 | Text messages | A friend would recommend it | Short, natural, clearly a made scene. Never a WhatsApp, Messenger or Instagram look |
 | 18 | Notes app | The message is a list or confession | Plain note, tiny errors of polish are fine |
 | 19 | Case study timeline | One real customer has a story | Real dates or steps from that customer |
 | 20 | Social proof number | Sales or rating are strong | "2,000+ sold" big, product, one promise |
@@ -37,6 +37,8 @@ Motion studied about 550,000 Facebook and Instagram ads and $1.3 billion in spen
 - Even good accounts see most ads fail. That is why a batch needs different ideas, not one idea repeated.
 
 Source: Motion, Creative Benchmarks 2026.
+
+How long each layout stays live, and how to design one with no template: `from-scratch.md`.
 
 ## A good batch
 

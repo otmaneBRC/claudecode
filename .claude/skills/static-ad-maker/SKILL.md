@@ -1,13 +1,16 @@
 ---
 name: static-ad-maker
-description: Turn a template or inspiration image, an avatar, a marketing angle and an exact offer into finished static ad content for Meta (Facebook and Instagram). For every static it writes the on-image copy, one ready-to-paste ChatGPT image prompt that uses the uploaded template as the reference, 3 primary texts, 3 headlines and 1 description. Also reviews generated statics and writes the exact fix prompt. Use whenever the user sends an ad image, template, design or swipe and wants static ads, image ads, statics, static content, static concepts, ad creatives, a ChatGPT prompt for an ad design, or primary texts and headlines for an image ad, even if they only say "make me statics for this product". It writes prompts and copy only and never generates images. For video ads use video-ad-maker or video-ad-clone.
+description: Create finished static ad content for Meta (Facebook and Instagram), either from a template or inspiration image, or from scratch with no template by researching what works right now and inventing the idea and design. For every static it writes the on-image copy, one ready-to-paste ChatGPT image prompt, 3 primary texts, 3 headlines and 1 description. Also reviews generated statics and writes the exact fix prompt. Use whenever the user wants static ads, image ads, statics, static concepts or ad creatives, sends an ad template, design or swipe, asks for a ChatGPT prompt for an ad design, or wants primary texts and headlines for an image ad, even if they only say "make me statics for this product" and give nothing else. It writes prompts and copy only and never generates images. For video ads use video-ad-maker or video-ad-clone.
 ---
 
 # Static ad maker
 
-The user brings the look. You bring the words that sell and the prompt that builds it.
+Two ways to work. The words must sell equally hard in both.
 
-**In:** one or more templates, one avatar, one angle, the exact offer.
+- **With a template:** the user brings the look. Take its layout and style.
+- **From scratch:** no template was given. Research what works right now, invent the idea and design it yourself. Follow `references/from-scratch.md`. Do not ask for a template.
+
+**In:** the product and offer, usually an avatar and an angle, sometimes templates.
 **Out, for each static:** a clear concept, the on-image copy, one ChatGPT prompt, 3 primary texts, 3 headlines, 1 description.
 
 Never generate the image, in Higgsfield or anywhere else. The user makes it in ChatGPT.
@@ -31,9 +34,13 @@ Take what the user gave. Find the rest yourself: `references/brands/<brand>.md`,
 - **Offer:** exact price, what is included, discount, bonuses, guarantee.
 - **Proof:** units sold, rating, real reviews word for word. Never lend one product's proof to another.
 
-Ask only for what is missing and cannot be found, in one short message. The template, avatar, angle and offer are the essentials. If there is no template, choose styles from `references/styles.md` and continue. For a new brand, save the facts to its brand file with their source.
+Ask only for what is missing and cannot be found, in one short message. Only the product and the offer are essential. No template means from scratch. No avatar or angle means choose the strongest one supported by the research and the brand's own results, and say which. For a new brand, save the facts to its brand file with their source.
 
-## 2. Read each template
+## 2. The design source
+
+**From scratch:** do the research, idea and style steps in `references/from-scratch.md`, then continue with step 3. Its blueprint gives you the text slots.
+
+**With templates:** read each one.
 
 Look at the image itself before writing. Note in your working:
 
@@ -51,7 +58,7 @@ If the template's style cannot carry this message, keep the layout and change th
 
 Read `references/message.md` in full. Write at least eight different image messages across different levers (failed solution, specific moment, desire, number, price comparison and so on). Throw out anything vague. Keep the one that is clearest to a stranger **and** hits hardest.
 
-Then fill the template's slots:
+Then fill the design's slots:
 - The biggest text is the avatar or problem callout, or the promise.
 - The second line completes it: whichever of callout and promise is missing.
 - Support points are outcomes in plain words, not features or ingredients.
@@ -96,11 +103,11 @@ If code cannot run here, count carefully by hand.
 
 ## 6. Write the ChatGPT prompt
 
-Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. It says plainly that the uploaded template is the reference for layout and style, that everything in it belonging to the other brand is replaced, and it quotes every word that appears on the image.
+Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. With a template, it says plainly that the uploaded template is the reference for layout and style and that everything in it belonging to the other brand is replaced. From scratch, it describes the whole design and mentions no template. Either way it quotes every word that appears on the image.
 
 ## 7. Deliver
 
-Use this for each static, short, no theory:
+From scratch, start with up to three lines on what the research showed, with links. Then use this for each static, short, no theory:
 
 ```
 ## Static 1: [short name]
@@ -111,7 +118,7 @@ Use this for each static, short, no theory:
 - Second: "..."
 - [other slots]
 
-**Attach in ChatGPT:** 1. your template  2. [product photo or screenshot]
+**Attach in ChatGPT:** [1. your template  2. product photo or screenshot. From scratch: the product photo or screenshot only]
 
 **ChatGPT prompt**
 [code block]
