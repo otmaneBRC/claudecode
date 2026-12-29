@@ -1,6 +1,6 @@
 # What finished looks like
 
-Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1, 3 and 5 belong to one batch: their BRAND blocks are identical. Example 2 is the batch's native post, so it has none.
+Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1, 3 and 5 belong to one batch: their BRAND blocks are identical. No prompt needs an upload: everything is in the words. Example 2 is the batch's native post, so it has none.
 
 ## Example 1: built on a winning pattern (Collarly)
 
@@ -23,20 +23,14 @@ Match the standard. Never reuse the sentences. Facts were on the product page in
 - Headline: "You already sew. Make a collar you can sell."
 - Strip: "100 pet collar patterns, print at home"
 
-**Attach in ChatGPT:** 1. Collarly brand sheet  2. your winning ad with the five stacked collars
-
 **ChatGPT prompt**
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
-REFERENCES
-Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
-Image 2 is one of my past ads. Take its layout and its kind of photo: headline on top, a tall stack of finished collars in the middle, a strip at the bottom. Its wording, icons, name style and colors must not appear.
-
 BRAND
 Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
-Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
-Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Headline type: bold serif with strong thick and thin strokes, like a magazine title, sentence case, the same size on every line. All other text: clean semibold sans serif.
+Brand name: "Collarly" once, small, centered at the top, about 28% of the width, in bold rounded navy letters. The lower half of the capital C is a gold dog collar strap with a small buckle.
 Bottom strip: full width, navy, one line of white text.
 Calm, uncluttered, plenty of empty space.
 
@@ -44,20 +38,20 @@ THE AD
 It is for people who sew at home and wonder what to sell. In one second they must understand: you can sew a pet collar good enough to sell.
 
 LAYOUT
-- Top 31% of the frame: logo, then the headline in three lines, centered, with clear space around it. "Make a collar you can sell." sits on a flat gold highlight.
+- Top 31% of the frame: brand name, then the headline in three lines, centered, with clear space around it. "Make a collar you can sell." sits on a flat gold highlight.
 - Middle 60%: the picture. The stack of collars fills most of it.
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-A real photograph, no retouching. Five finished fabric dog collars stacked loosely on a cream tabletop, each clearly different: coral floral, sage green webbing, natural woven cotton, mustard dotted cotton with a bow tie, navy herringbone. Brass and black side-release buckles. A small folded pile of matching fabric on the right, partly cropped. Soft daylight from the left with a clear shadow on the table. Visible cloth weave and slightly uneven hand stitching. Each collar is one continuous band with one buckle and one metal ring.
+A real photograph, no retouching. Five finished fabric dog collars, each buckled closed into a loop, stacked on top of each other in one tall, slightly crooked pile on a cream tabletop, buckles facing the camera. Straight-on view from just above table height, close enough that the pile fills most of the picture. Each clearly different: coral floral, sage green webbing, natural woven cotton, mustard dotted cotton with a bow tie, navy herringbone. Brass and black side-release buckles. A small folded pile of matching fabric on the right, partly cropped. Soft daylight from the left with a clear shadow on the table. Visible cloth weave and slightly uneven hand stitching. Each collar is one continuous band with one buckle and one metal ring.
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline: "You already sew. Make a collar you can sell."
 Strip: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above and the logo. No other words, labels, buttons or small print.
+- Use only the text above and the brand name. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
 - No glow or gradient haze. Everything rests on a real surface with a real shadow.
@@ -130,8 +124,6 @@ Pattern 8 in `winners.md`: a joke only a maker gets, over a phone photo. No logo
 
 **On the image:** "when you make ONE dog collar and now the whole dog park wants one 😂"
 
-**Attach in ChatGPT:** nothing, or your own phone photo of a collar in your hand.
-
 ```text
 Create a vertical 4:5 image that looks like an ordinary phone photo someone posted, with caption text added in the app.
 
@@ -176,21 +168,14 @@ Collarly's winners all lead with desire, so an angle like this comes second in a
 - Right label: "With a pattern"
 - Strip: "100 pet collar patterns, print at home"
 
-**Attach in ChatGPT:** 1. Collarly brand sheet  2. photo of a failed collar  3. photo of a finished collar  4. your template
-
 **ChatGPT prompt**
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
-REFERENCES
-Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
-Image 2 is my real photo of a failed collar. Image 3 is my real photo of a finished collar. Use both as they are. Do not redraw, restyle or retouch what is in them. You may only crop them.
-Image 4 is my template. Take only its layout from it: where the text, pictures and labels sit. Its colors, fonts, brand name, logo, product, photos and wording must not appear.
-
 BRAND
 Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
-Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
-Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Headline type: bold serif with strong thick and thin strokes, like a magazine title, sentence case, the same size on every line. All other text: clean semibold sans serif.
+Brand name: "Collarly" once, small, centered at the top, about 28% of the width, in bold rounded navy letters. The lower half of the capital C is a gold dog collar strap with a small buckle.
 Bottom strip: full width, navy, one line of white text.
 Calm, uncluttered, plenty of empty space.
 
@@ -198,14 +183,14 @@ THE AD
 It is for people who make things at home and keep failing at pet collars. In one second they must understand: videos left you with a mess, a pattern gives you a clean collar.
 
 LAYOUT
-- Top 29% of the frame: logo, then the headline in two lines, centered, with clear space around it.
-- Middle 62%: two equal photos side by side with a thin cream gap. Image 2 on the left, Image 3 on the right.
+- Top 29% of the frame: brand name, then the headline in two lines, centered, with clear space around it.
+- Middle 62%: two equal photos side by side with a thin cream gap. The failed collar on the left, the finished one on the right.
 - Each photo has one small rounded label near its lower edge: white on the left, gold on the right, navy text on both.
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The pictures are the largest thing.
 
 PICTURE
-Crop both photos so each collar is about the same size and fully inside its half, with the buckle visible.
+Two real photographs, unposed, no retouching, taken from the same height with the same window light. Left: a badly made navy webbing dog collar on a messy wooden table, frayed ends, loose tangled threads, crooked stitching. Right: a clean finished navy and gold patterned cotton dog collar on a tidy wooden table, flat even stitching, brass side-release buckle, a clear shadow. Both collars are the same size, fully inside their half, buckle visible. Each is one continuous band with one buckle and one metal ring.
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline: "Homemade collar went wrong again?"
@@ -214,7 +199,7 @@ Right label: "With a pattern"
 Strip: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above and the logo. No other words, labels, buttons or small print.
+- Use only the text above and the brand name. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
 - No glow or gradient haze.
@@ -309,19 +294,13 @@ Description: "Fits in the glovebox"
 - Card: "I made my first paracord collar the same weekend." / "Sarah M., verified order. One customer's result."
 - Strip: "100 pet collar patterns, print at home"
 
-**Attach in ChatGPT:** 1. Collarly brand sheet  2. a photo of a finished paracord collar. No photo yet? Take one on your table by a window, from above.
-
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
-REFERENCES
-Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
-Image 2 is my real photo. Use it as the picture in the ad. Do not redraw, restyle or retouch what is in it. You may only crop it.
-
 BRAND
 Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
-Headline type: bold high-contrast serif, sentence case. All other text: clean semibold sans serif.
-Logo from Image 1, unchanged, small, centered at the top, about 28% of the width.
+Headline type: bold serif with strong thick and thin strokes, like a magazine title, sentence case, the same size on every line. All other text: clean semibold sans serif.
+Brand name: "Collarly" once, small, centered at the top, about 28% of the width, in bold rounded navy letters. The lower half of the capital C is a gold dog collar strap with a small buckle.
 Bottom strip: full width, navy, one line of white text.
 Calm, uncluttered, plenty of empty space.
 
@@ -329,13 +308,13 @@ THE AD
 It is for people who like making things at home and want to sell one. In one second they must understand: a real customer made a pet collar and sold it.
 
 LAYOUT
-- Top 29% of the frame: logo, then the headline in two lines, centered, with clear space around it.
+- Top 29% of the frame: brand name, then the headline in two lines, centered, with clear space around it.
 - Middle 62%: the photo, edge to edge. Low in the photo, a white card with rounded corners, about 88% of the width and a fifth of the photo's height.
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-Crop Image 2 so the collar fills the width and its buckle stays visible above the card.
+A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, a small pair of scissors and one cut cord end beside it. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring. The collar fills most of the width and its buckle stays visible above the card.
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline, with quotation marks: "It sold within 3 days on Etsy"
@@ -344,14 +323,12 @@ Card, second line, smaller: "Sarah M., verified order. One customer's result."
 Strip: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above and the logo. No other words, labels, buttons or small print.
+- Use only the text above and the brand name. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
 - No glow or gradient haze.
 - Keep text away from the edges and off the subject.
 - No star rating and no picture of the customer.
 ```
-
-**If there is no photo at all,** remove the Image 2 line and use this for PICTURE: "A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, a small pair of scissors and one cut cord end beside it. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring."
 
 The primary texts, headlines and description follow as in Example 3, but built on the sale, not on the failed videos.

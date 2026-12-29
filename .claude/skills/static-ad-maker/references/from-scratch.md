@@ -89,8 +89,8 @@ First look at the nine patterns in `winners.md`. They have run and the user pick
 
 ## 6. The prompt
 
-Follow `chatgpt-prompt.md` without the template line. The brand sheet carries the look, the prompt carries the layout, picture and words.
+Follow `chatgpt-prompt.md` without the template line. The prompt carries everything in words: look, layout, picture and text.
 
 ## 7. Deliver
 
-Same format as always, with one addition at the top, three lines at most: what the research showed, with links, and why it led to these styles. If the user has no real photo, name the exact one to take.
+Same format as always, with one addition at the top, three lines at most: what the research showed, with links, and why it led to these styles.

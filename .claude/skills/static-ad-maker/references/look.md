@@ -16,9 +16,9 @@ Someone who sees three of these ads in a week should feel it is the same company
 
 How to lock it:
 1. Read the **Look** section in `references/brands/<brand>.md`. If it is missing, take the colors, fonts, logo and photo style from the product page and the product's own covers, write them there, and tell the user in one line what you locked.
-2. Make a **brand sheet** once with `scripts/brand_sheet.py`: logo, colors, type and three layouts on one image. The user attaches it to every ChatGPT prompt. If code cannot run, attach the logo and one product cover instead.
+2. Make a **brand sheet** once with `scripts/brand_sheet.py`: logo, colors, type and three layouts on one image. It is your own reference for exact values. The user does not upload images to ChatGPT, so every value goes into the prompt in words.
 3. Write one **BRAND block** (see `chatgpt-prompt.md`) and paste it word for word into every prompt of the batch.
-4. When the first static comes out right, tell the user to attach that finished static to the next prompts as the look to match. This holds a style better than any description.
+4. Tell the user to make the designed statics of a batch in one ChatGPT chat, so the first good one sets the look for the next.
 
 A template never overrides the brand. Take its layout. Its colors, fonts and mood stay behind.
 
@@ -44,7 +44,7 @@ The person sees it small, moving, for about a second. Big text is not the same a
 
 ## 3. Looks real
 
-In order of preference:
+The user works from prompts alone, with no uploads, so describe the photo so well that it looks real. Offer real photos only if they bring them up. If they do, in order of preference:
 1. **The user's own photos.** Real phone photos of the product, a finished result, hands, their desk, a customer's dog. ChatGPT then only does the layout: "use this photo as it is". This beats every prompt trick, so ask for them once, clearly: five to ten daylight phone photos are enough for months.
 2. **Photos from the product page.**
 3. **A generated photo,** kept simple enough to believe.

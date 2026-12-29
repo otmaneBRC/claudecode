@@ -76,6 +76,8 @@ def check(ad):
         for v in FAKE:
             if re.search(r"\b" + re.escape(v) + r"\b", prompt, re.I): fix(f"prompt says '{v}', which pushes towards the AI look")
         if style != "native" and not brand_block(prompt): fix("prompt has no BRAND block")
+        if not ad.get("uploads") and re.search(r"\bImage \d|brand sheet|\btemplate\b|\battach|\bupload", prompt, re.I):
+            fix("prompt points to an uploaded image; describe it in words")
         if re.search(r"\[[^\]]+\]", prompt): fix("unfilled bracket in the prompt")
         for x in image:
             if x not in prompt: fix(f"prompt does not contain the exact text: {x!r}")

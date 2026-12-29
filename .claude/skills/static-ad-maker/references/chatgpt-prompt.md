@@ -1,12 +1,18 @@
 # The ChatGPT image prompt
 
-Built on OpenAI's image prompting guide (https://developers.openai.com/api/docs/guides/image-prompting, read December 2026): give each uploaded image a numbered role, state use and layout, quote exact text once, describe the photo through framing, light and texture, separate what changes from what stays, and fix one thing at a time. Read `look.md` first: it sets the limits this prompt must respect.
+Built on OpenAI's image prompting guide (https://developers.openai.com/api/docs/guides/image-prompting, read December 2026): state use and layout, quote exact text once, describe the photo through framing, light and texture, separate what changes from what stays, and fix one thing at a time. Read `look.md` first: it sets the limits this prompt must respect.
 
-## What the user attaches
+## No uploads by default
 
-Number them in upload order and drop what does not apply.
+The user does not want to upload anything to ChatGPT (said 29 December 2026). So the prompt carries everything in words: exact hex colors, type style, how the brand name looks, layout in percent, and the photo in detail. Never write "Image 1", "my brand sheet" or "the template". When building from a winner or a template the user sent here, study it yourself and describe its layout and photo in the prompt.
 
-1. **Brand sheet.** Always. Once one static is approved, attach that static too.
+To keep a batch looking the same without uploads, tell the user to make the designed statics **in one ChatGPT chat**, and start the second prompt's message with "Same brand look as the image you just made." Native posts go in a new chat. If ChatGPT draws the logo wrong twice, ask for empty space there and add the real one in Canva.
+
+## Only if the user offers to upload
+
+Add a REFERENCES part, numbered in upload order, saying what to take from each and what not to:
+
+1. **Brand sheet.** Once one static is approved, attach that static too.
 2. **Photo.** The real product, result or person. For a digital product, a real page or screenshot.
 3. **Template:** the user's, or one of their own past winners (`winners.md`). Layout only.
 
@@ -17,15 +23,10 @@ Fill every part, leave no brackets. The BRAND block is identical, word for word,
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
 
-REFERENCES
-Image 1 is my brand sheet. Take the logo, colors and type styles from it. Do not show the sheet itself, its swatches or its labels.
-Image 2 is my real photo. Use it as the picture in the ad. Do not redraw, restyle or retouch what is in it. You may only crop it.
-[Image 3 is my template. Take only its layout from it: where the text, picture and labels sit. Its colors, fonts, brand name, logo, product, photos and wording must not appear.]
-
 BRAND
 Background: [name and hex]. Headline and bottom strip: [name and hex]. Accent: [name and hex], used once.
 Headline type: [style], sentence case. All other text: [style].
-Logo from Image 1, unchanged, small, centered at the top, about [x]% of the width.
+Brand name: "[Name]" once, small, centered at the top, about [x]% of the width, in [plain description of the logo's letters, color and one detail].
 Bottom strip: full width, [color], one line of [color] text.
 Calm, uncluttered, plenty of empty space.
 
@@ -39,8 +40,7 @@ LAYOUT
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-[With a real photo: how to crop it and what must stay visible.
-Without one: A real photograph, unposed, no retouching. [Subject doing something], [place], [two objects from their real life]. [Light from where]. Taken on a phone from [height and distance], subject slightly off center. Visible [real textures and one small flaw].]
+[A real photograph, unposed, no retouching. [Subject doing something], [place], [two objects from their real life]. [Light from where]. Taken on a phone from [height and distance], subject slightly off center. Visible [real textures and one small flaw].]
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline: "..."
@@ -48,7 +48,7 @@ Strip: "..."
 [Label left: "..."  Label right: "..."]
 
 RULES
-- Use only the text above and the logo. No other words, labels, buttons or small print.
+- Use only the text above and the brand name. No other words, labels, buttons or small print.
 - Spell every word exactly as written.
 - No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
 - No glow or gradient haze. The product rests on a real surface with a real shadow.
@@ -80,7 +80,6 @@ RULES
 ## Choices
 
 - **Shape:** 4:5 by default, 1:1 if the user or template asks.
-- **No real photo:** say so to the user, name the exact photo to take ("a finished collar on your table by a window, from above"), and still give a version that works without it.
 - **Digital products:** show the finished result the buyer wants first. A real page can lie beside it, large enough to recognise. If ChatGPT garbles the page, leave it out.
 - **Tables and lists:** three rows at most, every cell written out.
 - **People:** hands, back or side view, or someone looking at their work. Never put a real customer's name beside an invented face, or say a pictured product is hers if it is not.
@@ -96,11 +95,11 @@ Edit the last image. Change only this: [exact change].
 Keep everything else the same: layout, all other text, logo, colors, photo and crop.
 ```
 
-- **Off brand:** "Match Image 1 exactly: background [hex], headline and strip [hex], accent [hex] used once, headline in [type style], logo unchanged at the top center."
+- **Off brand:** "Change only the brand look: background [hex], headline and strip [hex], accent [hex] used once, headline in [type style], brand name small at the top center."
 - **Text too big or crowded:** "Make the headline smaller so it takes two lines and about a fifth of the image height, with clear space around it. Make the picture larger. Remove [items]."
 - **Hard to read small:** cut words first, then: "Replace the headline with exactly: "..."."
-- **Looks AI-made:** "Replace only the picture with a real, unposed phone photograph: [subject, place, window light, textures, one flaw]. No retouching, no studio backdrop." Better: attach a real photo and say "Use this photo as it is."
+- **Looks AI-made:** "Replace only the picture with a real, unposed phone photograph: [subject, place, window light, textures, one flaw]. No retouching, no studio backdrop."
 - **Wrong spelling:** "The headline must read exactly: "..." Replace only that text."
-- **Product changed:** "Replace only the product with the exact one from Image 2."
+- **Product changed:** "Replace only the product with [its exact description]. Keep everything else."
 - **Extra text or objects:** "Remove [item]. Only these lines may appear: ..."
 - **Still wrong after three edits:** start a new chat and paste the full prompt with that fault added under RULES.

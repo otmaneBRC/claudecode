@@ -33,14 +33,14 @@ Take what the user gave. Find the rest yourself: `references/brands/<brand>.md`,
 - **Angle:** the one pain or desire. Test it: *how would this product actually solve that?* If the answer is weak, say so and offer the nearest angle that holds.
 - **Offer:** exact price, what is included, discount, bonuses, guarantee.
 - **Look:** colors, type, logo, photo style, from the brand file or the product page. Lock them now, following `references/look.md`.
-- **Photos:** what real pictures the user has. Ask for them if there are none; they are the best cure for the AI look.
+- **Photos:** what real pictures the user has. Do not ask for any: the user works from prompts alone.
 - **Proof:** units sold, rating, real reviews word for word. Never lend one product's proof to another.
 
 Ask only for what is missing and cannot be found, in one short message. Only the product and the offer are essential. No template means from scratch. No avatar or angle means choose the strongest one supported by the research and the brand's own results, and say which. For a new brand, save the facts to its brand file with their source.
 
 ## 2. The design source
 
-**Winners first:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and suggest attaching that winner in ChatGPT as the layout.
+**Winners first:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and describe that winner's layout and photo in the prompt in words.
 
 **From scratch:** do the research, idea and style steps in `references/from-scratch.md`, then continue with step 3. Its blueprint gives you the text slots.
 
@@ -112,7 +112,7 @@ If code cannot run here, count carefully by hand.
 
 ## 6. Write the ChatGPT prompt
 
-Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. With a template, it says plainly that the uploaded template is the reference for layout and style and that everything in it belonging to the other brand is replaced. From scratch, it describes the whole design and mentions no template. Either way it carries the brand block, unchanged across the batch, and quotes every word that appears on the image. Then put all the prompts of the batch in the same `ad.json` and run the check again: it catches long headlines, crowded images, brand blocks that differ and words that cause the AI look.
+Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. The user does not upload images to ChatGPT, so the prompt describes the whole design in words and mentions no image, sheet or template, also when a template was sent to you here. It carries the brand block, unchanged across the batch, and quotes every word that appears on the image. Then put all the prompts of the batch in the same `ad.json` and run the check again: it catches long headlines, crowded images, brand blocks that differ and words that cause the AI look.
 
 ## 7. Deliver
 
@@ -126,8 +126,6 @@ From scratch, start with up to three lines on what the research showed, with lin
 - Main: "..."
 - Second: "..."
 - [other slots]
-
-**Attach in ChatGPT:** 1. brand sheet  2. [which photo]  [3. your template, if given]
 
 **ChatGPT prompt**
 [code block]
@@ -145,9 +143,9 @@ From scratch, start with up to three lines on what the research showed, with lin
 **Description:** ...
 ```
 
-Send the brand sheet file along with the first batch. Tell the user to make static 1 first, and once it looks right, attach it to the others too.
+Tell the user to make static 1 first, then the other designed ones in the same ChatGPT chat, and native posts in a new chat.
 
-After the last static, add only what the user must act on: a claim to confirm, a missing photo, which one to launch first and why. Ask them to send the images back for a check.
+After the last static, add only what the user must act on: a claim to confirm, which one to launch first and why. Ask them to send the images back for a check.
 
 `references/example.md` shows the standard of a finished ad. Match its quality, never its sentences.
 
