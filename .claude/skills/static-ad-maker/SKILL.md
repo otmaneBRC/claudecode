@@ -1,0 +1,147 @@
+---
+name: static-ad-maker
+description: Turn a template or inspiration image, an avatar, a marketing angle and an exact offer into finished static ad content for Meta (Facebook and Instagram). For every static it writes the on-image copy, one ready-to-paste ChatGPT image prompt that uses the uploaded template as the reference, 3 primary texts, 3 headlines and 1 description. Also reviews generated statics and writes the exact fix prompt. Use whenever the user sends an ad image, template, design or swipe and wants static ads, image ads, statics, static content, static concepts, ad creatives, a ChatGPT prompt for an ad design, or primary texts and headlines for an image ad, even if they only say "make me statics for this product". It writes prompts and copy only and never generates images. For video ads use video-ad-maker or video-ad-clone.
+---
+
+# Static ad maker
+
+The user brings the look. You bring the words that sell and the prompt that builds it.
+
+**In:** one or more templates, one avatar, one angle, the exact offer.
+**Out, for each static:** a clear concept, the on-image copy, one ChatGPT prompt, 3 primary texts, 3 headlines, 1 description.
+
+Never generate the image, in Higgsfield or anywhere else. The user makes it in ChatGPT.
+
+## What a static has to do
+
+A static speaks to someone who already knows their problem and has often tried things that failed. It puts the answer in front of them and sends them straight to the product page. The page educates. The static has about a second and a half.
+
+So the first rule is: **a stranger instantly knows what is sold and who it is for.** Cover the logo. If someone who never heard of the brand cannot say who it is for, what problem or desire it is about, and what the product does for them, the ad is not finished, however clever it is.
+
+Two things decide whether it works: **the message** (one sharp thing, settled before any design talk) and **the style** (how that thing is shown). Settle the message first.
+
+## 1. Brief
+
+Take what the user gave. Find the rest yourself: `references/brands/<brand>.md`, the live product page, the research document, brand copy skills such as `vantix-copy`.
+
+- **Product page:** open it. Every claim in the ad must be on that page or come from the user. If it will not open, use the facts given and say which ones were not checked.
+- **Product:** what it is, what arrives, how it solves this problem.
+- **Avatar:** the narrowest true version: job, situation, what they already tried, the words they use.
+- **Angle:** the one pain or desire. Test it: *how would this product actually solve that?* If the answer is weak, say so and offer the nearest angle that holds.
+- **Offer:** exact price, what is included, discount, bonuses, guarantee.
+- **Proof:** units sold, rating, real reviews word for word. Never lend one product's proof to another.
+
+Ask only for what is missing and cannot be found, in one short message. The template, avatar, angle and offer are the essentials. If there is no template, choose styles from `references/styles.md` and continue. For a new brand, save the facts to its brand file with their source.
+
+## 2. Read each template
+
+Look at the image itself before writing. Note in your working:
+
+- **Style** (match it to `references/styles.md`) and **the job it does**: how it makes a stranger understand in one second.
+- **Every text slot**, top to bottom: its role, position, rough word count, and which one is biggest.
+- **Visual slots:** product, person, scene, arrows, badges, buttons, table rows.
+- **Look:** background, colors, type style, spacing, shape.
+- **What is weak:** a vague line, tiny text, a logo doing the selling. Fix it in yours.
+
+Take the layout and the way it communicates. Leave behind the competitor's name, logo, photos, sentences and claims.
+
+If the template's style cannot carry this message, keep the layout and change the message to one it can carry, or say which style fits better. A warning label needs a real danger. A review layout needs a real review.
+
+## 3. Find the message
+
+Read `references/message.md` in full. Write at least eight different image messages across different levers (failed solution, specific moment, desire, number, price comparison and so on). Throw out anything vague. Keep the one that is clearest to a stranger **and** hits hardest.
+
+Then fill the template's slots:
+- The biggest text is the avatar or problem callout, or the promise.
+- The second line completes it: whichever of callout and promise is missing.
+- Support points are outcomes in plain words, not features or ingredients.
+- Keep the slot's word count. Fewer words is fine. An extra slot with nothing to say gets removed, not filled.
+
+**Several statics:** each needs a different message or a different style, best both. Never the same line on a new background. Three to five are enough for a launch.
+
+## 4. Score it before going further
+
+Give 0, 1 or 2 for each. Pass is **17 of 20**, with no zero.
+
+1. A stranger gets it in one second
+2. The avatar, or their problem or desire, is unmistakable
+3. The promise is there and plain
+4. Every word is specific: no "better", "easier", "solution", "journey"
+5. A 12-year-old would understand it
+6. The message is the biggest thing and reads on a phone thumbnail
+7. It speaks to someone who knows the problem but not the brand
+8. The pain or desire is strong enough to stop for
+9. The product clearly solves exactly that
+10. It gives a reason to believe: demonstration, number, review or comparison
+
+**Stop and rewrite, whatever the score, if:** a claim is not on the product page or from the user; it is only a discount or holiday sale; it needs the viewer to know the brand; a review, customer, expert, badge, result or before/after is made up.
+
+Do not deliver a failing ad with a warning. Rewrite it.
+
+## 5. Write the ad copy
+
+Read `references/meta-copy.md`. It holds the research and the shape of each text.
+
+- **3 primary texts** that make three different arguments: short punch, the full case, proof first. Rewording one text three times gives Meta nothing to test.
+- **3 headlines** of different types: the offer with a number, the end of the problem, who it is for or the outcome.
+- **1 description:** one small fact that removes a doubt.
+
+The copy must continue the image: same avatar, same pain, same promise, adding what the image had no room for. Then run the check, because character counts done by eye are often wrong:
+
+```bash
+python3 scripts/check_copy.py ad.json
+```
+
+If code cannot run here, count carefully by hand.
+
+## 6. Write the ChatGPT prompt
+
+Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. It says plainly that the uploaded template is the reference for layout and style, that everything in it belonging to the other brand is replaced, and it quotes every word that appears on the image.
+
+## 7. Deliver
+
+Use this for each static, short, no theory:
+
+```
+## Static 1: [short name]
+**Concept:** [who it is for, the message, the style, why it will stop them. Two sentences at most.]
+
+**On the image**
+- Main: "..."
+- Second: "..."
+- [other slots]
+
+**Attach in ChatGPT:** 1. your template  2. [product photo or screenshot]
+
+**ChatGPT prompt**
+[code block]
+
+**Primary text 1: short punch**
+**Primary text 2: the full case**
+**Primary text 3: proof first**
+[each in its own code block, line breaks kept]
+
+**Headlines**
+1. ...
+2. ...
+3. ...
+
+**Description:** ...
+```
+
+After the last static, add only what the user must act on: a claim to confirm, a missing photo, which one to launch first and why. Ask them to send the images back for a check.
+
+`references/example.md` shows the standard of a finished ad. Match its quality, never its sentences.
+
+## When the user sends a generated image back
+
+Zoom in. Compare every word with the approved copy, then check: product shape and label, faces and hands, size of the main message, contrast, leftover pieces of the template's brand, extra text. Say "ready" or list the faults, then give one fix prompt from `references/chatgpt-prompt.md`. Several rounds are normal.
+
+## New rounds
+
+- **A loser:** do not make versions of it. Change the message, the style, or both.
+- **A winner:** keep its message and try new styles, then keep its style and try new messages.
+- **"The audience is tired"** usually means the style is worn out. Try a new style before a new avatar.
+- **Fresh angles for the same avatar:** another pain, desire, failed solution or moment.
+
+When the user shares results, save them with numbers and dates in the brand file. Their own results outrank all the research here.

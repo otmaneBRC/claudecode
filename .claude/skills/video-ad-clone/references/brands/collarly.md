@@ -20,3 +20,8 @@ Checked 28 December 2026 against the live product page, the brand's stored profi
 - **Customer reviews:** the three stories above are on the live page, marked "Verified Order". Confirm with the user that they are allowed in ads. The 2,000 sales and 4.5 rating were not found on the page. Tell it in the third person and label acted scenes "Dramatization".
 - **Always show:** a dog wearing the collar, and real pattern pages. Muse invents pages, so use screenshots.
 - **More copy guidance:** the `vantix-copy` skill, when available.
+- **Reviews word for word** (live page, 29 December 2026; cut with "..." only, never reword):
+  - Sarah M.: "I honestly wasn't sure if I'd actually use these or just let them sit in my downloads folder. But I made my first paracord collar the same weekend. It sold within 3 days on Etsy for $18. I know that doesn't sound like a lot but it genuinely made my week."
+  - Linda K.: "I've tried making collars before from random YouTube videos and it was a mess every time. The patterns here are so much clearer. I made 4 collars over one weekend to give as gifts and my sister immediately asked me to make two more for her dogs. Might actually turn this into a side thing."
+  - Jess R.: "The pricing calculator alone was worth it for me. I had no idea I was undercharging by almost $8 per collar. I used the seasonal calendar to plan ahead for Christmas — already have 11 orders lined up. Really glad I picked this up."
+- **Page also shows:** $32 crossed out against $17.99 (44% off), instant and lifetime access.
