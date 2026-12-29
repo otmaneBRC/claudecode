@@ -6,8 +6,8 @@ Worked out from four pages the user chose as good examples (29 December 2026), a
 
 | Section | Type | The picture | Shape |
 |---|---|---|---|
-| **Hero** | S, or a styled scene | Cover standing in the center, fan of inside pages behind, finished results in front. The most complete picture on the page | 4:5 or 3:4 |
-| **Offer / what you get** | S | Everything in the bundle, bonuses included. Same cover as the hero, different arrangement: open book or binder, flat lay, or box set | 1:1 or 3:4 |
+| **Hero** | S, or a styled scene | Rich cover standing in the center, two rows of designed pages behind, large finished results in front. The most complete picture on the page | 4:5 or 3:4 |
+| **Offer / what you get** | S | Everything in the bundle: bonus books with their own photo covers standing behind the main book, open binder in front | 1:1 or 3:4 |
 | **Inside look, "every X has its own page"** | S | One page large and straight, readable, with the finished result beside it. Or a clean grid of 6 pages | 1:1 |
 | **Categories or chapters** | S | One image per category: 4 to 8 of its pages behind, 4 to 8 of its results in front. Same arrangement each time, colors change with the results | 1:1 |
 | **How many, levels, regions** | S + labels | Pages or results in order, 2 to 4 labels with thin arrows. "93 Beginner" | 1:1 |
@@ -15,7 +15,7 @@ Worked out from four pages the user chose as good examples (29 December 2026), a
 | **What you'll make / use it for** | P | A gallery of 4 to 6 different moments: close-up, wide, hands, result in place | 4:3 |
 | **Feeling banner** | P | The best moment of the hobby, wide, with empty dark or calm space for the headline | 2:1, plus a 3:4 version for phones |
 | **Problem / before and after** | P | Two photos, same angle, same light: the usual mess, then the finished result. Tools must belong to this craft | 1:1 each |
-| **Bonuses** | S, or P detail shot | One per bonus: its cover, 2 pages, one object that explains it. Smaller and simpler than the main product | 4:3 or 3:2 |
+| **Bonuses** | S, or P detail shot | One per bonus: its own photo cover, 3 or 4 of its own pages, 2 to 5 objects from its subject. Worth buying alone | 4:3 or 3:2 |
 | **Who it's for** | P | One person's hands or workspace, or none | 4:3 |
 | **Reviews** | Real customers only | Their phone photos, untouched. Ask buyers for them | as sent |
 | **Pricing, second offer** | S or styled scene | Reuse the hero, or the finished star example with the bundle small below it | 1:1 |

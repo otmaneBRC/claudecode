@@ -1,77 +1,74 @@
-# Studio designs
+# Studio designs: photographing the product
 
-For "what do I get?". It should look as if a packaging designer built the files, printed them, and a studio photographed them.
+For "what do I get?". The covers and pages are already designed (`product-design.md`). This step arranges and lights them so they look like a full, heavy, expensive set.
 
 ## The arrangement
 
-Pick one per image and vary them down the page:
+Vary these down the page:
 
-1. **Family photo** (hero, categories): fan of pages behind, cover upright in the middle, results in front.
-2. **Open and closed** (offer): closed cover standing, the same book or binder open in front, large, results along the edge.
-3. **Flat lay** (offer): everything seen straight from above in a neat grid with even gaps, on one surface.
-4. **One page, one result** (inside look): a single page upright and straight to camera, the result it teaches beside it.
-5. **Grid** (range): six pages in two rows, straight, same size, soft shadow, white background.
-6. **Lined up with labels** (levels, counts): three pages stepping back, 2 to 4 labels with thin curved arrows.
-7. **Small set** (bonus): cover, two pages, one object.
+1. **Family photo** (hero, categories): fan of pages behind, main book in the middle, results in front.
+2. **Full set** (offer): pages at the back, bonus books standing in the next row, main book in front of them, open binder and results at the front edge.
+3. **One page, one result** (inside look): a page large and straight, the result it teaches overlapping its corner.
+4. **Grid** (range): six pages in two rows, straight, same size.
+5. **Lined up with labels** (levels, counts): three pages stepping back, 2 to 4 labels with thin curved arrows.
+6. **Bonus set:** its cover in the middle, 3 or 4 of its own pages behind, 2 to 5 of its own objects in front.
 
-**What makes it look designed**
-- One clear star at 40 to 50% of the height. Nothing covers its title.
-- Overlap everything a little. Gaps between single objects look like clip art.
-- Biggest and darkest low, lightest at the top. The outline forms a rounded triangle or an arch.
-- Real thickness: a spine, page edges, a binder ring, a slight curl at a paper corner.
-- Each page in the fan has a different photo and color.
-- True sizes: a lip balm is not as tall as a jar.
-- Straight verticals: camera level, long lens, no wide-angle bending.
+A top-down flat lay with gaps between things is the weakest choice for books: they lose thickness and look like a list. Use it only when real objects fill it edge to edge.
 
-**What makes it look cheap:** satin cloth, podiums, gold swirls, floating leaves, glow, glitter, reflections on a black floor, five icons, ribbons saying "BONUS", the same background fourteen times.
+## What makes it look expensive
 
-## Words on objects
+- **Full.** The group fills 90 to 95% of the image. No empty table between things.
+- **Layers.** At least four: back pages, second pages or bonuses, book, results. Each covers part of the one behind. Nothing important stands alone.
+- **Results are big and in front.** The main result is a quarter to a third of the image width, touches or overlaps the book, and shows its texture. It is what they are buying. A thin strip lying flat at the edge is the most common mistake.
+- **Different heights:** something stands, something leans, something lies, something is open.
+- **Echo.** The objects in front are the ones on the cover behind them. It ties page, book and result together.
+- **Thickness:** a spine, page edges, metal rings, glass walls, a real lid.
+- **Small rich things at the bottom edge:** a row of finished pieces, a few spilled beads, a wooden scoop. They fill gaps and give scale.
+- **Contrast:** dark or saturated book, light pages, glossy results.
+- **Order:** the book is still the clear star at 40 to 50% of the height, and its title is never covered.
 
-AI writes a title well and a full page badly.
-- Quote every readable word: cover title, one line under it, 3 to 8 page titles.
-- **Design inside pages from pictures:** a large photo of the result, a line drawing, a color strip, a small diagram. Ask for the rest as "neat thin gray lines standing for text, too small to read".
-- When the text must be readable (one page, close up), use the user's real page as an upload. Otherwise do not make that image.
+**Cheap signs:** blank surfaces, identical covers, objects in a row with equal gaps, cream on cream on cream, tiny results, satin cloth, podiums, gold swirls, leaves floating, glow, black mirror floors.
 
 ## Background
 
-- First choice: **transparent**, so it sits straight on the page color. Ask for a soft shadow under the objects that is part of the image.
-- If the tool returns a solid background or a drawn checkerboard, ask for the exact section color as a flat hex background.
-- A plain white background works on white pages only.
+- First choice: **transparent**, with a soft ground shadow in the image, so it sits on the page color.
+- If that fails, a flat background in the section's exact hex. Not the same color as the covers.
 
 ## Template
 
-```text
-Create a finished product image for the [section] of a sales page, [shape, such as 4:5 vertical]. It must look like a professional studio product photograph of real printed materials, art-directed by a packaging designer.
+Send it in the same chat, after the designs are approved.
 
-PRODUCT
-[The locked block: cover, inside pages, star example, supporting results, colors.]
+```text
+Now photograph the finished product. Use the exact designs made above in this chat: [the main cover], [the six pages], [the bonus covers]. Print them on real objects without changing their pictures, words or colors.
+
+Create a finished product image for the [section] of a sales page, [shape]. It must look like an expensive studio product photograph of a full, generous set.
 
 WHAT THE BUYER MUST SEE IN ONE SECOND
 [One sentence.]
 
-ARRANGEMENT
-- Middle: [cover, its height in %, which way it turns].
-- Behind: [number of pages, how they fan, what is on each, exact titles].
-- Front: [results, by name, which is largest, how they overlap].
-Everything stands or rests on the same ground line and overlaps slightly, forming one compact group. The group fills about 90% of the image with a small even margin. Nothing is cut off. Nothing covers the cover title.
+ARRANGEMENT, from back to front, tightly overlapped
+- Back: [how many pages, how they fan, tops and photos visible].
+- Behind the book: [bonus books or second row].
+- Center: [the main book: format, thickness, height in %, which way it turns].
+- Front, large and close: [main result, width in %, how it overlaps the book. Second and third results. What fills the front edge].
+The group fills about 93% of the image. No gaps between objects and no object standing alone. Nothing covers the words on the main cover. Nothing is cut off.
+
+RESULTS
+[How each is built and what it is made of, exact enough that a maker would approve.]
 
 CAMERA AND LIGHT
-Camera level with the middle of the cover, long lens, straight verticals, everything sharp. One large soft light from the upper left. All shadows fall to the lower right: thin and dark where an object touches the ground, soft further out.
-
-MATERIALS
-[Matte printed cover with a visible spine and page edges, thick uncoated paper, and the real textures of the results.]
+Camera level with the middle of the book, long lens, straight verticals, everything sharp. One large soft light from the upper left and a gentle second light from the right that brings out texture and gloss. Shadows fall to the lower right, thin and dark where things touch, soft further out. Deep, clean contrast.
 
 BACKGROUND
-[Fully transparent, with only the soft ground shadow. / Flat [hex], no gradient.]
+[Fully transparent, with only the soft ground shadow. / Flat [hex].]
 
-TEXT, exactly as written, each once:
-[Cover: "..."  Pages: "..." "..." "..."]
-All other page content is photos, line drawings and thin gray lines too small to read.
+TEXT
+Only the words already printed in the designs, unchanged.
 
 KEEP OUT
-Extra words, badges, icons, decorations, glow, hands, other brands.
+Extra words, blank covers or pages, repeated covers, cloth, podiums, glow, hands, other brands.
 ```
 
 ## Labels version
 
-Add: "Leave clear space on the right for labels" and build them in the page. If they must be in the image: 2 to 4 labels, each a number and 1 or 2 words, dark sans serif, the number in the accent color, one thin curved arrow each, on a plain light background.
+Build labels in the page when possible. If they must be in the image: 2 to 4, each a number and 1 or 2 words, dark sans serif, the number in the accent color, one thin curved arrow each.

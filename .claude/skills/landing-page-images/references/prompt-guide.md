@@ -32,28 +32,32 @@ The prompts here are written to work in both.
 
 ## Keeping one look across the page
 
-1. Make the hero first and get the cover right.
-2. In the same chat, begin each next prompt with: **"Use exactly the same [book cover, pages and star example] as in the first image. New arrangement:"** and then paste the prompt. The PRODUCT block still goes in.
-3. If it drifts, upload the hero itself: "Image 1 is the product. Keep its cover, colors and title identical."
-4. A new chat for photos with no product pages in them. Keep the star example's description word for word.
+1. Make the designs first: main cover, pages, bonus covers. Get each one right before the next.
+2. In the same chat, begin each photo prompt with: **"Use the exact designs made above in this chat."**
+3. If the tool changes a cover, save the three design images and add them to the message: "Image 1 is the main cover. Image 2 holds the inside pages. Image 3 holds the bonus covers. Print them exactly as they are." These are the tool's own images, so nothing private is uploaded.
+4. Make each new photo from the designs, not from the last photo. Copies of copies get soft.
+5. A new chat for photos with no product pages in them. Keep the star example's description word for word.
 
-## Using real pages (optional, best quality)
+## Using real pages (best quality, and the honest one)
 
-Offer it once. If they have the PDF here, turn 4 to 8 pages into pictures for them. Then add to the prompt:
+Ask once. If they send the PDF here, pick the 6 to 8 best-looking pages and turn them into pictures (`pdftoppm -r 200 -png`). They replace design steps A or B. Then add to the photo prompt:
 
 ```text
 UPLOADED PAGES
 Image 1 is the real front cover. Images 2 to [n] are real inside pages. Print them on the cover and sheets in this picture exactly as they are: same layout, words, photos and colors. Only bend and light them to fit the scene. Do not redraw, reword or add anything to them.
 ```
 
-and remove the lines that describe the cover and pages. Small print can still smudge. For a page that must be perfectly readable, ask for the scene with a blank white sheet and place the real page on it in Canva.
+Small print can still smudge. For a page that must be perfectly readable, place the real page over it in Canva afterwards.
 
 ## Fix prompts
 
 Always: one fault, then what must stay.
 
 - **Wrong word:** "Change only the title on [object] to exactly "[text]". Keep its font, size, color and everything else identical."
-- **Garbled small print:** "Replace all small text on the pages behind with thin even gray lines. Keep titles, photos and layout identical."
+- **Looks plain or cheap:** go back to the design. "Redesign this cover. A rich close photograph of [results] fills the lower 60% and runs off the edges. Make "[number]" three times larger. Add [tag] and a row of three facts. It must look like a 40 dollar book." Then photograph it again.
+- **Identical bonuses:** "Give each cover its own photo and color: [list]. Keep the shared layout."
+- **Results too small:** "Make the [result] about twice as large and move it in front of the book, overlapping its lower corner. Close the gaps between objects."
+- **Garbled small print:** "On [page], set the text again, larger and shorter, exactly: "...". Keep the photo and layout." Fix it in the page design, then photograph again.
 - **Different cover:** "Replace the book with the exact one from the first image: same cover, colors, title and spine. Keep the arrangement."
 - **Floating objects:** "Rest every object on the same ground. Add a thin dark shadow where each touches it, softer to the lower right. Change nothing else."
 - **Too crowded:** "Remove [items]. Make [star] about 20% larger. Keep the rest where it is."

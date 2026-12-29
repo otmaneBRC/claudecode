@@ -29,7 +29,7 @@ They use **two kinds of picture and never blur them.** Studio designs show what 
 ## Mabel's Button Tin: funnel-neck jacket pattern
 
 - **One star example in every image.** The same pink checked jacket is cut, pinned, half sewn, lined, buttoned and hung. The page reads like one real project.
-- **Pages made of drawings, not words.** The booklet shows clean line drawings, so there is nothing to misspell. The smartest trick of the four.
+- **Pages made of detailed drawings.** The booklet shows many technical line drawings, so it is full, useful and has little to misspell.
 - **Colors from the cloth:** blush, cream, plum. Flowers, thread, buttons and the page's own buttons repeat them.
 - **Styled scene hero:** jacket on a stand, the largest thing by far, then tablet with a play button, booklet, pattern pieces.
 - **Step photos are taken from above** on a worn wooden table with window light, loose threads and a sewing machine half in frame.
@@ -47,6 +47,17 @@ They use **two kinds of picture and never blur them.** Studio designs show what 
   - The "before" photo has chisels and wood shavings, which belong to a woodworker. The "after" box carries another brand's name, "Paws & Patterns".
   - Reviews have portraits but no customer photos of collars they made.
 
+## The bonus images, looked at again
+
+- **Freestone, "Trout Hatch Calendars":** a sunrise over a river fills the cover. White title, orange "Bonus guide" tag, "7 regions, 80 hatches, 12 months" along the bottom. Behind it, three real calendar pages. In front, three flies. A whole product.
+- **Beauty Crafts, "Ingredient Substitution Guide":** the cover photo shows bowls of shea butter and wax, and the same bowls stand in front of it, so the book seems to spill out onto the table. Four table pages behind, each with its own photo.
+- **Beauty Crafts, "Maker Workbook":** one sheet lies in front, half filled in by hand in blue ink, with a pen on it. You see yourself using it.
+- **Freestone's offer image:** four pages, three bonus books, clipboard, binder, a second open binder, fly box, thread and pencil. Five layers, no gaps, and the yellow "250+" still wins.
+
+## A rejected set: Loomly, first version of this skill
+
+Correct, clean, well lit, spelled right, and worthless to look at: blank cream covers, five identical leaflets, charts alone on white, thin bracelets at the edge, wide gaps. **Clean is not valuable.** The one good part was the wide beaded cuff in the second image: large, standing, every bead visible. It should have been twice the size and in front of the book.
+
 ## Rules taken from all four
 
 1. The bundle image: **pages behind, cover in the middle, results in front.**
@@ -55,5 +66,5 @@ They use **two kinds of picture and never blur them.** Studio designs show what 
 4. Show range by making things different, not by adding more of the same.
 5. Two brand colors and one neutral.
 6. Clean or transparent backgrounds for studio designs. Full real places for photos.
-7. A few exact titles. No sentences.
+7. Covers and pages full of designed content: pictures, tags, tables, steps. All words written out in the prompt.
 8. Nothing decorative that is not from the craft.

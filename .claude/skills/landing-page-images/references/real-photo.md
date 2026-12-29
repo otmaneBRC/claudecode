@@ -34,7 +34,7 @@ Do not write: 8K, hyperrealistic, ultra-detailed, cinematic, stunning, perfect, 
 Create a photorealistic image for the [section] of a sales page, [shape]. It must look like a real, unposed photograph, not an illustration or a render.
 
 PRODUCT
-[The locked block, or only the star example when no book or pages are in the photo.]
+[The star example, in the same words as in the other prompts. Leave books and pages out unless the moment needs one.]
 
 THE MOMENT
 [Who or whose hands, doing what, at which exact stage. What is finished and what is not yet.]
