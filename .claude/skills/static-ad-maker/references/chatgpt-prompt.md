@@ -16,7 +16,7 @@ Only the static the user gave gets uploaded. Never ask for a brand sheet, logo o
 
 ## With a reference
 
-First read the reference slot by slot: what each text does (callout, promise, proof, label, button), its word count, which one is biggest. Then write a new line for each slot that does the same job for this product and avatar, about the same length or shorter, using the drill in `image-copy.md`. **Your headline must beat the reference's in the duel.** Do not translate the old line word by word and do not describe the design at length: the picture already shows it. Drop a slot that has nothing true to say.
+First read the reference slot by slot: what each text does (callout, promise, proof, label, button), its word count, which one is biggest. Then write a new line for each slot that does the same job for this product and avatar, about the same length or shorter, using the drill in `image-copy.md`. **Your headline must beat the reference's in the duel.** Do not translate the old line word by word and do not describe the design at length: the picture already shows it. **Then cut to two or three text pieces and one hero,** even when the reference has more. Name the spots that stay empty.
 
 Follow its layout, type style, kind of photo and mood. Use the brand's own name and colors by default. If the user wants the reference's colors, keep them.
 
@@ -39,7 +39,7 @@ TEXT ON THE IMAGE, exactly as written, each once:
 
 RULES
 - Use only the text above and the brand name. Spell every word exactly as written.
-- If the reference has a text spot not listed here, leave it empty.
+- If the reference has a text spot, label, badge, icon or button not listed here, leave it out and let the picture or empty space fill the gap.
 - The photo looks real: natural light, true texture, a real shadow, no glow.
 - [One thing likely to go wrong in this design.]
 ```
@@ -71,17 +71,16 @@ It is for [avatar in their situation]. In one second they must understand: [the 
 
 LAYOUT
 - Top 29% of the frame: brand name, then the headline in two or three lines, centered, with clear space around it.
-- Middle 62%: the picture, edge to edge. The product fills most of it. [Labels: where.]
+- Middle 62%: the picture, edge to edge. The product fills most of it.
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-[A real photograph, unposed, no retouching. [Subject doing something], [place], [two objects from their real life]. [Light from where]. Taken on a phone from [height and distance], subject slightly off center. Visible [real textures and one small flaw].]
+[A real photograph, unposed, no retouching. [One hero: the finished result, filling most of the picture], [one helper: a hand, a pet or a second object], [plain surface or soft room behind]. Nothing else in the frame. [Light from where]. Taken on a phone from [height and distance], subject slightly off center. Visible [real textures and one small flaw].]
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline: "..."
 Strip: "..."
-[Label left: "..."  Label right: "..."]
 
 RULES
 - Use only the text above and the brand name. No other words, labels, buttons or small print.
@@ -101,7 +100,7 @@ For a joke or story that should look like someone's own phone photo.
 Create a vertical 4:5 image that looks like an ordinary phone photo someone posted, with caption text added in the app.
 
 PHOTO
-A real photograph, unposed, no retouching. [Hand holding the finished product], [real place in use], [two objects from the craft], [pet or person partly cropped, looking at the product]. [Everyday light]. Taken on a phone from [the maker's own eye level]. Visible [skin lines, fabric weave, worn surface, one loose thread]. Nothing is arranged.
+A real photograph, unposed, no retouching. [Hand holding the finished product], [real place in use], [one helper: a pet partly cropped, or one tool of the craft]. [Everyday light]. Taken on a phone from [the maker's own eye level]. Visible [skin lines, fabric weave, worn surface, one loose thread]. Nothing is arranged.
 
 CAPTION, exactly as written, once:
 "[line 1] / [line 2] / [line 3]"
@@ -133,6 +132,7 @@ Keep everything else the same: layout, all other text, logo, colors, photo and c
 
 - **Off brand:** "Change only the brand look: background [hex], headline and strip [hex], accent [hex] used once, headline in [type style], brand name small at the top center."
 - **Text too big or crowded:** "Make the headline smaller so it takes two lines and about a fifth of the image height, with clear space around it. Make the picture larger. Remove [items]."
+- **Too much on it:** "Remove everything except the headline, the bottom strip, the brand name and [the hero]. Make [the hero] larger so it fills the picture. Leave the freed space empty."
 - **Hard to read small:** cut words first, then: "Replace the headline with exactly: "..."."
 - **Looks AI-made:** "Replace only the picture with a real, unposed phone photograph: [subject, place, window light, textures, one flaw]. No retouching, no studio backdrop."
 - **Wrong spelling:** "The headline must read exactly: "..." Replace only that text."

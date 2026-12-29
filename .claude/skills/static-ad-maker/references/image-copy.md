@@ -38,16 +38,16 @@ Each works because it makes one reader think "that's me" or "I want that" before
 
 ## The small words
 
-Every slot has one job. If it repeats another slot, cut it.
+**Default: the headline and one plain line, nothing else** (`look.md`, first rule). The rest of this list is for the rare third piece, or for a layout the user asked for. Before adding one, ask what breaks without it. Usually nothing, and it belongs in the primary text.
 
 - **Line under the headline: say plainly what it is.** The braver the headline, the plainer this line. "Pikewell shows you how to build a permanent HO switching shelf." Without it, an insider headline is a riddle.
 - **Eyebrow above the headline:** who it is for or a number. 2 to 4 words.
-- **Labels and arrows:** what the buyer gets, not what the maker did. "No needles", not "deep peptide delivery". 2 to 4 words, all the same grammar, each a different reason. Three beat four.
+- **Labels and arrows:** what the buyer gets, not what the maker did. "No needles", not "deep peptide delivery". 2 to 4 words, all the same grammar, each a different reason. One is usually enough.
 - **Four small icons:** each one kills a fear. "No expensive setup" works. "Make & package" says nothing.
 - **Number badges:** the number large, the noun small, only numbers that mean more value. "60 track plans."
 - **Lists of what is included:** name each item by the job it does. "Pricing calculator" becomes "What to charge, worked out". "Bonus resources" gets cut or named.
-- **Comparison rows:** pairs on the same point, so the eye can jump across. "500+ photos and drawings" against "A few diagrams". Three or four rows. Save one row for a line they will repeat to a friend, like "More shelf decor than workshop tool".
-- **Caption boxes:** each box answers the thought the last one caused. Question, answer, first step. The first box carries the hook alone. The brand name comes late or not at all.
+- **Comparison rows:** pairs on the same point, so the eye can jump across. "500+ photos and drawings" against "A few diagrams". Three rows at most, and only when the user wants a table. Save one row for a line they will repeat to a friend, like "More shelf decor than workshop tool".
+- **Caption boxes:** each box answers the thought the last one caused. Two boxes at most. The first box carries the hook alone. The brand name comes late or not at all.
 - **Button or last line:** the next small step, in their words. "Find a plan for your shelf", "See the 5 projects". Not "Learn more".
 - **Offer line:** after the desire, never instead of it. Exact and true today.
 

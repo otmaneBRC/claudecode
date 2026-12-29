@@ -53,22 +53,21 @@ First settle the message with `message.md`. The strongest picture found so far i
 - **The number made physical.** 11 order slips on a craft table, not "11 orders" in a circle.
 - **The cost in a pile.** Everything they already bought, beside the one thing.
 - **The product at the moment it works.** Not standing on a podium.
-- **The whole offer laid out.** Everything they get, seen from above.
 - **The buyer's own mess.** Their desk, drawer or notebook as it looks today.
 
-Choose the plainest one that works. Reject it if it is a trick or a costume (see the list in `look.md`), a stock-photo smile, a person pointing at nothing, floating icons, a glowing gradient, or anything that could sell another product.
+Choose the plainest one that works, with one hero in it. Reject it if it is a trick or a costume (see the list in `look.md`), a stock-photo smile, a person pointing at nothing, floating icons, a glowing gradient, or anything that could sell another product.
 
 ## 4. Pick the style
 
 | You have | Start with |
 |---|---|
 | A clear, attractive product | Product shot + headline |
-| A strong offer with many parts | Whole offer laid out, or price table |
+| A strong offer with many parts | The finished result + headline. The parts go in the primary text |
 | A great real review | Review card |
 | A failed solution everyone knows | X-out or us vs them |
 | A change people can see | Before and after, drawn or real |
-| A product nobody has seen | Callouts with arrows |
-| A digital product | Printed pages or screen beside the finished result |
+| A product nobody has seen | The product at work, one label |
+| A digital product | The finished result, large. No pages, no screen |
 | One brutal, clear sentence | Text only |
 
 A batch of three: one leader built on a winning pattern, one from a different pattern or a proof, one native post. Different messages and pictures, one brand look.
@@ -79,11 +78,11 @@ First look at the nineteen patterns in `winners.md`. They have run and the user 
 
 - **Product + headline.** The finished product or result fills the picture area, slightly off center.
 - **Compare.** Two equal photos with a thin gap: left the old way, right the result. One 2 or 3 word label on each.
-- **Review.** Headline is the strongest 4 to 8 words of the quote. Photo behind. A white card low in the picture with one more line of the quote, the name and "verified order". No invented face, no stars the customer did not give.
-- **Callouts.** One product photo. Three thin lines to labels of 2 or 3 words.
-- **What you get.** Everything included, laid out on one table from above. The strip carries the price.
+- **Review.** Headline is the strongest 4 to 8 words of the quote. Photo behind. A small white card low in the picture with the name and "verified order". No invented face, no stars the customer did not give.
+- **Callout.** One product photo, one thin line to one label of 2 or 3 words.
+- **What you get.** Only when the user asks. Everything included, laid out neatly from above, no labels.
 - **Now vs later.** Two objects or price tags side by side, one number each.
-- **Three reasons.** Product on one half of the picture area, three lines of 3 or 4 words on the other.
+- **Three reasons.** Only when the user asks. Product on one half, three lines of 2 or 3 words on the other.
 - **Number.** The headline is the number and what it counts. The picture shows it being true.
 - **Text only.** Headline of 4 to 9 words on the brand background, half the image empty, logo and strip in place.
 

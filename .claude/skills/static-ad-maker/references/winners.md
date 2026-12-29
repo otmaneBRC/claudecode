@@ -4,13 +4,28 @@ Twenty-one statics the user sent on 29 December 2026 as winning ads: first nine 
 
 Start here before inventing. For Collarly, build from these. For another product, use the patterns below with that product's own result in the picture.
 
+**Borrow the idea, not the amount.** Several of these carry far more text than the user now wants. The limit is two pieces of text, 18 words, one hero (`look.md`, first rule). Use the crowded ones like this:
+
+| Pattern | Keep | Drop |
+|---|---|---|
+| 3, 9 | Headline and photo | The small lines |
+| 4 | The collar in the center | The checklist, badges, arrow and most of the tools |
+| 5, 14, 17 | The first caption box, and one more at most | The rest of the story: it becomes primary text 2 |
+| 10 | Product in the hand, headline | Arrows and labels, or keep the single strongest one |
+| 12 | Sharp and colored against grey and blurred, one short label each | The tick lists |
+| 13 | Two big products, the four-word headline | The burst, or the offer. One of them, not both |
+| 15 | Product stack and headline | The list. The offer goes in the Meta headline |
+| 16 | Finished product beside its gift box | The four icons and the side card |
+| 18 | The finished pieces | Badge, eyebrow and loose materials |
+| 19 | The scene, the headline, the plain line | The three number shapes and the footer |
+
 ## What nearly all of the first nine share
 
 1. **The finished result is the star.** All nine show a beautiful, finished collar, big and close: about a third to half of the image. Real cloth weave, neat stitching, a solid buckle. The viewer wants to have made it. The product itself is a set of printable patterns, yet no ad leads with a page.
 2. **They sell a desire, not a pain.** First sale, a style people buy, a new hobby. None opens with a failure.
 3. **The best return repeats the page's promise.** The top two say "first sellable one" and "styles pet owners want to buy". Hooks about price, supplies, a hobby or a side hustle came behind them.
 4. **One thing to read first.** One headline of 4 to 9 words, or two short beats, in 2 or 3 lines and about a fifth of the height. Everything else is much smaller and can be skipped.
-5. **Then one line saying what it is.** "100 pet collar patterns" plus one or two extras, once, near the bottom. (Not on 8, a pure joke post.)
+5. **Then one line saying what it is.** "100 pet collar patterns", once, near the bottom. (Not on 8, a pure joke post.)
 6. **Color comes from the collar.** The background, headline and props repeat colors already in the fabric, so it looks designed. Two or three colors, never a random bright one.
 7. **It looks made by hand, for real.** Thread, scissors, folded fabric, a pattern page, an adult hand with a sleeve. Few props, all from the craft.
 8. **Dogs behave like dogs.** They wear the collar and look off to the side, or lean into a phone photo half cropped. Never posing into the lens.
@@ -49,7 +64,7 @@ The user calls these winners. No results were seen for them, except that the yel
 **What they add to the first set**
 - **Dark works too** (10, 19): white or cream text, one warm accent, the product lit.
 - **Capitals can work** when the headline is short, heavy and has room. Long capitals on four lines (18) are the slowest to read of the twelve.
-- **Small text pieces are fine when they are alike:** same shape, same size, evenly spaced, 3 or 4 of them. Mixed badges, pills and stars look messy.
+- **Rows of labels, badges, pills and icons are the part to leave behind.** The user finds them too much.
 - **A sewn label or buckle can carry the brand name** and came out clean in several. One word only.
 - **Show it finished and packaged** when the promise is selling.
 
@@ -70,7 +85,7 @@ The user calls these winners. No results were seen for them, except that the yel
 - **Do not repeat the weak spots:**
   - The brand looks like three companies: the name appears as a red serif, thin spaced capitals and the real logo. Always use the real logo.
   - Tiny text nobody can read on a phone: the small lines in 2, 3 and 9. Cut them or make them larger.
-  - Too many small pieces in 4: two badges, an arrow, a checklist and a button. Two is enough.
+  - Too many small pieces in 4: two badges, an arrow, a checklist and a button. Drop them all.
   - Nonsense letters on the metal tag in 9. Ask for plain metal with no engraving.
   - The collar in 6 floats on a gradient with hardly a shadow. Put it on a real surface.
 

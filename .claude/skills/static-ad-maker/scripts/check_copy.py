@@ -4,8 +4,9 @@
 Usage: python3 check_copy.py ad.json   (one ad object, or a list of them)
 {"name": "...", "image": ["main", "second"], "primary": ["", "", ""],
  "headlines": ["", "", ""], "description": "", "prompt": "optional", "style": "optional"}
-The first item of "image" is the headline on the image. Limits: 25 words, "style": "review" 30, "native" 55 (phone photo with captions),
-"labels" 35 (headline plus 3 or 4 matching labels), "offer" 45 (whole offer), "table" 45.
+The first item of "image" is the headline on the image. Each item is one piece of text; leave out the logo.
+Limits: 3 pieces and 18 words. "style": "review" or "native" 20 words, "compare" 4 pieces and 20 words,
+"full" 5 pieces and 30 words (only when the user asked for a list, table or whole offer).
 "reference": true when the user gave a static to follow and uploads it with the prompt.
 FIX = change it. LOOK = judge it. Exit code 1 if anything needs fixing.
 """
@@ -66,8 +67,12 @@ def check(ad):
     words = sum(len(x.split()) for x in image)
     print(f"  words on image: {words}")
     style = ad.get("style")
-    limit = {"review": 30, "table": 45, "native": 55, "labels": 35, "offer": 45}.get(style, 25)
-    if words > limit: fix(f"{words} words on the image, max {limit}")
+    limit, pieces = {"review": (20, 3), "native": (20, 2), "compare": (20, 4), "full": (30, 5)}.get(style, (18, 3))
+    if words > limit: fix(f"{words} words on the image, max {limit}: move the rest to the primary text")
+    if len(image) > pieces: fix(f"{len(image)} pieces of text on the image, max {pieces}")
+    elif len(image) == 3 and style is None: look("three pieces of text; does the ad fail without the third?")
+    for x in image:
+        if re.search(r"guarantee|money.back|refund|instant (access|download)|bonus", x, re.I): fix(f"belongs in the primary text, not on the image: {x!r}")
     if image:
         w = len(image[0].split())
         two_beats = len(re.findall(r"[.?!](?:\s|$)", image[0])) > 1

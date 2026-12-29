@@ -259,7 +259,7 @@ $17.99, one time. Print your first pattern today.
 - Risky with Meta: "Are you over 70 and unsteady?" → tells the reader their age and condition.
 - "For the parent who grabs the car door to stand up" → right moment, but 10 words is a wall.
 - **Headline: "Still grabbing the car door?"** Five words. The photo shows an older hand on a door frame, so the person is in the picture.
-- **Labels:** "Clicks in here" / "Holds 300 lb"
+- **One label:** "Holds 300 lb". The reference had three arrows. The photo already shows where it clicks in.
 - **Strip:** "The car door handle for safer exits"
 
 Primary text openings, each a different argument:
@@ -278,9 +278,10 @@ Description: "Fits in the glovebox"
 
 **Why this design:** review cards stayed live longest in the 932-ad study (small sample), and this product has a real review with the exact result the buyer wants. The first idea was a printed review card on a craft table with a green band. It had 32 words and a color that is not the brand's, so it failed the look gate and was cut down to this.
 
-**On the image** (30 words, the review limit)
+**On the image** (18 words)
 - Headline: "It sold within 3 days on Etsy"
-- Card: "I made my first paracord collar the same weekend." / "Sarah M., verified order. One customer's result."
+- Card: "Sarah M., verified order"
+- Moved to the primary text: that she made it the same weekend, and that it is one customer's result
 - Strip: "100 pet collar patterns, print at home"
 
 ```text
@@ -298,17 +299,16 @@ It is for people who like making things at home and want to sell one. In one sec
 
 LAYOUT
 - Top 29% of the frame: brand name, then the headline in two lines, centered, with clear space around it.
-- Middle 62%: the photo, edge to edge. Low in the photo, a white card with rounded corners, about 88% of the width and a fifth of the photo's height.
+- Middle 62%: the photo, edge to edge. Low in the photo, a small white card with rounded corners, about half the width.
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
 
 PICTURE
-A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, a small pair of scissors and one cut cord end beside it. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring. The collar fills most of the width and its buckle stays visible above the card.
+A real photograph, unposed, no retouching. A finished navy and gold paracord dog collar lying on a worn kitchen table, one cut cord end beside it. Nothing else in the frame. Soft window light from the left. Taken on a phone from standing height, collar slightly off center. Visible cord texture, one slightly uneven weave, a few crumbs of thread. The collar is one continuous woven band with one side-release buckle and one metal ring. The collar fills most of the width and its buckle stays visible above the card.
 
 TEXT ON THE IMAGE, exactly as written, each once:
 Headline, with quotation marks: "It sold within 3 days on Etsy"
-Card, first line, with quotation marks: "I made my first paracord collar the same weekend."
-Card, second line, smaller: "Sarah M., verified order. One customer's result."
+Card: "Sarah M., verified order"
 Strip: "100 pet collar patterns, print at home"
 
 RULES
@@ -320,4 +320,66 @@ RULES
 - No star rating and no picture of the customer.
 ```
 
-The primary texts, headlines and description follow as in Example 3, but built on the sale, not on the failed videos.
+The primary texts, headlines and description follow as in Example 3, but built on the sale, not on the failed videos. They carry "one customer's result".
+
+---
+
+## Example 6: a crowded static, cut down (Loomly)
+
+The user rejected this one: "too much details and information", the visual "not good", the text "too long and a lot". Study what went wrong, it is the most common mistake.
+
+**What was on it:** about 40 words in seven places. A bar on top ("Learn to weave. Learn to sell."), a callout, a headline, a list of three features, a logo box with a product line, a guarantee bar, a title on the chart. The picture had a woman without a face, a paper chart, a tablet with a play button and a bracelet.
+
+**Why the picture failed:** the bracelet is the thing she wants to make and be asked about. It was the smallest object, a thin strip at the bottom. The largest was a sheet of paper.
+
+| Piece | Verdict |
+|---|---|
+| "Do you sell these?" Next time, say yes. | **Keep.** A moment every maker has had, with a payoff. 8 words |
+| 50 patterns for bracelets and matching earrings | Keep, shorter: "50 bead loom patterns" |
+| Learn to weave. Learn to sell. | Cut. The headline already says it, better |
+| Crafty women who want money of their own | Cut. The headline picks them out |
+| Large-print charts. 3D lessons. Word-for-word selling replies. | Primary text |
+| 14-day money-back guarantee | Primary text or description |
+| Woman, chart, tablet | Cut. The bracelet on a wrist becomes the whole picture |
+
+**On the image** (12 words)
+- Headline: "“Do you sell these?” Next time, say yes."
+- Strip: "50 bead loom patterns"
+
+```text
+Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
+
+BRAND
+Background: warm cream #f6ece2, light and even. Headline and bottom strip: deep teal #12494d. Accent: gold #d8a449, used once.
+Headline type: bold rounded geometric sans serif, sentence case. All other text: the same family, semibold.
+Brand name: "Loomly" once, small, centered at the top, about 24% of the width, in black high-contrast serif letters, the two letters "o" in turquoise and teal.
+Bottom strip: full width, deep teal, one line of cream text.
+Calm, uncluttered, plenty of empty space.
+
+THE AD
+It is for women who make beaded jewelry and get asked if they sell it. In one second they must understand: people want what you make, and you can say yes.
+
+LAYOUT
+- Top 29% of the frame: brand name, then the headline in two lines, centered, with clear space around it. Line one is the question. Line two is "Next time, say yes." with one thin gold line under it.
+- Middle 62%: the picture, edge to edge.
+- Bottom 9%: the strip.
+The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.
+
+PICTURE
+A real photograph, unposed, no retouching. A close view of one adult woman's wrist resting on a plain light wooden table, wearing one wide loom-beaded bracelet. The bracelet has a clear diamond pattern in teal, cream and gold glass beads in straight even rows, with a small gold clasp. It fills about half of the picture and is in sharp focus. The end of a cream knitted sleeve shows at the edge. Nothing else in the frame. Soft daylight from the left. Taken on a phone from just above the table. Visible skin lines, tiny highlights on the glass beads, one bead sitting slightly uneven.
+
+TEXT ON THE IMAGE, exactly as written, each once:
+Headline: "“Do you sell these?” Next time, say yes."
+Strip: "50 bead loom patterns"
+
+RULES
+- Use only the text above and the brand name. No other words, labels, buttons or small print.
+- Spell every word exactly as written.
+- No paper, chart, tablet, phone, tools, loose beads or second bracelet.
+- No face, no icons, badges, stickers, borders or watermark.
+- No glow or gradient haze.
+- Keep text away from the edges and off the bracelet.
+- One hand with five normal fingers, one wrist.
+```
+
+Facts come from the rejected static, so check the product page before reusing them.

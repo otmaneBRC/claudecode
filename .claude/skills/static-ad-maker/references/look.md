@@ -2,6 +2,28 @@
 
 The user rejected the first batch of 15 statics made with this skill. Three reasons, and each one is now a rule: **no consistent branding, text too big and unclear for fast scrolling, pictures that look AI-made.** Nothing leaves without passing all three. The user then sent nine winners (`winners.md`), and the limits below were adjusted to fit them.
 
+## The first rule: one message, one picture
+
+The user looked at a finished static and said: **too much detail and information, the text too long, the visual not good.** A static is seen for a second. Every extra piece takes attention from the one that sells. The page and the primary text do the explaining. This rule beats every pattern, winner and example in this skill.
+
+**Text: two pieces.** The headline, and one plain line saying what is sold. A third short piece only if the ad fails without it.
+
+| Static | Pieces, logo aside | Words in all |
+|---|---|---|
+| Normal | 2, at most 3 | 18, aim for 10 to 15 |
+| Before/after or two-photo comparison | headline, 2 tiny labels, the line | 20 |
+| Review | the quote, the name, the line | 20 |
+| Native post | 1 or 2 caption boxes | 20 |
+| The user asks for a full offer, list or table | headline plus one list of 3 | 30 |
+
+**Picture: one hero.** The finished result people want, filling at least half of the picture area. One helper may support it: a hand, a dog or a second object. One small prop at the edge at most. If you need the word "and" twice to describe the picture, it is two pictures.
+
+**Never on the image; it goes in the primary text:** the feature list, the guarantee, how it is delivered, bonuses, a second promise, a callout line on top of a headline that already speaks to them, a slogan bar.
+
+**For a digital product, show what they will make, not what they will download.** Pages, charts, tablets and play buttons are weak pictures. The bracelet is the picture.
+
+**Cut until it breaks.** Take away one piece at a time, text or object. If the ad still works without it, it stays out. Stop when removing one more would leave a stranger not knowing what is sold or why to want it.
+
 ## 1. One brand, every time
 
 Someone who sees three of these ads in a week should feel it is the same company. Messages, pictures and layouts change. The brand never does.
@@ -29,16 +51,16 @@ Never pick a color because it "pops". Winners do use sage, pink or lilac, but th
 The person sees it small, moving, for about a second. Big text is not the same as clear text. Too much big text is a wall.
 
 - **Main headline: 4 to 9 words, in 2 or 3 lines,** about a fifth of the height. Two short beats may reach 12 words when the second beat is highlighted: "You've thought about it. Make your first one."
-- **Whole image: 25 words or fewer,** logo aside. A review may reach 30. A comparison table: 3 or 4 rows, about 45 words. Headline plus 3 or 4 matching labels: 35. A whole-offer layout: 45. Go over 25 only when the extra pieces are alike and skippable, and the headline still wins at a glance. A native story post may reach 55 in small boxes, if the first box works alone.
+- **Whole image: two pieces of text and 18 words or fewer,** logo aside. See the first rule for the few exceptions.
 - **Text takes about a third of the image, the picture at least half.** Text never fills the frame.
-- **Three sizes only:** headline, one supporting line, small label. The headline is about twice the supporting line.
+- **Two sizes:** the headline, and the one plain line at about half its size. Labels, if any, use the smaller one.
 - **Sentence case by default.** Capitals only for a headline of 9 words or fewer with room around it. Longer capitals are slow to read and look like shouting. Small labels may be capitals.
 - **One accent:** one or two words underlined or highlighted. Not a different color per line.
 - **Empty space** around the headline and near all edges.
-- **One picture, one idea.** A stack of five collars is one idea. A headline, a dog, five products, four labels and a button are not.
+- **One picture, one idea.** A tight stack of five collars is one hero. A person holding a page beside a tablet and a product is four.
 - **The finished result fills a third to half of the image.**
 - **The avatar callout is not a fixed opening.** Fifteen ads starting "DOG MOMS WHO SEW:" waste the four best words and look the same. Put the person in the picture, in the problem ("Homemade collar went wrong again?"), or in the strip.
-- The strip says what the product is, in 4 to 8 words, the same words on every static of the batch.
+- The strip says what the product is, in 3 to 7 words, the same words on every static of the batch.
 
 **Thumbnail test.** Imagine it 130 pixels wide. If the headline or the subject is lost, cut words or remove objects. Do not enlarge the text to save a long line. Shorten it.
 
@@ -82,4 +104,6 @@ Answer yes to all, or redo the design:
 4. Picture at least half, finished result a third or more, text about a third?
 5. Readable and understood at 130 pixels wide?
 6. Could someone believe a person took this photo?
-7. Is there anything to remove? Remove it, then ask again.
+7. Two pieces of text, three at most, inside the word limit?
+8. One hero in the picture, one helper at most?
+9. Is there anything left to remove? Remove it, then ask again.

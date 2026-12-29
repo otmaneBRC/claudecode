@@ -65,9 +65,10 @@ Read `references/message.md` and `references/image-copy.md` in full. The words a
 Then fill the design's slots:
 - **The headline: 4 to 9 words,** or two short beats up to 12. The desire, the problem or the promise, whichever hits hardest. Check it against the page's main headline: the closer the promise, the better it returned in the user's account.
 - The picture and the bottom strip finish the message: who it is for and what the product is. The strip keeps the same words across the batch.
-- 25 words or fewer on the whole image. Limits for reviews and native posts are in `references/look.md`.
-- Support points are outcomes in plain words, not features or ingredients. The job of each small slot is in `references/image-copy.md`.
-- Use fewer slots than the template has. A slot with nothing to say gets removed, not filled.
+- **Two pieces of text: the headline and one plain line saying what is sold. 18 words or fewer in all, 10 to 15 is better.** A third piece only if the ad fails without it. One hero in the picture, one helper at most. This is the user's rule after a static came back with too much on it; it beats every pattern and reference. Details and the few exceptions are at the top of `references/look.md`.
+- Features, guarantee, bonuses, delivery and second promises go in the primary text, never on the image.
+- A label, when one is truly needed, is an outcome in plain words, not a feature.
+- **A reference with many text slots gets cut to two or three.** Keep its layout and feel, and tell ChatGPT to leave the other spots empty. Fill them all only if the user asks for that.
 
 **Several statics:** each needs a different message and a different picture, inside **one brand look**. Never the same line on a new background, and never a new color scheme to look different. Three to five are enough for a launch. If the user asks for more, make the first three, get the look approved, then do the rest.
 
@@ -94,7 +95,7 @@ Then one more question: **is the headline better than the reference's, or only d
 
 Do not deliver a failing ad with a warning. Rewrite it.
 
-**Then the look gate.** Read `references/look.md` in full and answer its seven questions. One "no" means redo the design: on brand, clear in a second, believable as a real photo. The user rejected a whole batch for exactly these three.
+**Then the look gate.** Read `references/look.md` in full and answer its nine questions. One "no" means redo the design: on brand, almost empty, clear in a second, believable as a real photo. The user rejected finished work for exactly these.
 
 ## 5. Write the ad copy
 
@@ -126,8 +127,7 @@ From scratch, start with up to three lines on what the research showed, with lin
 
 **On the image**
 - Main: "..."
-- Second: "..."
-- [other slots]
+- Line: "..."
 - Two backup headlines to test on the same design: "..." / "..."
 
 **ChatGPT prompt** [with a reference, add: upload your reference with it]
@@ -154,7 +154,7 @@ After the last static, add only what the user must act on: a claim to confirm, w
 
 ## When the user sends a generated image back
 
-Shrink it to thumbnail size first, then zoom in. Run the look gate from `references/look.md`, honestly: brand, clarity, realism. Then compare every word with the approved copy and check product shape, logo, faces and hands, leftover pieces of the template's brand, extra text. With several images, put them side by side and judge whether they look like one brand. Say "ready" or list the faults, then give one fix prompt from `references/chatgpt-prompt.md`. Several rounds are normal.
+Shrink it to thumbnail size first, then zoom in. Run the look gate from `references/look.md`, honestly: too much on it, brand, clarity, realism. Then compare every word with the approved copy and check product shape, logo, faces and hands, leftover pieces of the template's brand, extra text. With several images, put them side by side and judge whether they look like one brand. Say "ready" or list the faults, then give one fix prompt from `references/chatgpt-prompt.md`. Several rounds are normal.
 
 ## New rounds
 
