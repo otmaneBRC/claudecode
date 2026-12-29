@@ -5,3 +5,6 @@ training-videos/
 
 # Which ads won stays private
 .claude/skills/static-ad-maker/references/brands/*-winners.jpg
+
+# Example pages by other companies stay private
+.claude/skills/landing-page-images/references/brands/good-*.jpg
