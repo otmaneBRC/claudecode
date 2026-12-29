@@ -75,7 +75,7 @@ A batch of three: one leader built on a winning pattern, one from a different pa
 
 ## 5. Blueprints
 
-First look at the nine patterns in `winners.md`. They have run and the user picked them. The ones below fill the gaps. All share one default frame, so the batch reads as one brand: **logo and headline on the brand background, top 29%. Picture 62%. Brand strip 9%.** Only the picture area changes.
+First look at the nineteen patterns in `winners.md`. They have run and the user picked them. The ones below fill the gaps. All share one default frame, so the batch reads as one brand: **logo and headline on the brand background, top 29%. Picture 62%. Brand strip 9%.** Only the picture area changes.
 
 - **Product + headline.** The finished product or result fills the picture area, slightly off center.
 - **Compare.** Two equal photos with a thin gap: left the old way, right the result. One 2 or 3 word label on each.

@@ -1,5 +1,7 @@
 # The message
 
+This file settles **what** to say. `image-copy.md` is **how** to say it on the image: twelve headline moves and the drill to beat a reference.
+
 One static, one message, no brain power needed. Most statics fail here, before anyone opens a design tool.
 
 ## Two ways in

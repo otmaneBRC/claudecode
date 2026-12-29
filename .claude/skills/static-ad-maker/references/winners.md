@@ -1,10 +1,10 @@
 # What the winning statics do
 
-Nine Collarly statics the user sent on 29 December 2026 as winning ads. Winners 1 to 6 are in order of return, best first, going by the ad results in the user's `vantix-copy` skill. That is a few ads in one account: a strong hint, not a law. Results for 7, 8 and 9 were not seen. If `references/brands/collarly-winners.jpg` is there, look at it before designing.
+Twenty-one statics the user sent on 29 December 2026 as winning ads: first nine for Collarly, then twelve in mixed niches (further down). Winners 1 to 6 are in order of return, best first, going by the ad results in the user's `vantix-copy` skill. That is a few ads in one account: a strong hint, not a law. Results for 7, 8 and 9 were not seen. If `references/brands/collarly-winners.jpg` is there, look at it before designing.
 
 Start here before inventing. For Collarly, build from these. For another product, use the patterns below with that product's own result in the picture.
 
-## What nearly all nine share
+## What nearly all of the first nine share
 
 1. **The finished result is the star.** All nine show a beautiful, finished collar, big and close: about a third to half of the image. Real cloth weave, neat stitching, a solid buckle. The viewer wants to have made it. The product itself is a set of printable patterns, yet no ad leads with a page.
 2. **They sell a desire, not a pain.** First sale, a style people buy, a new hobby. None opens with a failure.
@@ -15,7 +15,7 @@ Start here before inventing. For Collarly, build from these. For another product
 7. **It looks made by hand, for real.** Thread, scissors, folded fabric, a pattern page, an adult hand with a sleeve. Few props, all from the craft.
 8. **Dogs behave like dogs.** They wear the collar and look off to the side, or lean into a phone photo half cropped. Never posing into the lens.
 
-## The nine patterns
+## The first nine patterns
 
 | # | Pattern | Words | Picture | Use it when |
 |---|---|---|---|---|
@@ -29,10 +29,43 @@ Start here before inventing. For Collarly, build from these. For another product
 | 8 | **Maker joke.** "when you sew ONE collar for your dog and suddenly you're naming your Etsy shop" | 15 in caption boxes, 3 lines | Real-looking phone photo: hand, collar, sewing machine, dog leaning in. No logo, no offer | To look like a friend's post. The primary text must sell |
 | 9 | **Two photos over a headline panel.** "Turn your [hobby] into your first sale." | 9, 3 lines | Left: collar in a hand, close. Right: dog wearing the same one outside. Dark green panel below with a cream headline | Show the detail and the life together |
 
+## Second set: twelve more, sent later the same day
+
+The user calls these winners. No results were seen for them, except that the yellow "Love dogs?" ad had the most clicks and a weak return in the user's saved results, while many of its clicks never reached the page. Five are for Collarly, seven for other brands. If `references/brands/batch2-winners.jpg` is there, look at it. How to write the words better than these: `image-copy.md`.
+
+| # | Pattern | Words | Picture | Use it when |
+|---|---|---|---|---|
+| 10 | **Hand, product, arrows.** Two-beat headline, 3 or 4 curved arrows to short labels, one button in a contrasting color | 7 in the headline, 2 or 3 a label | Product held upright in the center, dark single-color background, a drop or detail shown in action | The product looks good and has 3 clear reasons. Serum, tool, gadget |
+| 11 | **Result split with a question card.** Question a friend would ask, answered in one line that removes a doubt | Question 8, answer 10 | Two real photos edge to edge, same person or object, card across the join | There are real before and after photos |
+| 12 | **Us vs them split.** Name pills on top, products side by side, ticks and crosses below | 3 or 4 paired rows | Ours sharp and in color on a warm side. Theirs unnamed, grey and blurred on a cold side | The buyer is choosing between options |
+| 13 | **Bright offer poster.** "Turn X into Y", number burst, offer button | 4 huge, one plain line | Two big products on grass under a blue sky, toy-like colors, craft items at the edges | A real offer is running. Loud, so one per batch |
+| 14 | **Caption talk with a link bar.** Three white caption boxes, then a bar with a link icon | 5, then 8, then 5 | A hand holding the product in the real workspace, dog blurred behind | Talking to someone who is only thinking about it |
+| 15 | **The whole offer.** Headline, discount and gifts, list of 4 or 5 items | About 40, the most that works | Text left, product stack on a stone podium right, one color family | Warm people, or a strong real offer |
+| 16 | **Ready to sell, four reassurances.** Finished product next to its gift box, four round icons along the bottom | 6 in three lines, middle line larger | Product already packaged with ribbon and tag: it looks like something you could sell today | Selling a make-and-sell product. The packaging is the proof |
+| 17 | **Point-of-view confession.** Like 5, with the maker looking down at their own hand and socks | First box carries it | Phone photo from above, muted room, plain serif text in white boxes | A native post with a story |
+| 18 | **Range and badge.** Eyebrow number, headline, all finished pieces with their materials, round "See the 5 projects" seal | 9 in the headline | Five finished pieces, mold, wax, ribbon on one soft pink | The value is how many things they can make |
+| 19 | **Insider scene.** Time of day question, tiny task answer, number shapes down one side, the plan lying in front | 10 in two beats, payoff in yellow | A dark, warm, detailed scene from the hobby, lit as in the evening, the product's own page at the bottom edge | A hobby with its own words. The strongest copy of the set |
+
+**What they add to the first set**
+- **Dark works too** (10, 19): white or cream text, one warm accent, the product lit.
+- **Capitals can work** when the headline is short, heavy and has room. Long capitals on four lines (18) are the slowest to read of the twelve.
+- **Small text pieces are fine when they are alike:** same shape, same size, evenly spaced, 3 or 4 of them. Mixed badges, pills and stars look messy.
+- **A sewn label or buckle can carry the brand name** and came out clean in several. One word only.
+- **Show it finished and packaged** when the promise is selling.
+
+**Do not repeat**
+- Five stars beside "100 patterns inside": it reads as a rating nobody gave.
+- Saying the same thing three times: "5 guided projects", "Five guided projects", "See the 5 projects".
+- Empty lines: "Perfect for handmade shops", "Start small. Create with confidence."
+- Ingredient words the buyer does not use, and a health claim held up by tiny print.
+- A before and after or "it worked for me" that is not a real customer's. Close-ups of teeth, skin or bodies as a flaw are also likely to be refused by Meta.
+- "60% off + 4 free gifts": the Collarly page showed $32 crossed out against $17.99, 44% off, and calls them 4 bonuses. Match the page on the day.
+
 ## How to use them
 
-- **A batch of three for Collarly:** one from pattern 1 or 2, one from 7, 4 or 9, one native post (8 or 5).
-- **Keep about 80%:** the reading order, headline size, where the collar sits, the kind of photo. Change one or two things: the message, or the fabric, or the scene. If everything changes, nothing learned is left.
+- **A batch of three for Collarly:** one from pattern 1 or 2, one from 7, 4, 9 or 16, one native post (8, 5, 14 or 17).
+- **For another product,** choose by the "Use it when" column across all nineteen patterns.
+- **Keep about 80% of the design, none of the sentences:** the reading order, headline size, where the collar sits, the kind of photo. Change one or two things: the message, or the fabric, or the scene. If everything changes, nothing learned is left.
 - **Describe the winner in words.** When you pick a winner yourself, the user uploads nothing. Write its layout, camera angle, light, props and how the product sits into the prompt, in the brand's own colors.
 - **Do not repeat the weak spots:**
   - The brand looks like three companies: the name appears as a red serif, thin spaced capitals and the real logo. Always use the real logo.

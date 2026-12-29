@@ -4,7 +4,8 @@
 Usage: python3 check_copy.py ad.json   (one ad object, or a list of them)
 {"name": "...", "image": ["main", "second"], "primary": ["", "", ""],
  "headlines": ["", "", ""], "description": "", "prompt": "optional", "style": "optional"}
-The first item of "image" is the headline on the image. Limits: 25 words, "style": "review" or "table" 30, "native" 55 (phone photo with captions).
+The first item of "image" is the headline on the image. Limits: 25 words, "style": "review" 30, "native" 55 (phone photo with captions),
+"labels" 35 (headline plus 3 or 4 matching labels), "offer" 45 (whole offer), "table" 45.
 "reference": true when the user gave a static to follow and uploads it with the prompt.
 FIX = change it. LOOK = judge it. Exit code 1 if anything needs fixing.
 """
@@ -13,7 +14,8 @@ import json, re, sys
 VAGUE = ("better", "easier", "smarter", "elevate", "unlock", "transform", "journey",
          "solution", "seamless", "premium", "game-changer", "game changer", "ultimate",
          "say hello to", "the secret to", "you deserve", "effortless", "revolutionary",
-         "next level", "are you tired of", "imagine if", "look no further")
+         "next level", "like never before", "learn more", "with confidence", "easier than you think",
+         "step-by-step system", "simple system", "bonus resources", "perfect for", "great for", "are you tired of", "imagine if", "look no further")
 
 FAKE = ("8k", "4k", "ultra-realistic", "ultra realistic", "hyperrealistic", "hyper-realistic",
         "cinematic", "masterpiece", "stunning", "award-winning", "octane")
@@ -64,14 +66,14 @@ def check(ad):
     words = sum(len(x.split()) for x in image)
     print(f"  words on image: {words}")
     style = ad.get("style")
-    limit = {"review": 30, "table": 30, "native": 55}.get(style, 25)
+    limit = {"review": 30, "table": 45, "native": 55, "labels": 35, "offer": 45}.get(style, 25)
     if words > limit: fix(f"{words} words on the image, max {limit}")
     if image:
         w = len(image[0].split())
         two_beats = len(re.findall(r"[.?!](?:\s|$)", image[0])) > 1
         most = 16 if style == "native" else 12 if two_beats else 9
         if w > most: fix(f"image headline has {w} words, max {most}")
-        if image[0].isupper(): fix("image headline is all capitals, use sentence case")
+        if image[0].isupper(): (fix if w > 9 else look)("image headline is all capitals; only for 9 words or fewer with room around it")
     prompt = ad.get("prompt", "")
     if prompt:
         for v in FAKE:

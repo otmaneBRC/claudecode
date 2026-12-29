@@ -29,10 +29,10 @@ Never pick a color because it "pops". Winners do use sage, pink or lilac, but th
 The person sees it small, moving, for about a second. Big text is not the same as clear text. Too much big text is a wall.
 
 - **Main headline: 4 to 9 words, in 2 or 3 lines,** about a fifth of the height. Two short beats may reach 12 words when the second beat is highlighted: "You've thought about it. Make your first one."
-- **Whole image: 25 words or fewer,** logo aside. A review may reach 30. A comparison table: 3 rows, 4 words a row. A native story post may reach 55 in small boxes, if the first box works alone.
+- **Whole image: 25 words or fewer,** logo aside. A review may reach 30. A comparison table: 3 or 4 rows, about 45 words. Headline plus 3 or 4 matching labels: 35. A whole-offer layout: 45. Go over 25 only when the extra pieces are alike and skippable, and the headline still wins at a glance. A native story post may reach 55 in small boxes, if the first box works alone.
 - **Text takes about a third of the image, the picture at least half.** Text never fills the frame.
 - **Three sizes only:** headline, one supporting line, small label. The headline is about twice the supporting line.
-- **Sentence case.** Capitals from edge to edge are slower to read and look like shouting.
+- **Sentence case by default.** Capitals only for a headline of 9 words or fewer with room around it. Longer capitals are slow to read and look like shouting. Small labels may be capitals.
 - **One accent:** one or two words underlined or highlighted. Not a different color per line.
 - **Empty space** around the headline and near all edges.
 - **One picture, one idea.** A stack of five collars is one idea. A headline, a dog, five products, four labels and a button are not.
@@ -64,7 +64,7 @@ For a generated photo, describe **how it was taken**, not how good it should loo
 - Letters or numbers built from products, text embroidered, engraved or stitched into objects
 - Comic strips, retro posters, cartoon women, fake magazine covers
 - Rows of identical products with different prints. A loose stack of clearly different ones is fine
-- Engraved tags and small printed pages: they come out as nonsense letters. Ask for plain metal, and pages turned away or blurred
+- Engraved tags and small printed pages: they come out as nonsense letters. Ask for plain metal, and pages turned away or blurred. The brand name alone on a sewn label or buckle usually works; check its spelling
 - Fake market stalls, fake screens with fake videos
 - A hand doing something fine: threading, sewing through a machine foot, buckling
 - Glow, haze, floating icons, sparkles

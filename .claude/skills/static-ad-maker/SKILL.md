@@ -40,7 +40,7 @@ Ask only for what is missing and cannot be found, in one short message. Only the
 
 ## 2. The design source
 
-**Winners first, when no reference was given:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and describe that winner's layout and photo in the prompt in words.
+**Winners first, when no reference was given:** read `references/winners.md`. It holds 21 winning statics broken down into 19 patterns. Prefer one of those patterns over a new invention, and describe that winner's layout and photo in the prompt in words.
 
 **From scratch:** do the research, idea and style steps in `references/from-scratch.md`, then continue with step 3. Its blueprint gives you the text slots.
 
@@ -60,13 +60,13 @@ If the template's style cannot carry this message, keep the layout and change th
 
 ## 3. Find the message
 
-Read `references/message.md` in full. Write at least eight different image messages across different levers (failed solution, specific moment, desire, number, price comparison and so on). Throw out anything vague. Keep the one that is clearest to a stranger **and** hits hardest.
+Read `references/message.md` and `references/image-copy.md` in full. The words are what the user values most, so spend the effort here. Collect five true details about the buyer, write 15 headlines across at least six moves, kill the vague ones, then duel the best against the reference's line or our best winner. Keep the one that is clearest to a stranger **and** hits hardest. Keep two backups made with other moves.
 
 Then fill the design's slots:
 - **The headline: 4 to 9 words,** or two short beats up to 12. The desire, the problem or the promise, whichever hits hardest. Check it against the page's main headline: the closer the promise, the better it returned in the user's account.
 - The picture and the bottom strip finish the message: who it is for and what the product is. The strip keeps the same words across the batch.
 - 25 words or fewer on the whole image. Limits for reviews and native posts are in `references/look.md`.
-- Support points are outcomes in plain words, not features or ingredients.
+- Support points are outcomes in plain words, not features or ingredients. The job of each small slot is in `references/image-copy.md`.
 - Use fewer slots than the template has. A slot with nothing to say gets removed, not filled.
 
 **Several statics:** each needs a different message and a different picture, inside **one brand look**. Never the same line on a new background, and never a new color scheme to look different. Three to five are enough for a launch. If the user asks for more, make the first three, get the look approved, then do the rest.
@@ -87,6 +87,8 @@ Give 0, 1 or 2 for each. Pass is **17 of 20**, with no zero.
 8. The pain or desire is strong enough to stop for
 9. The product clearly solves exactly that
 10. It gives a reason to believe: demonstration, number, review or comparison
+
+Then one more question: **is the headline better than the reference's, or only different?** If only different, go back to the drill.
 
 **Stop and rewrite, whatever the score, if:** a claim is not on the product page or from the user; it is only a discount or holiday sale; it needs the viewer to know the brand; a review, customer, expert, badge, result or before/after is made up.
 
@@ -126,6 +128,7 @@ From scratch, start with up to three lines on what the research showed, with lin
 - Main: "..."
 - Second: "..."
 - [other slots]
+- Two backup headlines to test on the same design: "..." / "..."
 
 **ChatGPT prompt** [with a reference, add: upload your reference with it]
 [code block]

@@ -16,7 +16,7 @@ Only the static the user gave gets uploaded. Never ask for a brand sheet, logo o
 
 ## With a reference
 
-First read the reference slot by slot: what each text does (callout, promise, proof, label, button), its word count, which one is biggest. Then write a new line for each slot that does the same job for this product and avatar, about the same length. Do not translate the old line word by word and do not describe the design at length: the picture already shows it. Drop a slot that has nothing true to say.
+First read the reference slot by slot: what each text does (callout, promise, proof, label, button), its word count, which one is biggest. Then write a new line for each slot that does the same job for this product and avatar, about the same length or shorter, using the drill in `image-copy.md`. **Your headline must beat the reference's in the duel.** Do not translate the old line word by word and do not describe the design at length: the picture already shows it. Drop a slot that has nothing true to say.
 
 Follow its layout, type style, kind of photo and mood. Use the brand's own name and colors by default. If the user wants the reference's colors, keep them.
 
