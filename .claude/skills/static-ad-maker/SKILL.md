@@ -7,8 +7,8 @@ description: Create finished static ad content for Meta (Facebook and Instagram)
 
 Two ways to work. The words must sell equally hard in both.
 
-- **With a template:** the user brings the look. Take its layout and style.
-- **From scratch:** no template was given. Research what works right now, invent the idea and design it yourself. Follow `references/from-scratch.md`. Do not ask for a template.
+- **With a reference:** the user gives a static to follow and uploads it to ChatGPT together with your prompt. The design is solved. **Your work is the text on it**, and that is where the effort goes.
+- **From scratch:** no template was given. Research what works right now, invent the idea and design it yourself. Follow `references/from-scratch.md`. Do not ask for a template, and do not mention any reference in the prompt.
 
 **In:** the product and offer, usually an avatar and an angle, sometimes templates.
 **Out, for each static:** a clear concept, the on-image copy, one ChatGPT prompt, 3 primary texts, 3 headlines, 1 description.
@@ -33,25 +33,25 @@ Take what the user gave. Find the rest yourself: `references/brands/<brand>.md`,
 - **Angle:** the one pain or desire. Test it: *how would this product actually solve that?* If the answer is weak, say so and offer the nearest angle that holds.
 - **Offer:** exact price, what is included, discount, bonuses, guarantee.
 - **Look:** colors, type, logo, photo style, from the brand file or the product page. Lock them now, following `references/look.md`.
-- **Photos:** what real pictures the user has. Do not ask for any: the user works from prompts alone.
+- **Photos:** what real pictures the user has. Do not ask for any: the user uploads nothing except a static they gave as a reference.
 - **Proof:** units sold, rating, real reviews word for word. Never lend one product's proof to another.
 
 Ask only for what is missing and cannot be found, in one short message. Only the product and the offer are essential. No template means from scratch. No avatar or angle means choose the strongest one supported by the research and the brand's own results, and say which. For a new brand, save the facts to its brand file with their source.
 
 ## 2. The design source
 
-**Winners first:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and describe that winner's layout and photo in the prompt in words.
+**Winners first, when no reference was given:** read `references/winners.md`. It holds nine winning statics broken down into patterns. Prefer one of those patterns over a new invention, and describe that winner's layout and photo in the prompt in words.
 
 **From scratch:** do the research, idea and style steps in `references/from-scratch.md`, then continue with step 3. Its blueprint gives you the text slots.
 
-**With templates:** read each one.
+**With a reference:** read each one. Skip the research on layouts and spend the time on the message: more drafts, sharper lines, the right words for each slot.
 
 Look at the image itself before writing. Note in your working:
 
 - **Style** (match it to `references/styles.md`) and **the job it does**: how it makes a stranger understand in one second.
 - **Every text slot**, top to bottom: its role, position, rough word count, and which one is biggest.
 - **Visual slots:** product, person, scene, arrows, badges, buttons, table rows.
-- **Spacing and shape.** Its colors and fonts are not yours to take: the brand's own look stays.
+- **Type style, spacing, shape and mood:** follow them. Name and colors are the brand's own, unless the user wants the reference's colors.
 - **What is weak:** a vague line, tiny text, a logo doing the selling. Fix it in yours.
 
 Take the layout and the way it communicates. Leave behind the competitor's name, logo, photos, sentences and claims.
@@ -112,7 +112,7 @@ If code cannot run here, count carefully by hand.
 
 ## 6. Write the ChatGPT prompt
 
-Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. The user does not upload images to ChatGPT, so the prompt describes the whole design in words and mentions no image, sheet or template, also when a template was sent to you here. It carries the brand block, unchanged across the batch, and quotes every word that appears on the image. Then put all the prompts of the batch in the same `ad.json` and run the check again: it catches long headlines, crowded images, brand blocks that differ and words that cause the AI look.
+Follow `references/chatgpt-prompt.md`. One prompt per static, in its own code block, complete when pasted alone. It has two versions. **The user gave a static to follow:** the prompt says "use the uploaded image as the design reference", lists what to replace, and gives the exact new text for each slot. **No static given:** the prompt describes the whole design in words, carries the brand block unchanged across the batch, and mentions no image, sheet, template or past ad. Both quote every word that appears on the image. Then put all the prompts of the batch in the same `ad.json` and run the check again: it catches long headlines, crowded images, brand blocks that differ and words that cause the AI look.
 
 ## 7. Deliver
 
@@ -127,7 +127,7 @@ From scratch, start with up to three lines on what the research showed, with lin
 - Second: "..."
 - [other slots]
 
-**ChatGPT prompt**
+**ChatGPT prompt** [with a reference, add: upload your reference with it]
 [code block]
 
 **Primary text 1: short punch**

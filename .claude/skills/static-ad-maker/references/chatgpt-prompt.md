@@ -2,23 +2,59 @@
 
 Built on OpenAI's image prompting guide (https://developers.openai.com/api/docs/guides/image-prompting, read December 2026): state use and layout, quote exact text once, describe the photo through framing, light and texture, separate what changes from what stays, and fix one thing at a time. Read `look.md` first: it sets the limits this prompt must respect.
 
-## No uploads by default
+## Two cases
 
-The user does not want to upload anything to ChatGPT (said 29 December 2026). So the prompt carries everything in words: exact hex colors, type style, how the brand name looks, layout in percent, and the photo in detail. Never write "Image 1", "my brand sheet" or "the template". When building from a winner or a template the user sent here, study it yourself and describe its layout and photo in the prompt.
+The user's rule, 29 December 2026:
 
-To keep a batch looking the same without uploads, tell the user to make the designed statics **in one ChatGPT chat**, and start the second prompt's message with "Same brand look as the image you just made." Native posts go in a new chat. If ChatGPT draws the logo wrong twice, ask for empty space there and add the real one in Canva.
+| | The user gave a static to follow | No static given |
+|---|---|---|
+| In ChatGPT | They upload that static with the prompt | They upload nothing |
+| The prompt | "With a reference" below. It points to the uploaded image for the design | "Without a reference" below. It never mentions an image, sheet, template or past ad |
+| Your main work | **The text.** The design is solved, so the words decide if it sells | The text and the whole design direction |
 
-## Only if the user offers to upload
+Only the static the user gave gets uploaded. Never ask for a brand sheet, logo or photos on top. A winner from `winners.md` that you chose yourself counts as no reference: describe it in words.
 
-Add a REFERENCES part, numbered in upload order, saying what to take from each and what not to:
+## With a reference
 
-1. **Brand sheet.** Once one static is approved, attach that static too.
-2. **Photo.** The real product, result or person. For a digital product, a real page or screenshot.
-3. **Template:** the user's, or one of their own past winners (`winners.md`). Layout only.
+First read the reference slot by slot: what each text does (callout, promise, proof, label, button), its word count, which one is biggest. Then write a new line for each slot that does the same job for this product and avatar, about the same length. Do not translate the old line word by word and do not describe the design at length: the picture already shows it. Drop a slot that has nothing true to say.
 
-## The prompt
+Follow its layout, type style, kind of photo and mood. Use the brand's own name and colors by default. If the user wants the reference's colors, keep them.
 
-Fill every part, leave no brackets. The BRAND block is identical, word for word, in every prompt of the batch. The layout below is the default. Change the zones to match the pattern or template you chose. For a native post, use the short prompt further down.
+```text
+Use the uploaded image as the design reference. Create a new, finished static ad for my brand [Name] in the same style, [4:5 vertical, or the reference's shape].
+
+KEEP FROM THE REFERENCE
+The layout, where each text sits and how big it is, the type style, the kind of photo, the spacing and the overall feel.
+
+REPLACE
+- Every word, with the text below.
+- The product and scene, with: [the new product or scene in one or two sentences, with real materials and light].
+- The brand name or logo, with "[Name]" in [plain description of the logo].
+- The colors, with: [background hex, text hex, accent hex].
+Nothing of the other brand may remain: no name, logo, product, wording or small print.
+
+TEXT ON THE IMAGE, exactly as written, each once:
+[Slot, by its place in the reference]: "..."
+[Slot, by its place in the reference]: "..."
+
+RULES
+- Use only the text above and the brand name. Spell every word exactly as written.
+- If the reference has a text spot not listed here, leave it empty.
+- The photo looks real: natural light, true texture, a real shadow, no glow.
+- [One thing likely to go wrong in this design.]
+```
+
+If the reference has a weak spot (too much text, tiny lines, a shouting headline), fix it here and say so in the prompt: "Leave out the row of icons at the bottom."
+
+Several references: one prompt each, one ChatGPT chat each, so they do not mix.
+
+## Without a reference
+
+Everything is in words: exact hex colors, type style, how the brand name looks, layout in percent, and the photo in detail.
+
+To keep a batch looking the same, tell the user to make the designed statics in one ChatGPT chat, and start the second prompt with "Same brand look as the image you just made." Native posts go in a new chat. If ChatGPT draws the logo wrong twice, ask for empty space there and add the real one in Canva.
+
+Fill every part, leave no brackets. The BRAND block is identical, word for word, in every prompt of the batch. The layout below is the default. Change the zones to match the pattern you chose. For a native post, use the short prompt further down.
 
 ```text
 Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
@@ -34,7 +70,7 @@ THE AD
 It is for [avatar in their situation]. In one second they must understand: [the one message].
 
 LAYOUT
-- Top 29% of the frame: logo, then the headline in two or three lines, centered, with clear space around it.
+- Top 29% of the frame: brand name, then the headline in two or three lines, centered, with clear space around it.
 - Middle 62%: the picture, edge to edge. The product fills most of it. [Labels: where.]
 - Bottom 9%: the strip.
 The headline is easy to read at thumbnail size but does not fill the space. The picture is the largest thing.

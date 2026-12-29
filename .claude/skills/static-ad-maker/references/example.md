@@ -1,6 +1,6 @@
 # What finished looks like
 
-Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1, 3 and 5 belong to one batch: their BRAND blocks are identical. No prompt needs an upload: everything is in the words. Example 2 is the batch's native post, so it has none.
+Match the standard. Never reuse the sentences. Facts were on the product page in December 2026; check them again before use. Examples 1 and 5 have no reference: everything is in the words and their BRAND blocks are identical. Example 3 follows a static the user gave. Example 2 is the batch's native post, so it has none.
 
 ## Example 1: built on a winning pattern (Collarly)
 
@@ -142,9 +142,9 @@ RULES
 
 ---
 
-## Example 3: failed-solution angle, template given
+## Example 3: failed-solution angle, reference given
 
-**Given:** a competitor's two-panel comparison template; avatar: people who already craft and tried to learn pet collars from videos; angle: random videos leave you with a mess; offer: Collarly, 100 patterns plus 4 bonuses, $17.99 one time.
+**Given:** a competitor's two-panel comparison static to follow; avatar: people who already craft and tried to learn pet collars from videos; angle: random videos leave you with a mess; offer: Collarly, 100 patterns plus 4 bonuses, $17.99 one time.
 
 Collarly's winners all lead with desire, so an angle like this comes second in a batch, never first.
 
@@ -168,43 +168,32 @@ Collarly's winners all lead with desire, so an angle like this comes second in a
 - Right label: "With a pattern"
 - Strip: "100 pet collar patterns, print at home"
 
-**ChatGPT prompt**
+**ChatGPT prompt** (upload the reference with it)
 ```text
-Create a finished static ad image for Facebook and Instagram, 4:5 vertical.
+Use the uploaded image as the design reference. Create a new, finished static ad for my brand Collarly in the same style, 4:5 vertical.
 
-BRAND
-Background: cream #fbeed2, light and even. Headline and bottom strip: navy #09264c. Accent: gold #e6a31c, used once.
-Headline type: bold serif with strong thick and thin strokes, like a magazine title, sentence case, the same size on every line. All other text: clean semibold sans serif.
-Brand name: "Collarly" once, small, centered at the top, about 28% of the width, in bold rounded navy letters. The lower half of the capital C is a gold dog collar strap with a small buckle.
-Bottom strip: full width, navy, one line of white text.
-Calm, uncluttered, plenty of empty space.
+KEEP FROM THE REFERENCE
+The layout with two panels side by side, where each text sits and how big it is, the type style, the spacing and the overall feel.
 
-THE AD
-It is for people who make things at home and keep failing at pet collars. In one second they must understand: videos left you with a mess, a pattern gives you a clean collar.
-
-LAYOUT
-- Top 29% of the frame: brand name, then the headline in two lines, centered, with clear space around it.
-- Middle 62%: two equal photos side by side with a thin cream gap. The failed collar on the left, the finished one on the right.
-- Each photo has one small rounded label near its lower edge: white on the left, gold on the right, navy text on both.
-- Bottom 9%: the strip.
-The headline is easy to read at thumbnail size but does not fill the space. The pictures are the largest thing.
-
-PICTURE
-Two real photographs, unposed, no retouching, taken from the same height with the same window light. Left: a badly made navy webbing dog collar on a messy wooden table, frayed ends, loose tangled threads, crooked stitching. Right: a clean finished navy and gold patterned cotton dog collar on a tidy wooden table, flat even stitching, brass side-release buckle, a clear shadow. Both collars are the same size, fully inside their half, buckle visible. Each is one continuous band with one buckle and one metal ring.
+REPLACE
+- Every word, with the text below.
+- The left panel, with: a badly made navy webbing dog collar on a messy wooden table, frayed ends, loose tangled threads, crooked stitching.
+- The right panel, with: a clean finished navy and gold patterned cotton dog collar on a tidy wooden table, flat even stitching, brass side-release buckle. Same height and same window light as the left photo, both collars the same size.
+- The brand name or logo, with "Collarly" in bold rounded navy letters, the lower half of the capital C a gold dog collar strap with a small buckle.
+- The colors, with: background cream #fbeed2, headline and strip navy #09264c, accent gold #e6a31c.
+Nothing of the other brand may remain: no name, logo, product, wording or small print.
 
 TEXT ON THE IMAGE, exactly as written, each once:
-Headline: "Homemade collar went wrong again?"
-Left label: "Random videos"
-Right label: "With a pattern"
-Strip: "100 pet collar patterns, print at home"
+Headline at the top: "Homemade collar went wrong again?"
+Label on the left panel: "Random videos"
+Label on the right panel: "With a pattern"
+Strip at the bottom: "100 pet collar patterns, print at home"
 
 RULES
-- Use only the text above and the brand name. No other words, labels, buttons or small print.
-- Spell every word exactly as written.
-- No extra objects, no extra animals or people, no borders, icons, stickers, stars, badges or watermark.
-- No glow or gradient haze.
-- Keep text away from the edges and off the subject.
-- Do not add a red X, a tick or an arrow. The two photos make the point.
+- Use only the text above and the brand name. Spell every word exactly as written.
+- If the reference has a text spot not listed here, leave it empty.
+- The photos look real: natural light, true texture, a real shadow, no glow.
+- Each collar is one continuous band with one buckle and one metal ring.
 ```
 
 **Primary text 1: short punch**
@@ -264,7 +253,7 @@ $17.99, one time. Print your first pattern today.
 
 ## Example 4: physical product, sensitive topic (made-up product and facts)
 
-**Given:** a demonstration template with arrows; avatar: adult children of older parents; angle: standing up out of the car; offer: a car door handle, $24.
+**Given:** a demonstration static to follow, with arrows; avatar: adult children of older parents; angle: standing up out of the car; offer: a car door handle, $24.
 
 - Weak: "Safer mobility for seniors" → no moment, no picture, could be anything.
 - Risky with Meta: "Are you over 70 and unsteady?" → tells the reader their age and condition.

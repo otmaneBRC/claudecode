@@ -33,7 +33,7 @@ Start here before inventing. For Collarly, build from these. For another product
 
 - **A batch of three for Collarly:** one from pattern 1 or 2, one from 7, 4 or 9, one native post (8 or 5).
 - **Keep about 80%:** the reading order, headline size, where the collar sits, the kind of photo. Change one or two things: the message, or the fabric, or the scene. If everything changes, nothing learned is left.
-- **Describe the winner in words.** The user does not upload images to ChatGPT. Write its layout, camera angle, light, props and how the product sits into the prompt, in the brand's own colors.
+- **Describe the winner in words.** When you pick a winner yourself, the user uploads nothing. Write its layout, camera angle, light, props and how the product sits into the prompt, in the brand's own colors.
 - **Do not repeat the weak spots:**
   - The brand looks like three companies: the name appears as a red serif, thin spaced capitals and the real logo. Always use the real logo.
   - Tiny text nobody can read on a phone: the small lines in 2, 3 and 9. Cut them or make them larger.

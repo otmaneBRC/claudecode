@@ -5,6 +5,7 @@ Usage: python3 check_copy.py ad.json   (one ad object, or a list of them)
 {"name": "...", "image": ["main", "second"], "primary": ["", "", ""],
  "headlines": ["", "", ""], "description": "", "prompt": "optional", "style": "optional"}
 The first item of "image" is the headline on the image. Limits: 25 words, "style": "review" or "table" 30, "native" 55 (phone photo with captions).
+"reference": true when the user gave a static to follow and uploads it with the prompt.
 FIX = change it. LOOK = judge it. Exit code 1 if anything needs fixing.
 """
 import json, re, sys
@@ -75,8 +76,10 @@ def check(ad):
     if prompt:
         for v in FAKE:
             if re.search(r"\b" + re.escape(v) + r"\b", prompt, re.I): fix(f"prompt says '{v}', which pushes towards the AI look")
-        if style != "native" and not brand_block(prompt): fix("prompt has no BRAND block")
-        if not ad.get("uploads") and re.search(r"\bImage \d|brand sheet|\btemplate\b|\battach|\bupload", prompt, re.I):
+        ref = ad.get("reference")
+        if ref and not re.search(r"uploaded image", prompt, re.I): fix("prompt does not say to follow the uploaded image")
+        if not ref and style != "native" and not brand_block(prompt): fix("prompt has no BRAND block")
+        if not ref and re.search(r"\bImage \d|brand sheet|\btemplate\b|\breference\b|\battach|\bupload", prompt, re.I):
             fix("prompt points to an uploaded image; describe it in words")
         if re.search(r"\[[^\]]+\]", prompt): fix("unfilled bracket in the prompt")
         for x in image:
@@ -99,7 +102,7 @@ def main():
         print("\n".join("  " + r for r in res) or "  All good")
         bad |= any(r.startswith("FIX") for r in res)
     ads = data if isinstance(data, list) else [data]
-    blocks = {brand_block(a["prompt"]) for a in ads if a.get("prompt") and a.get("style") != "native"}
+    blocks = {brand_block(a["prompt"]) for a in ads if a.get("prompt") and a.get("style") != "native" and not a.get("reference")}
     if len(blocks) > 1:
         print("\nFIX   the BRAND block is not the same in every prompt"); bad = True
     heads = [a["image"][0].lower().split()[:3] for a in ads if a.get("image")]

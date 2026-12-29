@@ -89,7 +89,7 @@ First look at the nine patterns in `winners.md`. They have run and the user pick
 
 ## 6. The prompt
 
-Follow `chatgpt-prompt.md` without the template line. The prompt carries everything in words: look, layout, picture and text.
+Follow "Without a reference" in `chatgpt-prompt.md`. The prompt carries everything in words: look, layout, picture and text.
 
 ## 7. Deliver
 
