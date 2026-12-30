@@ -13,7 +13,7 @@ Default to **Eleven v4**, their most expressive model. It has only Stability and
 The block holds only what the voice should perform. No title, scene numbers, timings or notes, since they would be read aloud.
 
 - **Tags** are short cues in square brackets before the words they affect: `[excited]`, `[laughs]`, `[whispers]`. v4 can also make sound effects, so a vague tag may turn into a noise. Describe the voice: `[excited, fast-talking voice]`. Tags must suit the voice; a calm voice will not hype convincingly. For a 15–30 s ad, use about 2–4: one at the start for energy and pace, one where the mood turns, one for the CTA [Ours].
-- **Pace:** start with a cue such as `[excited, fast-talking voice]`. Then short sentences, contractions, few commas. The voice's own recordings strongly shape pace, so pick one that already talks quickly.
+- **Pace:** start with a cue that fits the script. For a story about the buyer: `[warm, quick, talking to a friend]`. For a playful or surprising ad: `[excited, fast-talking voice]`. Use contractions, and keep the joined sentences joined: a full stop after every few words makes the voice sound robotic. The voice's own recordings strongly shape pace, so pick one that already talks quickly.
 - **Pauses:** avoid them in a fast ad. Ellipses (...) add a pause and weight, so use one at most, before the reveal. `<break>` tags do not work in v4.
 - **Emphasis:** one or two words in CAPITALS in the whole script.
 - **Numbers, prices and symbols** spelled as spoken: "seven ninety-nine", "a hundred patterns".

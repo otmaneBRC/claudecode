@@ -28,6 +28,17 @@
 | 11.5–14 | "Problem" three is the feeling or the funny result |
 | 14–18 | "If you still want it": name, link, close the joke |
 
+**C. The moment** (from the user's direction, 30 December 2026; no ad studied yet). When the product answers a desire: extra money, pride, a gift, finally finishing something. Use it when A and B would feel like a trick or a pitch.
+
+| Seconds of 18 | Job of the lines |
+|---|---|
+| 0–4 | A moment the buyer has lived, told like gossip to a friend |
+| 4–8 | What they feel about it and what they really want |
+| 8–13 | The thing made for exactly that, and what it does for them, in one flowing sentence |
+| 13–18 | The same moment going right, with a light "it's below" |
+
+Warm from the first word: the "poke" pattern below does not apply here. Two product facts at most.
+
 ## Where our proof goes
 One hard proof, spoken as the product is named, about 11–15 s: units sold with the rating, or one buyer's result in under ten words. In B, a "complaint" can be the proof itself. The AI presenter says it as the brand's fact, not as their own purchase.
 

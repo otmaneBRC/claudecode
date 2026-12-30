@@ -31,7 +31,7 @@ Take the type, brand and product from the request. Find the rest yourself: brand
 Read the type's playbook and the one or two studies it lists as closest to this product. Its **Training level** says how far to trust it. If no ads have been studied for this type, say so in one line and continue with the starter version.
 
 ### 3. Script
-Follow `references/script.md` in full: proof bank, the five sale lines, three drafts from different leads, then the score. The script is the most important part of the job, and the user has rejected polite, proofless ones. Do not deliver a script that fails the proof gate or scores under 17. Deliver the best draft with the two next-best hooks.
+Follow `references/script.md` in full: start with the person (situation, problem, desire), then proof bank, the five sale lines, three drafts from different leads, then the score. The script is the most important part of the job, and the user has rejected proofless ones and doubted robotic ones. They want a smooth story about what the buyer wants, so the buyer feels understood and never pitched. Do not deliver a script that fails the friend test, fails the proof gate or scores under 17. Deliver the best draft with the two next-best hooks.
 
 The playbook gives the shape; `script.md` gives the sale. Studies teach how an ad works. Do not reuse their sentences.
 

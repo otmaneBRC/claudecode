@@ -4,9 +4,54 @@ Direct response: the script exists to make the right person buy. Being true is t
 
 The type playbook decides the **shape** (order, length, pictures). This file decides the **sale**. When they disagree about proof, logic or offer, this file wins.
 
-## 1. Build the proof bank first
+## Start with the person
 
-Before any line, list what is true for **this product**, strongest first:
+The user's direction, 30 December 2026: the viewer should feel that we understand their situation, their problem and their desire, and that the product was made exactly for that desire. A smooth story about what they want. Not salesy, not pitchy, not robotic.
+
+So the script sells by understanding, then by proof. If a brief says "hard-selling", put the strength into the desire and the proof. Never into a pushier voice.
+
+**Before anything else, write these five lines privately, in the buyer's own words** (reviews, comments, research, the brief):
+
+1. **Situation:** the exact moment it happens. Where are they, who is there, what is said?
+2. **Problem:** what they would admit to a friend about it.
+3. **What they tell themselves** to let it go. "It's just a hobby."
+4. **Desire:** what they really want underneath. Ask "why do they want that?" until it is a feeling or a moment, not a feature.
+5. **Made for it:** "They want ___, but ___ is in the way, so this product ___."
+
+**The desire is the thread.** It shows up in the first third, the product arrives as the answer to it, and the last line is the moment they get it. The order that works: a moment they know, what they feel about it, what they really want, the thing made for exactly that, that same moment going right.
+
+**Every product fact answers something already said.** Worried about the price, so the price is worked out. A fact that answers nothing goes on screen or in the ad text, not in the voice. Three facts in the voice is plenty.
+
+**Say it like a person.** This is what separates the scripts the user liked from the ones they doubted:
+
+| Robotic | Human |
+|---|---|
+| Chopped fragments: "I glow. I freeze. A scarf takes weeks." | Joined thoughts: "and then", "because", "but", "so" carry one into the next |
+| A slogan as the hook: "This bracelet already knows its price." | Something a friend would say: "People pay thirty bucks for a dog collar like this. And honestly, it starts as this little scrap." |
+| Strategy words said aloud: "sell them calmly", "boutique bead loom bracelets" | What they would call it |
+| A parts list: "Fifty patterns. A chart. A price card." | One sentence that says what it does for them |
+| The speaker jumps: my knitting, you tell her, she asks | One speaker, one point of view, all the way |
+
+- Never more than two fragments in a row. One short line hits because the lines around it flow.
+- "You know when", "honestly", "I'm like" are fine when a real person would say them there. One or two per script, never as decoration.
+- **If it runs long, cut a whole point. Never cut the joining words.** Squeezing too many points into the word count is what makes a script robotic. Speed comes from the voice, not from chopping.
+- Default to "you" when no real person's story is available. It shows we understand them without inventing a customer.
+
+**Friend test, before scoring.** Read it aloud in one go. Would someone say this to a friend at a kitchen table? Would the buyer think "that's me" before the product is named? Would they keep listening if the brand name were covered? One "no" means rewrite, whatever the score.
+
+**The same product, before and after.** Loomly, bead loom bracelet patterns, for women who get asked "do you sell these?"
+
+Doubted: "This bracelet already knows its price. My knitting never has. People ask, 'Do you sell these?' I glow. Then comes, 'How much?' I freeze... Fifty patterns. A chart to weave each one. A price card to sell it."
+
+Smoother (an example written for this guide, not yet tested as an ad):
+
+> You know when somebody grabs your wrist and goes, "Wait, you MADE that? Do you sell these?" And you laugh, and you tell her it's just a hobby. But then you think about it the whole drive home. Because you'd actually love that. A little money that's just yours, from something you'd be doing on the couch anyway. You just never knew what to charge. And that's exactly what Loomly is for. It's fifty bead loom bracelet patterns. You follow the chart, row by row, and every one comes with the price already worked out. So pick your first bracelet tonight, and next time somebody asks if you sell these, you get to say, "Yeah. I do."
+
+Reuse the thinking, not the lines or the "You know when" opening. Each ad needs its own moment.
+
+## 1. Build the proof bank
+
+Before writing lines, list what is true for **this product**, strongest first:
 
 | Proof | Example | Where it helps most |
 |---|---|---|
@@ -20,7 +65,7 @@ Before any line, list what is true for **this product**, strongest first:
 
 Look in the brand file, the product page, brand copy skills, and what the user says. A number the user gives about their own sales counts: save it in the brand file with the date and use it.
 
-**Gate:** every script needs one hard proof (number, rating, named buyer) in the first half and a second one before the ask. In a UGC under 20 s, one is enough. If the bank has no hard proof, ask the user for units sold, rating and best review before calling the script final. Proof belongs to one product. Never lend Collarly's numbers to another product.
+**Gate:** every script needs one hard proof (number, rating, named buyer) in the first half and a second one before the ask. In a UGC under 20 s, one is enough. If the bank has no hard proof, ask the user for units sold, rating and best review before calling the script final. Weave it into the story as something that happened, not as an announcement. If the product is new and has no buyers yet, say so to the user, and let the demonstration, what is inside and a real guarantee carry it. Proof belongs to one product. Never lend Collarly's numbers to another product.
 
 ## 2. Decide the sale in five lines
 
@@ -93,13 +138,13 @@ Lines to lift, on different products:
 ## 6. Sharpen every line
 
 - **Numbers and nouns beat adjectives.** "Eighteen dollars", not "great profit".
-- **Strong verbs, no hedging.** Cut "kind of", "like", "pretty much", "can help you".
-- **One thought per line, the strongest word last.**
-- **Every line raises desire or removes a doubt.** Otherwise cut it.
+- **Strong verbs, no weak claims.** Cut "can help you", "pretty much". Natural talk words are fine.
+- **One thought at a time, the strongest word last,** each joined to the one before it.
+- **Every point raises desire or removes a doubt.** Otherwise cut the point.
 - **Open a question early and close it later.** One is enough.
 - **Features become outcomes.** Not "four bonuses help you sell". Say "the calculator tells you what to charge".
-- **Rhythm:** short, short, long, hit. Talk, don't write. 3–3.5 words per second.
-- **Ask:** verb + result + time. "Print one tonight, wear-test it this weekend" beats "tap below".
+- **Rhythm:** talk, don't write. Mostly flowing sentences, with a short one where it should land. 3–3.5 words per second.
+- **Ask:** an invitation into the moment they want, with a clear action. Verb + result + time. "Print one tonight, wear-test it this weekend" beats "tap below".
 - **Value before price.** Say what it replaces or contains, then the price, only if checked today. Leave price out when unsure.
 - **Urgency** only when real. Otherwise use the buyer's own timing: this weekend, before the next craft fair.
 - **Banned:** "game changer", "unlock", "say goodbye to", "did you know", "not just X, it's Y", three adjectives in a row, greetings.
@@ -109,17 +154,17 @@ Lines to lift, on different products:
 Give 0, 1 or 2 for each. Quote the line that earns it.
 
 1. Hook stops the exact buyer, with a result or a problem
-2. A real story: a person, a scene, a cost and a turn, passing the but/so and motive tests
+2. The buyer feels understood: their own moment, problem and desire, in one smooth story that passes the but/so and motive tests
 3. The enemy is something they have lived through
 4. The mechanism says why this works
-5. Hard proof in the first half
+5. Hard proof in the first half (for a product with no buyers yet: a demonstration or a fact they can check)
 6. Second proof or answered doubt before the ask
 7. Specific numbers and objects throughout
 8. The offer sounds worth more than it costs
 9. The ask names an action, a result and a time
 10. Swap test: with a competitor's name in it, it stops being true
 
-**Deliver at 17 or more, with no zero.** Below that, rewrite the weakest part, not the wording around it. Write three full drafts from different leads, score them, and deliver the best, with the two next-best hooks. Tell the user the lead and proof used in one line, not the scores.
+**Deliver at 17 or more, with no zero, and only after the friend test.** Below that, rewrite the weakest part, not the wording around it. Write three full drafts from different leads, score them, and deliver the best, with the two next-best hooks. Tell the user the lead and proof used in one line, not the scores.
 
 ## 8. Learn from a script the user rejected
 
