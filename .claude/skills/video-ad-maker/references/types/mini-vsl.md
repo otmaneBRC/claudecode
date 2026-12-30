@@ -6,7 +6,12 @@
 **Length:** both studied ads spoke for about 96 s, 300–313 words. Default here 60 s, 185–205 words, to save credits. Offer 90 s (280–300 words) when there is enough real material. Under 45 s, use B-roll + voiceover instead.
 
 ## The big rule
-**The first half gives, the second half sells.** The product is named at 50–58%. Before that, the viewer gets something worth watching without buying: a lesson or a verdict. Afterwards the product is the obvious next step.
+**Give first, then sell.** The viewer gets something worth watching before the product: a lesson or a verdict. Afterwards the product is the obvious next step.
+
+**Our timing (user's rule, 30 December 2026): name the product by 40%, about 24 s of 60.** The studied ads waited until 50–58%, and the tables below show their timing. To bring ours forward:
+- **A:** reject one option, two at most in one line each, then the winner at 30–40%. Compare the rest against it afterwards.
+- **B:** one or two moments and the rule, then the product at 30–40%. The third moment, and what people who get it right do, come after it, with the product in the scene.
+- Our proof moves with it: units sold and rating as the product is named, a buyer's result later.
 
 ## Choose the script model first
 
@@ -38,11 +43,11 @@
 | 81–91% | Proof they can watch or check |
 | 91–100% | "If you want…" + one click |
 
-At 60 s, use two rejected options in A. Keep all three moments in B, one line each.
+Use the tables for the jobs and their style. Use "Our timing" above for when the product arrives.
 
 ## Where our proof goes
-- **A:** units sold and rating at the winner, 58–63%. A buyer's result at 75–82%.
-- **B:** a named buyer can be one of the everyday moments or the "people who get it right" part, 33–50%. Units sold and rating at the product, 50–60%. A second buyer or demonstration at 81–91%.
+- **A:** units sold and rating as the winner is named. A buyer's result at 75–82%.
+- **B:** a named buyer can be one of the everyday moments or the "people who get it right" part, 33–50%. Units sold and rating as the product is named. A second buyer or demonstration at 81–91%.
 - The lesson must leave one gap that only the product fills.
 
 ## Script patterns (both ads)
@@ -88,7 +93,7 @@ At 60 s expect about 26 scenes from 12–14 clips, plus free scenes. About 50–
 - The product already sits, unexplained, in the picture early (01).
 
 ## Mistakes to avoid
-Naming the product in the first third. A lesson that only says "you need our product". Three examples that make different points. Two benefit lines with one meaning. No spoken ask.
+Naming the product before the viewer has recognised themselves. A long story that reaches the product after 40%. A lesson that only says "you need our product". Three examples that make different points. Two benefit lines with one meaning. No spoken ask.
 
 ## Closest study for
 - Crowded market, buyer compares or uses free material: 01

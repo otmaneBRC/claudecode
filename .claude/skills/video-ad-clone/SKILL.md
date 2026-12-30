@@ -80,6 +80,7 @@ Then make it sell by making the buyer feel understood. Read `references/selling-
 - **Put our strongest true proof in the original's proof slot.** If the original has none, adding it is upgrade number one.
 - **If the original's story is not true for us, do not bend it until it nearly fits.** Keep its job and timing, and tell a real buyer's story, the brand's real reason, or a demonstration there.
 - **If the original is choppy or pushy, keep its beats but not its voice.** Ours is a smooth story about what our buyer wants. When a long original is squeezed into a short ad, drop beats instead of chopping sentences.
+- **Name our product by about 40% of the script,** even if the original waits longer. Count that as one of the upgrades, and keep the story going with the product in it.
 - A script that fails the friend test or scores under 17 is not delivered, however close it is to the original.
 
 Read it aloud in your head as one person talking to another. If a line could sell any product, make it specific. If `vantix-copy` or another brand copy skill is available, use it for brand facts and claims.

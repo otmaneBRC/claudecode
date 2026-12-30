@@ -18,7 +18,23 @@ So the script sells by understanding, then by proof. If a brief says "hard-selli
 4. **Desire:** what they really want underneath. Ask "why do they want that?" until it is a feeling or a moment, not a feature.
 5. **Made for it:** "They want ___, but ___ is in the way, so this product ___."
 
-**The desire is the thread.** It shows up in the first third, the product arrives as the answer to it, and the last line is the moment they get it. The order that works: a moment they know, what they feel about it, what they really want, the thing made for exactly that, that same moment going right.
+**The desire is the thread.** It shows up in the opening, the product arrives soon after as the answer to it, and the last line is the moment they get it. The order that works: a moment they know, what they feel about it, what they really want, the thing made for exactly that, that same moment going right.
+
+**Bring the product in a bit early: not too early, not too late** (user's rule, 30 December 2026). The story leads to the product; it does not replace it.
+
+- **Name it between about 25% and 40% of the script.** Earlier, and they do not feel understood yet. Later, and it is a story that forgot what it sells.
+
+| Ad length | Product named by about |
+|---|---|
+| 15–20 s UGC | 4–7 s |
+| 30–35 s | 8–13 s |
+| 60 s | 15–24 s |
+
+- **One moment, one feeling, then the product.** If the opening needs a second scene, cut it or move it after the product.
+- **Slide it in.** The line before it says what they want or what is in the way; the product line answers that in the same breath: "that's exactly what ___ is for". No "introducing", no change of tone. Say in plain words what it is, so a stranger gets it at once.
+- **Then keep the story going with the product in it.** Show them using it and what changes, for the rest of the script. Never story first, then a block of pitch.
+- The picture may show the product or its result from the first frame. This rule is about the words.
+- If a playbook, a study or an original ad brings the product in later, this rule wins unless the user asks otherwise.
 
 **Every product fact answers something already said.** Worried about the price, so the price is worked out. A fact that answers nothing goes on screen or in the ad text, not in the voice. Three facts in the voice is plenty.
 
@@ -37,7 +53,7 @@ So the script sells by understanding, then by proof. If a brief says "hard-selli
 - **If it runs long, cut a whole point. Never cut the joining words.** Squeezing too many points into the word count is what makes a script robotic. Speed comes from the voice, not from chopping.
 - Default to "you" when no real person's story is available. It shows we understand them without inventing a customer.
 
-**Friend test, before scoring.** Read it aloud in one go. Would someone say this to a friend at a kitchen table? Would the buyer think "that's me" before the product is named? Would they keep listening if the brand name were covered? One "no" means rewrite, whatever the score.
+**Friend test, before scoring.** Read it aloud in one go. Would someone say this to a friend at a kitchen table? Would the buyer think "that's me" before the product is named? Would they keep listening if the brand name were covered? Is the product named by 40%, with no bump when it arrives? One "no" means rewrite, whatever the score.
 
 **The same product, before and after.** Loomly, bead loom bracelet patterns, for women who get asked "do you sell these?"
 
@@ -45,7 +61,7 @@ Doubted: "This bracelet already knows its price. My knitting never has. People a
 
 Smoother (an example written for this guide, not yet tested as an ad):
 
-> You know when somebody grabs your wrist and goes, "Wait, you MADE that? Do you sell these?" And you laugh, and you tell her it's just a hobby. But then you think about it the whole drive home. Because you'd actually love that. A little money that's just yours, from something you'd be doing on the couch anyway. You just never knew what to charge. And that's exactly what Loomly is for. It's fifty bead loom bracelet patterns. You follow the chart, row by row, and every one comes with the price already worked out. So pick your first bracelet tonight, and next time somebody asks if you sell these, you get to say, "Yeah. I do."
+> You know when somebody grabs your wrist and goes, "Wait, you MADE that? Do you sell these?" And you'd love to say yes. You just have no idea what to charge, so you tell her it's a hobby. Well, that's exactly what Loomly is for. It's fifty bead loom bracelet patterns, and every one comes with the price already worked out. So you pick one you like, follow the chart row by row while your show's on, and when it's done, you know what to ask for it. That could be a little money that's just yours, from something you'd be doing on the couch anyway. So pick your first one tonight, and next time somebody asks if you sell these, you get to say, "Yeah. I do."
 
 Reuse the thinking, not the lines or the "You know when" opening. Each ad needs its own moment.
 

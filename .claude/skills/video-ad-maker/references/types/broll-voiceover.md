@@ -7,7 +7,7 @@
 
 ## Choose the script model first
 
-**A. Discovery** (study 01). For fun, hobby, impulse, "I didn't know I wanted this". Sell the activity; the product arrives late.
+**A. Discovery** (study 01). For fun, hobby, impulse, "I didn't know I wanted this". Sell the activity. In the studied ad the product arrives late, at 70%. **Ours comes by 40% (user's rule, 30 December 2026):** what they have been seeing, wanting to try it, then the product at 25–40%, then the objection, the one motion, the feeling and the list with the product in the scene.
 
 | Share | Job of the lines |
 |---|---|
@@ -36,7 +36,7 @@
 
 ## Where our proof goes
 The studied ads lean on showing the process. We have sales numbers and buyers, so use them as well.
-- **A:** a named buyer's result can replace the first 13%. Units sold and rating go in with the product at 70–83%.
+- **A:** a named buyer's result can replace the first 13%. Units sold and rating go in with the product.
 - **B:** units sold and rating go in the "one answer" line or right after it. A buyer's result can replace the "no more" scene.
 - "Friend recommending" is the tone. It is not a reason to leave out proof, value or a clear ask.
 

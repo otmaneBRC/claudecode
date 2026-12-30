@@ -32,15 +32,15 @@
 
 | Seconds of 18 | Job of the lines |
 |---|---|
-| 0–4 | A moment the buyer has lived, told like gossip to a friend |
-| 4–8 | What they feel about it and what they really want |
-| 8–13 | The thing made for exactly that, and what it does for them, in one flowing sentence |
+| 0–3.5 | A moment the buyer has lived, told like gossip to a friend |
+| 3.5–6 | What they really want and what is in the way |
+| 6–13 | The thing made for exactly that, named at once, then what it does for them as the story goes on |
 | 13–18 | The same moment going right, with a light "it's below" |
 
 Warm from the first word: the "poke" pattern below does not apply here. Two product facts at most.
 
 ## Where our proof goes
-One hard proof, spoken as the product is named, about 11–15 s: units sold with the rating, or one buyer's result in under ten words. In B, a "complaint" can be the proof itself. The AI presenter says it as the brand's fact, not as their own purchase.
+Name the product by about 7 s (see `script.md`). One hard proof, right after it or by 15 s: units sold with the rating, or one buyer's result in under ten words. In B, a "complaint" can be the proof itself. The AI presenter says it as the brand's fact, not as their own purchase.
 
 ## Script patterns
 - **The first line pokes.** Slightly negative, playful, aimed at the viewer or product. It must be warm in the face and turned round within about 5–9 s; within 4 s in ours.
