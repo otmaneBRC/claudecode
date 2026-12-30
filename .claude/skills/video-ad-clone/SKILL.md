@@ -1,6 +1,6 @@
 ---
 name: video-ad-clone
-description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, then delivers in one run a voiceover script ready to paste into ElevenLabs and one ready-to-paste Muse Video 2 prompt per scene. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. When the voice and clips are ready, editing is done with video-ad-editor.
+description: Turn a winning video ad from a competitor or similar niche into an original ad for the user's own brand, keeping about 80% of its structure, hook style, script style and pacing and improving 20%. Analyzes the video and voiceover shot by shot, then delivers in one run a voiceover script ready to paste into ElevenLabs and one ready-to-paste Muse Video 2 prompt per scene. Use whenever the user shares a video ad and says clone, copy, recreate, remake, "make one like this", "same style for my brand", "this is a winner", or asks to break down a competitor's video ad so they can make their own. Also use for the later steps of such a project, such as sending back the voiceover and clips to be checked and edited into the finished ad. For an original ad with no video to copy (UGC, Mini-VSL, B-roll), use video-ad-maker.
 ---
 
 # Video ad clone
@@ -24,10 +24,12 @@ Copy how the ad works, never the material itself: no footage, exact lines, disti
 ## Files
 
 - `scripts/setup.sh`: installs free transcription and prints the Python to use.
-- `scripts/analyze_ad.py`: cuts, frames, transcript, pace.
+- `scripts/analyze_ad.py`: cuts, frames, transcript, pace. Also times the finished voiceover.
+- `scripts/assemble_ad.py`: builds the finished ad from a plan file. Its header documents every option.
 - `references/clone-documents.md`: templates for the breakdown, script, scene plan and prompts. Read before step 2.
 - `references/selling-script.md`: understanding the buyer, direct response method, proof gate and score. Read before step 3.
 - `references/elevenlabs.md`: how to format the voiceover. Read before step 4.
+- `references/music.md`: the music prompt and how to fit the track. Read before writing the music prompt.
 - `references/production.md`: clip types, credits, consistency, sound. Read before step 5.
 - `references/muse-video-2.md`: how to prompt Muse, scene test, transitions, failures. Read before step 5.
 - `references/brands/<brand>.md`: brand facts. Create one for a new brand. Collarly exists.
@@ -107,6 +109,25 @@ Each prompt must work alone: the user pastes it into a tool that knows nothing a
 
 If no reference image exists for the person or product, include a prompt to make one, or describe them fully in every prompt and warn that details may drift.
 
-### 7. Hand over to the edit
+### 7. When the voice and clips come back
 
-When the user returns with the voice and clips, use the `video-ad-editor` skill. Leave it what it needs in the project folder: `script.md` with the clean spelling, `scene-plan.md`, and the original's `analysis/` so the edit can match its rhythm, captions and transitions.
+This is a second visit: the user sends the ElevenLabs audio and the Muse clips. No other skill is needed.
+
+- **Voice:** run `analyze_ad.py` on it. Check every word against the script, the pace and the pauses. Its `words.json` sets the real scene times and drives the captions.
+- **Clips:** look at frames from every clip. For each: keep, trim, reuse elsewhere, or redo. Name the exact problem and change one instruction in the prompt. Try to save a clip by trimming or cropping before paying for another.
+
+### 8. Edit
+
+Write `plan.json` and run `python3 scripts/assemble_ad.py project/plan.json`. Take cut points from `words.json` so the picture changes on the word it belongs to. Match the original's caption and cut style, with one or two engaging transitions at the turns. Use only music the user may use in ads; without it, deliver with voice and natural sound and say so.
+
+### 9. Check and deliver
+
+Run `analyze_ad.py` on the finished ad and view the sheets. Compare with the original: hook timing, beat shares, words per second, average shot length. Check:
+- first 3 seconds make sense on mute
+- product and payoff are clearly visible
+- captions are spelled right and cover nothing important
+- the last word is complete and the ending is not dead air
+- every claim is true for this brand
+- nothing is copied directly from the original
+
+Send the video with a short note: what we kept, what we improved, what is still weak, and one thing to test next.

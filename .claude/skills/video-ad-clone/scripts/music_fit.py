@@ -1,0 +1,1 @@
+../../video-ad-editor/scripts/music_fit.py
